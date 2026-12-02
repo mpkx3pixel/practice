@@ -1,0 +1,216 @@
+[
+  {
+    "title": "Câu 1: (D2, B, H, H, V, NLb) Khái niệm về siêu văn bản và đường dẫn tương đối sau đây là đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Siêu văn bản là văn bản chỉ chứa văn bản thuần túy và không có liên kết tới các tài liệu khác",
+        "a": false
+      },
+      {
+        "t": "b) Đường dẫn tương đối trong HTML cần phải chỉ định giao thức (http:// hoặc https://) và tên miền của trang web.",
+        "a": false
+      },
+      {
+        "t": "c) Đường dẫn tương đối được sử dụng khi liên kết đến các tài liệu khác trên cùng trang web hoặc cùng máy chủ.",
+        "a": true
+      },
+      {
+        "t": "d) Thẻ <a> và thuộc tính href được sử dụng để tạo liên kết trong HTML.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 2: (D2, B, B, H, V, NLb) Các cách liên kết tới một trang web sau đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Liên kết từ một trang web tới một trang web khác trên Internet được gọi là liên kết ngoài và sử dụng đường dẫn tương đối.",
+        "a": false
+      },
+      {
+        "t": "b) Liên kết trong web là liên kết trỏ tới các trang trong cùng một trang web và thường sử dụng đường dẫn tương đối.",
+        "a": true
+      },
+      {
+        "t": "c) Để liên kết tới một vị trí khác trong cùng trang web, chúng ta cần sử dụng một đường dẫn tuyệt đối và mã định danh của phần tử mục tiêu.",
+        "a": false
+      },
+      {
+        "t": "d) Thẻ <a href=\"#CLBTT\">Theo dõi lịch hoạt động các CLB Thể thao</a> tạo liên kết đến bảng \"Lịch hoạt động các CLB Thể thao\" có mã định danh id=\"CLBTT\"",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 3: (D2, B, B, H, V, NLb) Trong các đường dẫn sau:",
+    "items": [
+      {
+        "t": "a) html/cach_tao_lien_ket.htnl là đường dẫn tuyệt đối",
+        "a": false
+      },
+      {
+        "t": "b) http://google.com là đường dẫn tuyệt đối",
+        "a": true
+      },
+      {
+        "t": "c) Mail.google.com/mail/u/o/#inbox/ là đường dẫn tương đối",
+        "a": false
+      },
+      {
+        "t": "d) BT/bai_tap_1.html là đường dẫn tương đối",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 4: (D2, B, B, H, V, NLb) Giáo viên yêu cầu học sinh sử dụng các thẻ HTML để tạo ra một trang web giới thiệu ngắn gọn về ngôi trường mà mình đang học. Bạn học sinh A đã thực hiện yêu cầu của giáo viên như sau: ",
+    "img": "exercises/009/images/C4.png",
+    "items": [
+      {
+        "t": "a) Thiếu thẻ đóng của thẻ meta.",
+        "a": false
+      },
+      {
+        "t": "b) Cần đổi chổ thẻ title và meta thì mới hiển thị được trang web.",
+        "a": false
+      },
+      {
+        "t": "c) Trang web có tiêu đề là “Giới thiệu về trường”.",
+        "a": true
+      },
+      {
+        "t": "d) Đoạn văn “THPT NBK” sẽ được in đậm và “TP Vĩnh Long” sẽ được in nghiêng.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 5: (D2, B, H, H, V, NLb) Cho đoạn mã nguồn HTML như sau:",
+    "img": "exercises/009/images/C5.png",
+    "items": [
+      {
+        "t": "a) Thẻ ảnh sử dụng sai thuộc tính xác định địa chỉ ảnh.",
+        "a": true
+      },
+      {
+        "t": "b) Cần bổ sung thêm một cặp thẻ <td></td> cho dòng đầu tiên của bảng.",
+        "a": false
+      },
+      {
+        "t": "c) Trong ô đầu tiên của dòng thứ 2, các món ăn được liệt kê theo một danh sách xác định thứ tự, bắt đầu bằng 1.",
+        "a": false
+      },
+      {
+        "t": "d) Chương trình sẽ hiển thị văn bản trong 1 bảng có 2 hàng và mỗi hàng có 2 cột.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 6: (D2, B, B, H, V, NLb) Cho đoạn mã HTML sau: <a href=\"https://vi.hotels.com\"> Khách sạn Đà Nẵng </a>\n <a href=\"bai_tap_2.html\"> Bài tập 2 </a> \n<a href=\"baitap.html\"> <img src=\"images/sun.png\" alt=\"Mặt trời\"> </a>",
+    "items": [
+      {
+        "t": "a) Đoạn mã trên có sử dụng thẻ <a> để tạo liên kết đến một trang web khác, đến một tài liệu trong cùng thư mục.",
+        "a": true
+      },
+      {
+        "t": "b) Thẻ <a> không tạo liên kết cho hình ảnh.",
+        "a": false
+      },
+      {
+        "t": "c) Thẻ <img> là thẻ đôi.",
+        "a": false
+      },
+      {
+        "t": "d) Đoạn mã trên bao gồm một liên kết đến một hình ảnh bằng cách sử dụng thẻ <a> và thẻ <img>, nhưng hình ảnh không có thuộc tính alt.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 7: (D2, B, H, H, V, NLb) Một cô giáo muốn bán lại chiếc máy tính cũ nên cần đưa thông tin lên website, cô đã nhờ thành viên của Câu lạc bộ Lập trình hỗ trợ, thông tin như sau: ",
+    "img": "exercises/009/images/C7.png",
+    "items": [
+      {
+        "t": "a) Sử dụng thẻ <th> để hiển thị nội dung phần tiêu đề bảng như dòng 1.",
+        "a": true
+      },
+      {
+        "t": "b) Đoạn mã lệnh HTML sau cho phép tạo bảng có 2 dòng và 4 cột <table>\n <tr><td></td> <td></td> <td></td> <td></td> </tr>\n <tr><td></td> <td></td> <td></td> <td></td> </tr>\n </table>",
+        "a": true
+      },
+      {
+        "t": "c) Để hiển thị nội dung như dòng cuối cùng, sử dụng mã lệnh HTML như sau: <center><a href=\"chitiet.html\">Xem cấu hình chi tiết </a></center>",
+        "a": false
+      },
+      {
+        "t": "d) Để tạo bảng có các ô có màu nền như thiết kế, sử dụng mã lệnh HTML như sau: Màn hình 14.0 inch, 1920 X 1080 Pixels RAM 16 GB, LPDDR5 CPU AMD, Ryzen 5, 7520U Ồ cứng SSD 512 GB THÔNG SỐ KĨ THUẬT Xem cầu hình chi tiết <table>\n <tr style=\"background-color:#999999\"> <td></td> <td></td> <td></td> <td></td> </tr>\n <tr> <td></td> <td></td> <td></td> <td></td> </tr>\n </table>",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 8: (D2, B, B, H, V, NLb) Hình ảnh sau là một phần trong chân trang tại website của hãng Hàng không quốc gia Việt Nam Vietnam Airlines. Sau đây là các nhận xét của một nhóm học sinh khi tìm hiểu cách xây dựng phần chân trang.",
+    "img": "exercises/009/images/C8.png",
+    "items": [
+      {
+        "t": "a) Phần mềm tạo website đều hỗ trợ tạo phần chân trang sao cho nội dung này xuất hiện giống nhau ở tất cả các trang trong website.",
+        "a": true
+      },
+      {
+        "t": "b) Một số thông tin có thể tìm thấy tại phần chân trang là tên công ty, địa chỉ, số điện thoại liên hệ,...",
+        "a": true
+      },
+      {
+        "t": "c) Chiều cao của phần chân trang bị giới hạn không thể vượt quá chiều cao phần đầu trang hoặc không vượt quá 10% chiều cao trang web.",
+        "a": false
+      },
+      {
+        "t": "d) Phía bên trái chứa các biểu tượng có liên kết lần lượt đến Fanpage trên Facebook, kênh YouTube và Instagram. Phần này dễ dàng thiết kế được bằng việc sử dụng tính năng chèn liên kết. Tuy nhiên, không thể sử dụng biểu tượng được thiết kế riêng mà chỉ chọn trong danh sách biểu tượng có sẵn của phần mềm tạo website.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 9: (D2, B, B, H, V, NLb) Lớp em có dự án bán hàng trực tuyến một số sản phẩm thủ công để có kinh phí giúp trẻ em ở một huyện vùng cao có bữa ăn đủ dinh dưỡng. Nhóm phụ trách xây dựng website đã thực hiện tham khảo từ Internet và đưa ra một số báo cáo trong buối họp nhóm như sau:",
+    "items": [
+      {
+        "t": "a) Các phần mềm tạo website miễn phí không cho phép tạo website để bán hàng trực tuyến.",
+        "a": false
+      },
+      {
+        "t": "b) Tại đầu trang của trang chủ bắt buộc phải có đủ logo, tên của website và kèm theo khẩu hiệu của dự án.",
+        "a": false
+      },
+      {
+        "t": "c) Tại trang chủ, nhóm xây dựng website muốn hiển thị nhiều hình ảnh minh hoạ và kèm chú thích tình hình bữa ăn không đảm bảo dinh dưỡng của các em. Có từ 7 đến 10 hình ánh tự động luân phiên thay đổi sau mỗi khoảng 3 giây. Nhóm xây dựng website có thể sử dụng đối tượng thanh trượt hình ảnh trong phần mềm tạo wedsite để thực hiện yêu cầu này.",
+        "a": true
+      },
+      {
+        "t": "d) Tại trang nhận đơn hàng, sử dụng biểu mẫu để khách hàng điền thông tin họ tên, địa chỉ nhận hàng, số điện thoại liên hệ, các sản phẩm cần mua và số lượng. Sử dụng đối tượng ô đánh dấu để cho khách hàng lựa chọn “Không cần gọi điện xác nhận đơn hàng”.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 10: (D2, B, B, H, V, NLb) Một trường trung học phổ thông đang hướng đến kỉ niệm 50 năm ngày thành lập. Do đó, tại trang chủ có một poster đưa thông tin về thời gian, địa điểm tổ chức, thông tin người liên hệ. Tại trang “Giới thiệu” về trường có đăng tải một video khoảng 10 phút về lịch sử hình thành, quá trình phát triển của nhà trường. Phía dưới video có một số liên kết đến trang giới thiệu về Ban Giám hiệu qua các thời kì, Các thành tích nổi bật, Đội ngũ nhà giáo và Cơ sở vật chất. Em và các bạn thảo luận về cách xây dựng các nội dung phía trên như sau:",
+    "items": [
+      {
+        "t": "a) Các phần mềm thiết kế website miễn phí đều cho phép đưa hình ảnh dạng poster vào trang chủ.",
+        "a": true
+      },
+      {
+        "t": "b) Poster về lễ kỉ niệm cần được thiết kế bởi một phần mềm thiết kế khác, sau đó chèn vào nội dung trang chủ của website.",
+        "a": true
+      },
+      {
+        "t": "c) Video 10 phút đã được tải lên YouTube và liên kết của video được chèn vào trang “Giới thiệu” của website. Người xây dựng website không thể thiết lập để video tự động phát vì các phần mềm làm website miễn phí không hỗ trợ tính năng này.",
+        "a": false
+      },
+      {
+        "t": "d) Tại trang chủ, Ban Giám hiệu muốn chèn liên kết đến một tệp văn bản có định dạng .pdf chứa nội dung chi tiết về kế hoạch tổ chức lễ kỉ niệm. Người xem nháy chuột vào liên kết sẽ có thể xem và tải tệp được. Các phần mềm thiết kế website có tính năng đính kèm tệp theo yêu cầu như vậy.",
+        "a": true
+      }
+    ]
+  }
+]

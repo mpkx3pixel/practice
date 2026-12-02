@@ -1,0 +1,172 @@
+[
+  {
+    "q": "(D1, B, NLb) Siêu văn bản là?",
+    "options": [
+      "là văn bản chứa các siêu liên kết (hyperlink) tới các siêu văn bản khác.",
+      "là văn bản có thể chứa nhiều dạng dữ liệu như hình ảnh, âm thanh.",
+      "là văn bản có thể chứa dữ liệu như hình ảnh, âm thanh…và các siêu liên kết.",
+      "là văn bản chỉ chứa liên kết tới các trang web khác"
+    ],
+    "a": "là văn bản có thể chứa dữ liệu như hình ảnh, âm thanh…và các siêu liên kết."
+  },
+  {
+    "q": "(D1, B, NLb) Thẻ nào trong HTML được dùng để tạo liên kết?",
+    "options": [". <b>.", "<i>.", "<a>.", "<l>."],
+    "a": "<a>."
+  },
+  {
+    "q": "(D1, B, NLb) Để tạo liên kết đến hình ảnh, ta cần chỉ định URL của hình ảnh vào thuộc tính nào của thẻ <a>?",
+    "options": ["src", "img", "href", "alt"],
+    "a": "href"
+  },
+  {
+    "q": "(D1, B, NLb) Để mở liên kết trong một cửa sổ hoặc tab mới, ta sử dụng thuộc tính nào của thẻ <a>?",
+    "options": [
+      "target=\"_blank\"",
+      "href=\"_blank\"",
+      "rel=\"_blank\"",
+      "window=\"_blank\""
+    ],
+    "a": "target=\"_blank\""
+  },
+  {
+    "q": "(D1, B, NLb) Thuộc tính nào của thẻ <a> dùng để xác định đường dẫn liên kết?",
+    "options": ["src", "href", "link", "target"],
+    "a": "href"
+  },
+  {
+    "q": "(D1, H, NLb) Thuộc tính HTML nào được sử dụng để tạo mã định danh cho phần tử, giúp liên kết đến vị trí cụ thể trong trang web?",
+    "options": ["<class>", "<div>", "<id>", "<section>"],
+    "a": "<id>"
+  },
+  {
+    "q": "(D1, H, NLb) Liên kết nội bộ là gì?",
+    "options": [
+      "Liên kết tới một trang web khác trên Internet",
+      "Liên kết tới một phần khác của cùng trang web",
+      "Liên kết tới một máy chủ khác",
+      "Liên kết tới một tài liệu khác trên cùng máy chủ"
+    ],
+    "a": "Liên kết tới một phần khác của cùng trang web"
+  },
+  {
+    "q": "(D1, H, NLc) Cấu trúc chung của thẻ <a> có dạng?",
+    "options": [
+      "<a href=”URL”> Nội dung hiển thị tại vị trí đặt liên kết.",
+      "<a href=”URL”> Nội dung hiển thị tại vị trí đặt liên kết</a>.",
+      "<a =”URL”> Nội dung hiển thị tại vị trí đặt liên kết</a>.",
+      "<a ”URL”> Nội dung hiển thị tại vị trí đặt liên kết</a>."
+    ],
+    "a": "<a href=”URL”> Nội dung hiển thị tại vị trí đặt liên kết</a>."
+  },
+  {
+    "q": "(D1, H, NLb) Đường dẫn tương đối là gì?",
+    "options": [
+      "Đường dẫn chứa giao thức và tên miền đầy đủ",
+      "Đường dẫn chỉ cần cung cấp tên đường dẫn đến tài liệu trong cùng máy chủ",
+      "Đường dẫn chứa thông tin về địa chỉ IP của máy chủ",
+      "Đường dẫn chỉ cần chứa tên tệp tin"
+    ],
+    "a": "Đường dẫn chỉ cần cung cấp tên đường dẫn đến tài liệu trong cùng máy chủ"
+  },
+  {
+    "q": "(D1, H, NLc) Để tạo liên kết tới một trang web khác trên Internet, ta sử dụng loại đường dẫn nào?",
+    "options": [
+      "Đường dẫn tuyệt đối",
+      "Đường dẫn tương đối",
+      "Đường dẫn ảo",
+      "Đường dẫn tĩnh"
+    ],
+    "a": "Đường dẫn tuyệt đối"
+  },
+  {
+    "q": "(D1, H, NLb) Thẻ nào sau đây được sử dụng để tạo một siêu liên kết trong HTML?",
+    "options": ["<a>", "<link>", "<href>", "<url>"],
+    "a": "<a>"
+  },
+  {
+    "q": "(D1, V, NLb) Đâu không phải là một địa chỉ liên kết được đặt trong một siêu liên kết?",
+    "options": [
+      "http://fit.hnue.edu.vn/index.html",
+      "https://hnue.edu.vn/index.html",
+      "ftp://hnue.edu.vn/index.html",
+      "img://fit/index.html"
+    ],
+    "a": "img://fit/index.html"
+  },
+  {
+    "q": "(D1, V, NLb) Khi nhấp chuột vào một siêu liên kết, theo mặc định, nội dung trang web liên kết sẽ hiển thị ở đâu?",
+    "options": [
+      "Trong cửa sổ trình duyệt hiện tại.",
+      "Trong một cửa sổ trình duyệt mới.",
+      "Trong một tab mới của trình duyệt.",
+      "Trong một cửa sổ mới."
+    ],
+    "a": "Trong cửa sổ trình duyệt hiện tại."
+  },
+  {
+    "q": "(D1, H, NLb) Liên kết ngoài là?",
+    "options": [
+      "Liên kết từ một trang web tới một trang web khác trên Internet.",
+      "Liên kết tới trang web thuộc thư mục khác, dưới hai (hay nhiều) cấp.",
+      "Liên kết tới vị trí khác trong cùng website.",
+      "Liên kết tới trang web cùng thư mục."
+    ],
+    "a": "Liên kết từ một trang web tới một trang web khác trên Internet."
+  },
+  {
+    "q": "(D1, H, NLb) Trong trường hợp trang web liên kết tới nằm ở thư mục mức trên, ta sử dụng các kí tự nào khi viết đường dẫn?",
+    "options": ["\"..\"", "\"../\"", "\"./\"", "\"/../\""],
+    "a": "\"../\""
+  },
+  {
+    "q": "(D1, V, NLb) Đoạn mã HTML nào là đúng khi dùng để tạo liên kết tới trang web https://www.google.com?",
+    "options": [
+      "<a url=\"https://www.google.com\"> Google </a>.",
+      "<a href=\"https://www.google.com\"> Google </a>.",
+      "<a link=\"https://www.google.com\"> Google </a>.",
+      "<a =\"https://www.google.com\"> Google </a>."
+    ],
+    "a": "<a href=\"https://www.google.com\"> Google </a>."
+  },
+  {
+    "q": "(D1, V, NLb) Đoạn mã HTML dùng để tạo liên kết từ trang homepage.html tới trang product.html trong cùng một thư mục project là?",
+    "options": [
+      "<a href=\"project/homepage.html\"> Product List </a>.",
+      "<a url=\" project/homepage.html\"> Product List </a>.",
+      "<a url=\"project/product.html\"> Product List </a>.",
+      "<a href=\"project/product.html\"> Product List </a>."
+    ],
+    "a": "<a href=\"project/product.html\"> Product List </a>."
+  },
+  {
+    "q": "(D1, V, NLa) Khi tạo liên kết tới một vị trí cụ thể trong cùng trang web, thuộc tính cần đặt tại vị trí được liên kết là?",
+    "options": [
+      "Thuộc tính src.",
+      "Thuộc tính target.",
+      "Thuộc tính class.",
+      "Thuộc tính id."
+    ],
+    "a": "Thuộc tính id."
+  },
+  {
+    "q": "(D1, V, NLb) Đoạn mã HTML nào để tạo liên kết từ ảnh tháp Eiffel được lưu trong tệp có địa chỉ images/eiffel.jpg tới trang info.html?",
+    "options": [
+      "<a href=\"info.html\" src=\"images/eiffel.jpg\"> </a>.",
+      "<img src=\"images/eiffel.jpg\"> <a href=\"info.html\"> </a>.",
+      "<a href=\"info.html\"> <img src=\"images/eiffel.jpg\"> </a>.",
+      "<a src=\"info.html\" > <img href=\"images/eiffel.jpg\"> </a>."
+    ],
+    "a": "<a href=\"info.html\"> <img src=\"images/eiffel.jpg\"> </a>."
+  },
+  {
+    "q": "(D1, V, NLb) Trong HTML, để tạo liên kết nội bộ đến một phần tử có id là \"footer\", cú pháp đúng là gì?",
+    "options": [
+      "<a href=\"#footer\">Go to Footer</a>",
+      "<a link=\"footer\">Go to Footer</a>",
+      "<a id=\"footer\">Go to Footer</a>",
+      "<a href=\"footer\">Go to Footer</a>"
+    ],
+    "a": "<a href=\"#footer\">Go to Footer</a>"
+  }
+]
