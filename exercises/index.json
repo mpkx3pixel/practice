@@ -1,5 +1,5 @@
 {
-  "total_exercises": 5,
+  "total_exercises": 8,
   "exercises": [
     {
       "id": "001",
@@ -100,6 +100,42 @@
           "title  ": "Phần 2: Trắc nghiệm đúng sai",
           "number_of_questions": 10,
           "file_path": "exercises/006/section-2.json"
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "title": "Ôn tập CN cuối HKI (đề chỉ mang tính chất tham khảo, không có sự chắc chắn)",
+      "short_description": "Đề cương dựa theo Ngân hàng câu hỏi",
+      "total_questions": 30,
+      "sections": [
+        {
+          "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 20,
+          "file_path": "exercises/007/section-1.json"
+        },
+        {
+          "title  ": "Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 10,
+          "file_path": "exercises/007/section-2.json"
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "title": "Bài 6 tin học 12 (lớp tin) - tạo bảng",
+      "short_description": "đề cương ôn tập",
+      "total_questions": 32,
+      "sections": [
+        {
+          "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 22,
+          "file_path": "exercises/008/section-1.json"
+        },
+        {
+          "title  ": "Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 10,
+          "file_path": "exercises/008/section-2.json"
         }
       ]
     }

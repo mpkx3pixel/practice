@@ -1,0 +1,383 @@
+[
+  {
+    "title": "Câu 1: Trong quá trình học về khái niệm kĩ thuật điện, nhóm học sinh thảo luận và đưa ra các nhận định sau:",
+    "items": [
+      {
+        "t": "a) Kĩ thuật điện là ngành nghiên cứu và ứng dụng công nghệ điện, điện từ trong sản xuất, truyền tải và sử dụng điện năng.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới điện chỉ có chức năng phát điện cho các hộ tiêu thụ.",
+        "a": false
+      },
+      {
+        "t": "c) Hộ gia đình sử dụng điện mặt trời mái nhà có thể giảm phụ thuộc vào lưới điện quốc gia.",
+        "a": true
+      },
+      {
+        "t": "d) Thiết bị tiêu thụ điện năng có thể là máy phát điện trong nhà máy.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 2: Trong quá trình tìm hiểu vai trò của kĩ thuật điện trong sản xuất công nghiệp, học sinh quan sát hệ thống cung cấp và sử dụng điện trong nhà máy, từ đó phân tích ảnh hưởng của điện năng đến quá trình vận hành và hiệu quả sản xuất. Khi thảo luận, các em đưa ra một số nhận định sau:",
+    "items": [
+      {
+        "t": "a) Nguồn điện có chức năng tạo ra điện năng cung cấp cho hệ thống điện.",
+        "a": true
+      },
+      {
+        "t": "b) Trong quá trình truyền tải điện năng cần giảm điện áp để giảm hao phí điện năng trong quá trình truyền tải.",
+        "a": false
+      },
+      {
+        "t": "c) Việc ứng dụng hệ thống điện thông minh trong nhà máy giúp tăng năng suất lao động.",
+        "a": true
+      },
+      {
+        "t": "d) Điện năng không ảnh hưởng đến chất lượng sản phẩm trong sản xuất công nghiệp.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 3: Khi tìm hiểu về lưới điện thông minh trong hệ thống điện hiện đại, học sinh quan sát cách công nghệ số được ứng dụng để giám sát, điều khiển và tối ưu hóa việc phân phối điện năng trong thực tế. Đâu là kết luận đúng?",
+    "items": [
+      {
+        "t": "a) Lưới điện thông minh tích hợp hệ thống đo lường, điều khiển và công nghệ số.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới điện thông minh không sử dụng công nghệ số mà vận hành thủ công hoàn toàn.",
+        "a": false
+      },
+      {
+        "t": "c) Công tơ điện tử giúp người dùng tiết kiệm điện.",
+        "a": false
+      },
+      {
+        "t": "d) Việc ứng dụng lưới điện thông minh tích hợp hệ thống đo lường và điều khiển tự động.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 4: Trong xu thế phát triển đô thị thông minh, hệ thống điện của một thành phố được thiết kế theo hướng tích hợp năng lượng tái tạo, phương tiện giao thông điện và các hệ thống điều khiển – giám sát thông minh nhằm tối ưu hóa phụ tải và nâng cao hiệu quả vận hành lưới điện. Trên cơ sở đó, hãy đánh giá các nhận định sau:",
+    "items": [
+      {
+        "t": "a) Việc tích hợp năng lượng tái tạo giúp giảm phát thải khí nhà kính trong hệ thống điện.",
+        "a": true
+      },
+      {
+        "t": "b) Hệ thống điều khiển phụ tải thông minh giúp cân bằng cung – cầu điện theo thời gian thực.",
+        "a": true
+      },
+      {
+        "t": "c) Mô hình đô thị thông minh không cần hệ thống giám sát năng lượng.",
+        "a": false
+      },
+      {
+        "t": "d) Hệ thống sạc xe điện thông minh có thể phối hợp với lưới điện để tối ưu hóa phụ tải.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 5: Trong bối cảnh sản xuất công nghiệp hiện đại, hệ thống điện và thiết bị điều khiển tự động được tích hợp sâu vào dây chuyền sản xuất nhằm tối ưu hóa quy trình, nâng cao năng suất và giảm sự phụ thuộc vào lao động thủ công. Trên cơ sở đó, hãy xác định tính đúng/sai của các nhận định sau:",
+    "items": [
+      {
+        "t": "a) Điện năng cung cấp cho dây chuyền sản xuất tự động hóa.",
+        "a": true
+      },
+      {
+        "t": "b) Việc sử dụng thiết bị điện không ảnh hưởng đến năng suất sản xuất.",
+        "a": false
+      },
+      {
+        "t": "c) Hệ thống điều khiển điện giúp tối ưu hóa quy trình sản xuất.",
+        "a": true
+      },
+      {
+        "t": "d) Thiết bị điện góp phần giảm sức lao động thủ công của con người.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 6: Trong quá trình chuyển đổi sang mô hình khu công nghiệp xanh, hệ thống điện được tích hợp năng lượng tái tạo và lưới điện thông minh nhằm nâng cao hiệu quả sử dụng năng lượng và giảm tác động đến môi trường. Xét các đánh giá sau đây và cho biết đâu là đánh giá đúng.",
+    "items": [
+      {
+        "t": "a) Việc sử dụng năng lượng tái tạo giúp giảm sự phụ thuộc vào nhiên liệu hóa thạch.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới điện thông minh không có khả năng điều khiển phụ tải theo thời gian thực.",
+        "a": false
+      },
+      {
+        "t": "c) Hệ thống quản lí năng lượng thông minh giúp tối ưu chi phí vận hành.",
+        "a": true
+      },
+      {
+        "t": "d) Việc tích hợp công nghệ số vào hệ thống điện giúp tăng hiệu quả quản lí và vận hành.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 7: Trong buổi học định hướng nghề nghiệp, học sinh được tìm hiểu về cơ cấu các nhóm nghề trong lĩnh vực kĩ thuật điện, bao gồm thiết kế hệ thống điện, sản xuất thiết bị điện và lắp đặt – vận hành hệ thống điện. Theo em các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Thiết kế điện là một trong các nhóm nghề thuộc lĩnh vực kĩ thuật điện.",
+        "a": true
+      },
+      {
+        "t": "b) Sản xuất thiết bị điện thuộc lĩnh vực công nghiệp chế tạo.",
+        "a": true
+      },
+      {
+        "t": "c) Có trình độ trung cấp hoặc cao đẳng nghề kĩ thuật điện đối với ngành sản xuất, chế tạo thiết bị điện với vị trí kĩ thuật viên",
+        "a": false
+      },
+      {
+        "t": "d) Lắp đặt điện là công việc không liên quan đến hệ thống điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 8: Trong quá trình tìm hiểu về nghề thiết kế điện, học sinh được giới thiệu về yêu cầu kiến thức, kỹ năng và công cụ hỗ trợ của công việc trong lĩnh vực này. Theo em các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Người làm nghề thiết kế điện cần có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện.",
+        "a": true
+      },
+      {
+        "t": "b) Công việc thiết kế điện chỉ cần kinh nghiệm thực tế, không cần kiến thức chuyên môn.",
+        "a": false
+      },
+      {
+        "t": "c) Thiết kế điện có thể sử dụng phần mềm hỗ trợ mô phỏng và thiết kế.",
+        "a": true
+      },
+      {
+        "t": "d) Thiết kế điện không liên quan đến an toàn hệ thống điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 9: Trong quá trình tìm hiểu về công việc lắp đặt điện, học sinh được giới thiệu về đặc điểm môi trường làm việc, yêu cầu kỹ thuật và quy trình thực hiện công việc trong thực tế. Theo em các giới thiệu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Lắp đặt điện chỉ thực hiện trong phòng thí nghiệm.",
+        "a": false
+      },
+      {
+        "t": "b) Người làm nghề lắp đặt điện phải có kĩ năng đọc hiểu sơ đồ thiết kế điện, các quy chuẩn kĩ thuật và an toàn.",
+        "a": true
+      },
+      {
+        "t": "c) Người là nghề lắp đặt điện chỉ làm việc trong công ti điện lực.",
+        "a": false
+      },
+      {
+        "t": "d) Lắp đặt điện không cần tuân thủ các quy trình an toàn điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 10: Trong quá trình tìm hiểu về công việc lắp đặt điện, học sinh thảo luận và đưa ra ý kiến. Theo em các ý kiến sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Lắp đặt điện là việc thi công, lắp đặt, kết nối đường dây điện và thiết bị điện cho các hệ thống điện, công trình điện theo hồ sơ thiết kế và quy chuẩn an toàn.",
+        "a": true
+      },
+      {
+        "t": "b) Người làm nghề lắp đặt điện ở vị trí thợ điện yêu cầu phải có trình độ đại học ngành kĩ thuật điện.",
+        "a": false
+      },
+      {
+        "t": "c) Kĩ sư thi công điện có nhiệm vụ chỉ huy và giám sát thi công lắp đặt điện.",
+        "a": true
+      },
+      {
+        "t": "d) Người làm nghề lắp đặt điện cần có kĩ năng đọc hiểu sơ đồ thiết kế điện và sử dụng các công cụ, thiết bị đo lường, kiểm tra mạch điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 11: Trong quá trình tìm hiểu về công việc vận hành và Bảo dưỡng, sửa chữa điện, học sinh thảo luận và đưa ra ý kiền. Theo em các ý kiến sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Vận hành thiết bị điện là các hoạt động nhằm duy trì chế độ làm việc bình thường của hệ thống điện đáp ứng yêu cầu chất lượng, độ tin cậy và kinh tế.",
+        "a": true
+      },
+      {
+        "t": "b) Bảo dưỡng điện là hoạt động thực hiện đột xuất khi có sự cố nghiêm trọng xảy ra nhằm khôi phục lại trạng thái ban đầu của hệ thống.",
+        "a": false
+      },
+      {
+        "t": "c) Sửa chữa điện là hoạt động thực hiện khi có sự cố nhằm phục hồi hệ thống điện, thiết bị điện trở lại trạng thái hoạt động bình thường.",
+        "a": true
+      },
+      {
+        "t": "d) Người làm nghề bảo dưỡng và sửa chữa điện cần có kĩ năng sử dụng thành thạo các thiết bị đo, thiết bị chẩn đoán lỗi trên hệ thống điện và thiết bị điện.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 12: Trong quá trình tìm hiểu về nhu cầu nhân lực cho hệ thống điện đô thị thông minh, học sinh được giới thiệu các yêu cầu đối với từng vị trí nghề nghiệp trong lĩnh vực kĩ thuật điện. Các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Kỹ sư thiết kế điện cần kiến thức về hệ thống điện và điều khiển tự động.",
+        "a": true
+      },
+      {
+        "t": "b) Kĩ thuật viên thiết kế điện thực hiện các nhiệm vụ kĩ thuật hỗ trợ nghiên cứu và phát triển các thiết bị điện, thiết kế hệ thống điện và mạch điện có độ phức tạp thấp.",
+        "a": true
+      },
+      {
+        "t": "c) Người vận hành hệ thống không cần kỹ năng giám sát thời gian thực.",
+        "a": false
+      },
+      {
+        "t": "d) Vận hành hệ thống điện thông minh yêu cầu theo dõi và xử lý dữ liệu liên tục.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 13: Từ việc quan sát đồ thị biểu diễn ba dòng điện xoay chiều trong hệ thống điện ba pha, học sinh tiến hành phân tích các đặc trưng về tần số, độ lệch pha và cấu tạo nguồn phát của hệ thống. Các phát biểu dưới đây là đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Dòng điện xoay chiều ba pha gồm ba dòng điện có cùng tần số.",
+        "a": true
+      },
+      {
+        "t": "b) Ba dòng điện ba pha luôn cùng pha nhau trong mọi trường hợp.",
+        "a": false
+      },
+      {
+        "t": "c) Ba dòng điện ba pha lệch nhau một góc 120°.",
+        "a": true
+      },
+      {
+        "t": "d) Hệ ba pha được tạo ra từ một nguồn duy nhất nhưng có ba cuộn dây.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 14: Trong quá trình học bài “Mạch điện xoay chiều ba pha”, học sinh quan sát mô hình cấu tạo máy phát điện và thảo luận về vai trò của stato, roto và các cuộn dây trong quá trình tạo ra dòng điện. Dựa trên nội dung đó, hãy xác định tính đúng hoặc sai của các nhận định sau:",
+    "items": [
+      {
+        "t": "a) Stato gồm ba cuộn dây AX, BY, CZ đặt lệch nhau 120°.",
+        "a": true
+      },
+      {
+        "t": "b) Roto là phần đứng yên của máy phát.",
+        "a": false
+      },
+      {
+        "t": "c) Dòng điện ba pha được tạo ra do hiện tượng cảm ứng điện từ.",
+        "a": true
+      },
+      {
+        "t": "d) Ba cuộn dây trong stato hoàn toàn giống nhau về kích thước và số vòng dây.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 15: Quan sát nhãn thông số được gắn trên thân vỏ của động cơ điện xoay chiều ba pha, trong nhãn có kí hiệu Y/Δ - 380/220 V; 10,16/17,6 A. Động cơ sử dụng điện lưới có điện áp dây là 220 V. Đâu là câu trả lời đúng trong các gợi ý bên dưới?",
+    "img": "exercises/007/images/CNB3-15DS.png",
+    "items": [
+      {
+        "t": "a) Các pha của động cơ phải nối hình tam giác; dòng điện dây Id = 17,6 A và dòng điện pha Ip = 10,16 A.",
+        "a": true
+      },
+      {
+        "t": "b) Các pha của động cơ phải nối hình sao; dòng điện dây Id = 17,6 A và dòng điện pha Ip = 10,16 A.",
+        "a": false
+      },
+      {
+        "t": "c) Với ký hiệu Y/Δ - 380/220 V, các pha (cuộn dây) của động cơ chỉ được nối hình sao khi điện áp lưới có điện áp dây là 380 V.",
+        "a": true
+      },
+      {
+        "t": "d) Ký hiệu 10,16/17,6 A dùng để chỉ giá trị dòng pha và dòng điện dây tương ứng của động cơ khi các pha của động cơ nối hình sao.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 16: Một nguồn điện xoay chiều ba pha, bốn dây có điện áp dây/pha là 380/220 V; 2,2 kW – 380 V. Để các thiết bị hoạt động bình thường và hệ thống làm việc ở chế độ ba pha đối xứng, hãy xác định các phát biểu sau là đúng hay sai.",
+    "items": [
+      {
+        "t": "a) Sáu bóng đèn nên được chia đều thành ba nhóm, mỗi nhóm gồm hai bóng mắc song song giữa một dây pha và dây trung tính để mỗi bóng làm việc đúng với điện áp định mức 220 V.",
+        "a": true
+      },
+      {
+        "t": "b) Máy bơm nước ba pha phải được nối vào ba dây pha của nguồn điện 380 V, không cần nối với dây trung tính.",
+        "a": true
+      },
+      {
+        "t": "c) Dòng điện chạy qua mỗi pha của nhóm bóng đèn có giá trị khoảng 0,55 A.",
+        "a": true
+      },
+      {
+        "t": "d) Để máy bơm hoạt động đúng điện áp định mức 380 V, cần mắc mỗi pha của động cơ giữa một dây pha và dây trung tính.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 17: Một mạch điện ba pha có sơ đồ như hình dưới đây. Mạch gồm: nguồn điện ba pha bốn dây; điện áp dây Ud = 380 ; tải là một lò điện trở ba pha, điện trở mỗi pha R=19 Ω. Dưới đây là một số nhận định về mạch điện.",
+    "img": "exercises/007/images/CNB3-17DS.png",
+    "items": [
+      {
+        "t": "a) Tải được nối hình sao có dây trung tính.",
+        "a": true
+      },
+      {
+        "t": "b) Điện áp pha được xác định bằng công thức: Up = Ud / √3.",
+        "a": true
+      },
+      {
+        "t": "c) Khi lò điện trở hoạt động, dòng điện pha là 20 A.",
+        "a": false
+      },
+      {
+        "t": "d) Khi tải làm việc với cách nối hình tam giác, dòng điện dây là 40 A.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 18: Một phân xưởng sản xuất quy mô nhỏ được cấp điện từ nguồn ba pha bốn dây đối xứng có điện áp dây/pha là 380/220 V. Phân xưởng có một tải điện ba pha đối xứng là lò sấy có điện áp pha định mức 220 V và điện trở mỗi pha R = 80 Ω, được mắc như sơ đồ hình dưới đây. Sau đây là một số nhận định về mạch điện.",
+    "img": "exercises/007/images/CNB3-18DS.png",
+    "items": [
+      {
+        "t": "a) Tải được nối hình sao.",
+        "a": true
+      },
+      {
+        "t": "b) Quan hệ giữa dòng điện dây và dòng điện pha là Id = √3 Ip.",
+        "a": false
+      },
+      {
+        "t": "c) Khi lò sấy hoạt động, dòng điện pha là 2,75 A.",
+        "a": true
+      },
+      {
+        "t": "d) Khi tải nối hình tam giác, mạch điện vẫn hoạt động bình thường.",
+        "a": false
+      }
+    ]
+  }
+]

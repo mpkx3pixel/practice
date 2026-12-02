@@ -1,0 +1,3098 @@
+{
+  "attempt": {
+    "id": 7473,
+    "mode": "practice",
+    "remaining_ms": null
+  },
+  "answers": {},
+  "questions": [
+    {
+      "id": "h12b01-p1-289",
+      "part": 1,
+      "no": 1,
+      "type": "mc",
+      "stem": "Khi nghiên cứu phản ứng ester hóa giữa ethanoic acid và methanol người ta sử dụng kỹ thuật \"đánh dấu đồng vị\" bằng cách thay cả hai nguyên tử oxygen trong ethanoic acid bằng đồng vị $^{18}$O, trong khi nguyên tử oxygen của methanol vẫn là $^{16}$O (các nguyên tử khác là $^{12}$C và $^{1}$H). Khi phân tích sản phẩm ester bằng phổ khối (MS), xuất hiện tín hiệu m/z cực đại là",
+      "options": ["74.", "78.", "76.", "72."]
+    },
+    {
+      "id": "h12b01-p1-290",
+      "part": 1,
+      "no": 2,
+      "type": "mc",
+      "stem": "Chất béo có nhiều ứng dụng trong thực tiễn như: làm thực phẩm, sản xuât xà phòng. Chất béo tripalmitin phản ứng được với dãy các chất nào sau đây khi đun nóng?\n\nGhi chú: tripalmitin là chất béo của glycerol và palmitic acid.",
+      "options": [
+        "dung dịch NaOH, khí $\\ce{H2}$.",
+        "dung dịch HCl, $\\ce{Cu(OH)2}$.",
+        "dung dịch $\\ce{Br2}$, khí $\\ce{H2}$.",
+        "dung dịch NaOH, dung dịch HCl."
+      ]
+    },
+    {
+      "id": "h12b01-p1-291",
+      "part": 1,
+      "no": 3,
+      "type": "mc",
+      "stem": "Chất nào sau đây là ester ?",
+      "options": ["Oleic acid.", "Ethanol.", "Methyl formate.", "Glycerol."]
+    },
+    {
+      "id": "h12b01-p1-292",
+      "part": 1,
+      "no": 4,
+      "type": "mc",
+      "stem": "Những chất lỏng thường gặp trong đời sống, chất nào là ester?",
+      "options": ["Giấm ăn.", "Dầu ăn.", "Nước mắm.", "Rượu gạo."]
+    },
+    {
+      "id": "h12b01-p1-293",
+      "part": 1,
+      "no": 5,
+      "type": "mc",
+      "stem": "Ester vinyl acetate có công thức là gì?",
+      "options": [
+        "$\\ce{CH2=CHCOOCH3}$.",
+        "$\\ce{HCOOCH3}$.",
+        "$\\ce{CH3COOCH=CH2}$.",
+        "$\\ce{CH3COOCH3}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-294",
+      "part": 1,
+      "no": 6,
+      "type": "mc",
+      "stem": "Isopropyl formate là một ester có trong cà phê Arabica (còn gọi là cà phê chè). Công thức của isopropyl formate là",
+      "options": [
+        "$\\ce{HCOOCH2CH3}$.",
+        "$\\ce{HCOOCH(CH3)2}$.",
+        "$\\ce{HCOOCH3}$.",
+        "$\\ce{HCOOCH2CH2CH3}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-295",
+      "part": 1,
+      "no": 7,
+      "type": "mc",
+      "stem": "Chất nào sau đây không phải là ester?",
+      "options": [
+        "$\\ce{CH3[CH2]14COO[CH2]29CH3}$ (có trong mật ong).",
+        "$\\ce{CH3COOH}$ (có trong giấm ăn).",
+        "$\\ce{CH3COO[CH2]7CH3}$ (có trong quả cam).",
+        "$\\ce{CH3COOCH2C6H5}$ (có trong hoa nhài)."
+      ]
+    },
+    {
+      "id": "h12b01-p1-296",
+      "part": 1,
+      "no": 8,
+      "type": "mc",
+      "stem": "Ethyl acetate là một chất lỏng không màu có mùi dễ chịu và đặc trưng và được sản xuất ở quy mô khá lớn để làm dung môi. Công thức cấu tạo của ethyl acetate là",
+      "options": [
+        "$\\ce{HCOOC2H5}$.",
+        "$\\ce{CH3COOCH3}$.",
+        "$\\ce{C2H5COOCH3}$.",
+        "$\\ce{CH3COOC2H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-297",
+      "part": 1,
+      "no": 9,
+      "type": "mc",
+      "stem": "Ester nào sau đây có mùi thơm của chuối chín ?",
+      "options": [
+        "Isoamyl acetate.",
+        "Propyl acetate.",
+        "Isopropyl acetate.",
+        "Benzyl acetate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-298",
+      "part": 1,
+      "no": 10,
+      "type": "mc",
+      "stem": "Phản ứng giữa $\\ce{C2H5OH}$ với $\\ce{CH3COOH}$ (xúc tác $\\ce{H2SO4}$ đặc, đun nóng) là phản ứng",
+      "options": ["xà phòng hóa.", "ester hóa.", "thủy phân.", "trùng hợp."]
+    },
+    {
+      "id": "h12b01-p1-299",
+      "part": 1,
+      "no": 11,
+      "type": "mc",
+      "stem": "Benzyl acetate có mùi thơm của hoa nhài. Công thức phân tử của benzyl acetate là",
+      "options": [
+        "$\\ce{C9H10O4}$.",
+        "$\\ce{C9H10O2}$.",
+        "$\\ce{C8H10O2}$.",
+        "$\\ce{C9H8O2}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-300",
+      "part": 1,
+      "no": 12,
+      "type": "mc",
+      "stem": "Trong công nghiệp thực phẩm, để tạo hương dứa cho bánh kẹo người ta dùng ester X có công thức cấu tạo $\\ce{CH3CH2COOC2H5}$. Tên gọi của X là :",
+      "options": [
+        "methyl acetate.",
+        "methyl propionate.",
+        "propyl acetate.",
+        "ethyl propionate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-301",
+      "part": 1,
+      "no": 13,
+      "type": "mc",
+      "stem": "Chất nào dưới đây không phản ứng với dung dịch NaOH trong điều kiện thích hợp?",
+      "options": ["Acetic acid.", "Phenol.", "Methanol.", "Methyl acetate."]
+    },
+    {
+      "id": "h12b01-p1-302",
+      "part": 1,
+      "no": 14,
+      "type": "mc",
+      "stem": "Phản ứng nào sau đây được gọi là phản ứng ester hóa?",
+      "options": [
+        "Thủy phân ester trong môi trường kiềm.",
+        "Thủy phân ester trong môi trường acid.",
+        "Phản ứng điều chế ester từ carboxylic acid và alcohol.",
+        "Phản ứng hydrogen hóa chất béo chứa gốc acid không no."
+      ]
+    },
+    {
+      "id": "h12b01-p1-303",
+      "part": 1,
+      "no": 15,
+      "type": "mc",
+      "stem": "Ester nào sau đây tác dụng với dung dịch NaOH thu được sodium acetate ?",
+      "options": [
+        "$\\ce{CH3COOC2H5}$.",
+        "$\\ce{C2H5COOCH3}$.",
+        "$\\ce{HCOOCH3}$.",
+        "$\\ce{HCOOC2H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-304",
+      "part": 1,
+      "no": 16,
+      "type": "mc",
+      "stem": "Xét cấu tạo và tên gọi nào sau đây không đúng?",
+      "options": [
+        "$\\ce{CH3COOC2H5}$: ethyl acetate.",
+        "$\\ce{CH3COOCH2C6H5}$: phenyl acetate.",
+        "$\\ce{CH2=CHCOOCH3}$: methyl acrylate.",
+        "$\\ce{HCOOCH=CH2}$: vinyl formate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-305",
+      "part": 1,
+      "no": 17,
+      "type": "mc",
+      "stem": "Isoamyl acetate là ester có mùi chuối chín. Công thức phân tử của isoamyl acetate là",
+      "options": [
+        "$\\ce{C7H14O2}$.",
+        "$\\ce{C6H12O2}$.",
+        "$\\ce{C4H8O2}$.",
+        "$\\ce{C5H10O2}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-306",
+      "part": 1,
+      "no": 18,
+      "type": "mc",
+      "stem": "Ứng với công thức phân tử $\\ce{C3H6O2}$ có bao nhiêu đồng phân là ester ?",
+      "options": ["3.", "4.", "2.", "1."]
+    },
+    {
+      "id": "h12b01-p1-307",
+      "part": 1,
+      "no": 19,
+      "type": "mc",
+      "stem": "Ester X có công thức phân tử $\\ce{C4H8O2}$. Thủy phân X trong dung dịch NaOH vừa đủ, thu được sản phẩm gồm sodium propionate và alcohol Y. Số nguyên tử H trong phân tử Y là",
+      "options": ["3.", "4.", "5.", "7."]
+    },
+    {
+      "id": "h12b01-p1-308",
+      "part": 1,
+      "no": 20,
+      "type": "mc",
+      "stem": "Thủy phân ester X $\\ce{(C4H8O2)}$ trong dung dịch $\\ce{H2SO4}$ loãng, đun nóng, thu được sản phẩm gồm acetic acid và chất hữu cơ Y. Công thức của Y là",
+      "options": [
+        "$\\ce{C2H5OH}$.",
+        "$\\ce{CH3COOH}$.",
+        "HCOOH.",
+        "$\\ce{CH3OH}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-309",
+      "part": 1,
+      "no": 21,
+      "type": "mc",
+      "stem": "Ester X có công thức phân tử $\\ce{C5H10O2}$. Thủy phân X trong dung dịch $\\ce{H2SO4}$ loãng, đun nóng, thu được ethyl alcohol và chất hữu cơ Y. Công thức của Y là",
+      "options": [
+        "HCOOH.",
+        "$\\ce{C3H7COOH}$.",
+        "$\\ce{C2H5COOH}$.",
+        "$\\ce{CH3COOH}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-310",
+      "part": 1,
+      "no": 22,
+      "type": "mc",
+      "stem": "Khi đun nóng chất X có công thức phân tử $\\ce{C4H8O2}$ với dung dịch NaOH thu được $\\ce{C2H5COONa}$. Công thức cấu tạo của X là",
+      "options": [
+        "$\\ce{CH3COOC3H7}$.",
+        "$\\ce{CH3COOCH3}$.",
+        "$\\ce{C2H5COOCH3}$.",
+        "$\\ce{CH3COOC2H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-311",
+      "part": 1,
+      "no": 23,
+      "type": "mc",
+      "stem": "X là hợp chất đơn chức có công thức phân tử là $\\ce{C3H6O2}$. Chất X tác dụng với dung dịch NaOH đun nóng, thu được methyl alcohol. Chất X có tên gọi là :",
+      "options": [
+        "ethyl formate.",
+        "methyl acetate.",
+        "propyl alcohol.",
+        "propanoic acid."
+      ]
+    },
+    {
+      "id": "h12b01-p1-312",
+      "part": 1,
+      "no": 24,
+      "type": "mc",
+      "stem": "Thủy phân hoàn toàn hỗn hợp gồm $\\ce{HCOOCH3}$ và $\\ce{CH3COOCH3}$ trong dung dịch KOH thì thu được sản phẩm hữu cơ gồm",
+      "options": [
+        "2 muối và 2 alcohol.",
+        "1 muối và 1 alcohol.",
+        "2 muối và 1 alcohol.",
+        "1 muối và 2 alcohol."
+      ]
+    },
+    {
+      "id": "h12b01-p1-314",
+      "part": 1,
+      "no": 25,
+      "type": "mc",
+      "stem": "Cho các chất X, Y, Z, T là một trong số các chất (không theo thứ tự): ethyl acetate; propan-1-ol; acetic acid; methyl formate. Nhiệt độ sôi của chúng được ghi trong bảng sau :\n\n[[TABLE:[[\"Chất\", \"X\", \"Y\", \"Z\", \"T\"], [\"Nhiệt độ sôi (°C)\", \"31,5\", \"77,1\", \"118,2\", \"97,2\"]]]]\n\nPhát biểu nào sau đây đúng ?",
+      "options": [
+        "Chỉ Y và Z tác dụng được với dung dịch NaOH.",
+        "Sử dụng phương pháp chiết để tách X ra khỏi hỗn hợp X và T.",
+        "Chỉ có Z, T tan tốt trong nước do tạo được liên kết hydrogen với nước.",
+        "Z có trong thành phần của giấm ăn với nồng độ 2% - 5%."
+      ]
+    },
+    {
+      "id": "h12b01-p1-315",
+      "part": 1,
+      "no": 26,
+      "type": "mc",
+      "stem": "Trong phân tử ester (X) no, đơn chức, mạch hở có thành phần carbon chiếm 48,65% khối lượng. Công thức phân tử của X là",
+      "options": [
+        "$\\ce{C2H4O2}$.",
+        "$\\ce{C3H6O2}$.",
+        "$\\ce{C4H8O2}$.",
+        "$\\ce{C5H10O2}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-317",
+      "part": 1,
+      "no": 27,
+      "type": "mc",
+      "stem": "So với các acid, alcohol có cùng số nguyên tử carbon thì ester có nhiệt độ sôi",
+      "options": [
+        "thấp hơn do khối lượng phân tử của ester nhỏ hơn nhiều.",
+        "thấp hơn do giữa các phân tử ester không tồn tại liên kết hydrogen.",
+        "cao hơn do giữa các phân tử ester có liên kết hydrogen bền vững.",
+        "cao hơn do khối lượng phân tử của ester lớn hơn nhiều."
+      ]
+    },
+    {
+      "id": "h12b01-p1-318",
+      "part": 1,
+      "no": 28,
+      "type": "mc",
+      "stem": "Đun nóng 0,1 mol một ester đơn chức X với 135 mL dung dịch NaOH 1M đến khi phản ứng xảy ra hoàn toàn, cô cạn dung dịch thu được ethyl alcohol và 8,2 gam rắn khan. Công thức cấu tạo của X là",
+      "options": [
+        "$\\ce{CH3COOC2H5}$.",
+        "$\\ce{HCOOCH3}$.",
+        "$\\ce{HCOOC2H5}$.",
+        "$\\ce{C2H3COOC2H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-319",
+      "part": 1,
+      "no": 29,
+      "type": "mc",
+      "stem": "Đun nóng 6,0 gam acetic acid với 5,75 gam ethyl alcohol có $\\ce{H2SO4}$ đặc làm xúc tác. Khối lượng ester tạo thành khi hiệu suất phản ứng 80% là :",
+      "options": ["7,04 gam.", "4,4 gam.", "8,8 gam.", "11,04 gam."]
+    },
+    {
+      "id": "h12b01-p1-320",
+      "part": 1,
+      "no": 30,
+      "type": "mc",
+      "stem": "Methyl butanoate là một ester có mùi táo. Khi đun nóng hỗn hợp 17,6 gam butanoic acid và 4,8 gam methyl alcohol với xúc tác $\\ce{H2SO4}$ đặc, thu được m gam methyl butanoate. Biết hiệu suất phản ứng đạt 75%. Giá trị của m là",
+      "options": ["15,300.", "11,475.", "24,586.", "18,765."]
+    },
+    {
+      "id": "h12b01-p1-321",
+      "part": 1,
+      "no": 31,
+      "type": "mc",
+      "stem": "Cocaine có công thức phân tử $\\ce{C17H21NO4}$.\n\n[[IMG:h12p1_image9]]\n\nCocaine là chất gây nghiện, có thể gây lệ thuộc sau khi sử dụng chỉ trong một thời gian ngắn. Các tác hại khác bao gồm tăng nguy cơ đột qụy, nhồi máu cơ tim, tổn thương phổi và có thể đột tử do nguyên nhân tim mạch. Cocain có công thức cấu tạo sau :\n\nCho 1 mol cocaine phản ứng hoàn toàn với dung dịch NaOH, tổng khối lượng muối có trong dung dịch sau phản ứng là m gam. Giá trị của m là",
+      "options": ["351.", "240.", "368.", "334."]
+    },
+    {
+      "id": "h12b01-p1-322",
+      "part": 1,
+      "no": 32,
+      "type": "mc",
+      "stem": "Xà phòng hóa hoàn toàn 3,7 gam $\\ce{HCOOC2H5}$ bằng một lượng vừa đủ dung dịch NaOH đun nóng. Cô cạn dung dịch sau phản ứng, thu được m gam muối khan. Giá trị của m là",
+      "options": ["5,2.", "3,2.", "3,4.", "4,8."]
+    },
+    {
+      "id": "h12b01-p1-324",
+      "part": 1,
+      "no": 33,
+      "type": "mc",
+      "stem": "Hợp chất E được điều chế từ alcohol X và acid Y (biết Y là hợp chất tạp chức chứa vòng benzene). E có trong thành phần của một số thuốc giảm đau, xoa bóp, cao dán,. dùng để điều trị đau lưng, căng cơ, bong gân,. Thành phần về khối lượng các nguyên tố trong E như sau: 63,16%C, 5,26%H và 31,58%O. Phổ IR của E ngoài vùng hấp thụ với peak đặc trưng của liên kết C=O (số sóng 1750-1735 cm$^{-1}$), liên kết C-O (số sóng 1300-1000 cm$^{-1}$) còn có peak đặc trưng của liên kết O-H (số sóng 3650 - 3200 cm$^{-1}$). Từ phổ MS, xác định được E có phân tử khối là 152. Cho các phát biểu sau:\n\n(1) X là methyl alcohol.\n\n(2) Tổng số nguyên tử trong phân tử E là 20.\n\n(3) Y có nhóm -OH và -COOH.\n\n(4) 1 mol Y tác dụng vừa đủ với 2 mol NaOH.\n\nSố phát biểu đúng là",
+      "options": ["2.", "1.", "4.", "3."]
+    },
+    {
+      "id": "h12b01-p1-326",
+      "part": 1,
+      "no": 34,
+      "type": "mc",
+      "stem": "Chất béo là",
+      "options": [
+        "triester của glycerol với acid béo.",
+        "triester của acid hữu cơ và glycerol.",
+        "ester của acid béo và alcohol đa chức.",
+        "hợp chất hữu cơ chứa C, H, N, O."
+      ]
+    },
+    {
+      "id": "h12b01-p1-327",
+      "part": 1,
+      "no": 35,
+      "type": "mc",
+      "stem": "Triester của glycerol với acid nào sau đây là chất béo?",
+      "options": [
+        "acetic acid.",
+        "acrylic acid.",
+        "Oleic acid.",
+        "formic acid."
+      ]
+    },
+    {
+      "id": "h12b01-p1-328",
+      "part": 1,
+      "no": 36,
+      "type": "mc",
+      "stem": "Chất nào sau đây thuộc loại chất béo?",
+      "options": [
+        "$\\ce{(CH3COO)3C3H5}$.",
+        "$\\ce{(C16H33COO)2C2H4}$.",
+        "$\\ce{(C15H31COO)3C4H7}$.",
+        "$\\ce{(C17H29COO)3C3H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-329",
+      "part": 1,
+      "no": 37,
+      "type": "mc",
+      "stem": "Palmitic acid là một acid béo bão hòa phổ biến trong động vật và thực vật. Công thức của palmitic acid là",
+      "options": [
+        "$\\ce{C17H33COOH}$.",
+        "$\\ce{C17H35COOH}$.",
+        "$\\ce{C15H31COOH}$.",
+        "$\\ce{C17H31COOH}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-330",
+      "part": 1,
+      "no": 38,
+      "type": "mc",
+      "stem": "Phát biểu nào không đúng về chất béo?",
+      "options": [
+        "Chất béo không tan trong nước và nặng hơn nước.",
+        "Chất béo là triester của acid béo với glycerol.",
+        "Trong công nghiệp, chất béo được sử dụng làm nguyên liệu sản xuất xà phòng và glycerol.",
+        "Hydrogen hóa chất béo lỏng thu được chất béo rắn. Điều này thuận lợi cho vận chuyển, bảo quản và làm nguyên liệu sản xuất bơ nhân tạo, xà phòng."
+      ]
+    },
+    {
+      "id": "h12b01-p1-331",
+      "part": 1,
+      "no": 39,
+      "type": "mc",
+      "stem": "Loại dầu mỡ nào không thuộc loại lipid?",
+      "options": ["Dầu cá.", "Mỡ động vật.", "Dầu thực vật.", "Dầu diesel."]
+    },
+    {
+      "id": "h12b01-p1-332",
+      "part": 1,
+      "no": 40,
+      "type": "mc",
+      "stem": "Phản ứng hóa học đặc trưng của chất béo là",
+      "options": [
+        "phản ứng trùng hợp.",
+        "phản ứng thủy phân.",
+        "phản ứng cộng.",
+        "phản ứng thế."
+      ]
+    },
+    {
+      "id": "h12b01-p1-333",
+      "part": 1,
+      "no": 41,
+      "type": "mc",
+      "stem": "Thủy phân tripalmitin $\\ce{((C15H31COO)3C3H5)}$ trong dung dịch NaOH, đun nóng thu được alcohol có công thức hoá học là",
+      "options": [
+        "$\\ce{C2H5OH}$.",
+        "$\\ce{CH3OH}$.",
+        "$\\ce{C3H5(OH)3}$.",
+        "$\\ce{C2H4(OH)2}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-334",
+      "part": 1,
+      "no": 42,
+      "type": "mc",
+      "stem": "Bơ thực vật (chất béo no, ở dạng rắn) có thể được tạo ra từ dầu thực vật (chất béo không no, ở dạng lỏng) bằng phản ứng hóa học nào sau đây?",
+      "options": [
+        "Xà phòng hoá.",
+        "Thuỷ phân.",
+        "Hydrogen hoá.",
+        "Hydrate hoá."
+      ]
+    },
+    {
+      "id": "h12b01-p1-335",
+      "part": 1,
+      "no": 43,
+      "type": "mc",
+      "stem": "Phát biểu nào sau đây sai?",
+      "options": [
+        "Palmitic acid là acid béo no.",
+        "Công thức phân tử của ethyl acetate là $\\ce{C4H8O2}$.",
+        "Chất béo là diester của glycerol.",
+        "Thành phần chính của dầu dừa là chất béo."
+      ]
+    },
+    {
+      "id": "h12b01-p1-336",
+      "part": 1,
+      "no": 44,
+      "type": "mc",
+      "stem": "Cho 1 mol chất béo X tác dụng với dung dịch NaOH dư, thu được 1 mol glycerol, 2 mol sodium palmitate và 1 mol sodium stearate. Phát biểu nào sau đây không đúng?",
+      "options": [
+        "Phân tử khối của X là 834.",
+        "X không tác dụng được với nước bromine.",
+        "Số công thức cấu tạo phù hợp của X là 2.",
+        "Ở điều kiện thường, X ở trạng thái lỏng."
+      ]
+    },
+    {
+      "id": "h12b01-p1-337",
+      "part": 1,
+      "no": 45,
+      "type": "mc",
+      "stem": "Chất béo là thức ăn quan trọng của con người, là nguồn cung cấp dinh dưỡng và năng lượng đáng kể cho cơ thể hoạt động. Ngoài ra một lượng lớn chất béo được dùng trong công nghiệp để sản xuất",
+      "options": [
+        "xà phòng và glycerol.",
+        "glucose và glycerol.",
+        "xà phòng và ethanol.",
+        "glucose và ethanol."
+      ]
+    },
+    {
+      "id": "h12b01-p1-338",
+      "part": 1,
+      "no": 46,
+      "type": "mc",
+      "stem": "Arachidonic acid là một acid béo có trong phospholipid ở cơ xương, có cấu tạo như sau:\n\n[[IMG:h12p1_image13]]\n\nSố nguyên tử hydrogen trong một phân tử arachidonic acid là",
+      "options": ["30.", "34.", "20.", "32."]
+    },
+    {
+      "id": "h12b01-p1-339",
+      "part": 1,
+      "no": 47,
+      "type": "mc",
+      "stem": "X là isopropyl formate, X có trong cà phê Arabica. Chất Y có công thức phân tử $\\ce{C4H6O4}$. Khi thủy phân Y trong môi trường acid thu được 1 alcohol và 1 carboxylic acid.\n\nTrong các phát biểu sau đây:\n\n(a) Công thức cấu tạo của X là $\\ce{HCOOCH(CH3)2}$.\n\n(b) Có 3 đồng phân ester khác cùng công thức phân tử với X.\n\n(c) Chất Y có hai công thức cấu tạo phù hợp.\n\n(d) X và Y đều là ester no, mạch hở.\n\n(e) Cả hai chất X, Y đều tác dụng với hydrogen có xúc tác ở điều kiện thích hợp.\n\nSố phát biểu đúng là",
+      "options": ["2.", "3.", "4.", "5."]
+    },
+    {
+      "id": "h12b01-p1-340",
+      "part": 1,
+      "no": 48,
+      "type": "mc",
+      "stem": "[[IMG:h12p1_image64]]Tiến hành phản ứng ester hóa với chất tham gia là ethanol và acetic acid dư. Sau khi phản ứng kết thúc, acetic acid dư và sản phẩm được tách ra bằng phương pháp chiết. Nước và ether được thêm vào hỗn hợp sau phản ứng theo trình tự, sau đó đổ vào phễu chiết, hiện tượng như hình bên.\n\nMô tả nào sau đây về phản ứng và quá trình chiết là sai?",
+      "options": [
+        "Lớp trên cùng trong phễu chiết là lớp ether.",
+        "Ether được thêm vào trong quá trình thí nghiệm có thể được thay thế bằng acetone.",
+        "Ethyl acetate và ether có thể trộn lẫn với nhau nên ether được dùng để dung môi chiết.",
+        "Thêm một lượng nhỏ sulfuric acid đậm đặc giúp phản ứng ester hóa diễn ra nhanh hơn."
+      ]
+    },
+    {
+      "id": "h12b01-p1-342",
+      "part": 1,
+      "no": 49,
+      "type": "mc",
+      "stem": "Hợp chất hữu cơ X chứa một loại nhóm chức, có thành phần nguyên tố gồm: 54,54% C; 9,10% H và 36,36% O. Cho phổ khối lượng MS và phổ hồng ngoại IR của chất hữu cơ X như sau:\n\n[[IMG:h12p1_image65]]\n\nKết quả phổ MS cho biết X có chứa mảnh $\\ce{CH3CO+}$.\n\nPhát biểu nào sau đây sai?",
+      "options": [
+        "X có phân tử khối là 88.",
+        "Tên gọi của X là methyl propionate.",
+        "X có nhiệt độ sôi thấp hơn nhiệt độ sôi của butanoic acid.",
+        "Thuỷ phân hoàn toàn X trong môi trường kiềm thu được chất lỏng Y có khối lượng phân tử là 46 amu."
+      ]
+    },
+    {
+      "id": "h12b01-p1-343",
+      "part": 1,
+      "no": 50,
+      "type": "mc",
+      "stem": "Nhiều loại bơ thực vật (chất béo no ở dạng rắn) được tạo ra bởi quá trình hydrogen hóa dầu thực vật (chất béo không no ở dạng lỏng). Quá trình hydrogen hoá được thực hiện bằng cách dẫn khí $\\ce{H2}$ vào bể kín chứa chất béo lỏng ở nhiệt độ 150 - 200 °C và sử dụng các lưới làm bằng kim loại Ni (chất xúc tác) để khuấy trộn liên tục.\n\nCho các nhận định sau:\n\n(a) So với dầu thực vật, bơ thực vật chứa ít liên kết π hơn nên khó bị oxi hoá và khó bị ôi khét hơn.\n\n(b) Sự khuấy trộn giữa chất béo, khí hydrogen bằng lưới Ni làm tăng tốc độ phản ứng hydrogen hoá.\n\n(c) Trong phản ứng hydrogen hoá chất béo lỏng, các liên kết π trong chất béo lỏng sẽ chuyển hết thành liên kết σ.\n\n(d) Phản ứng hydrogen hoá chất béo lỏng không ảnh hưởng đến các nhóm chức ester trong chất béo lỏng.\n\nSố nhận định đúng là",
+      "options": ["1.", "2.", "3.", "4."]
+    },
+    {
+      "id": "h12b01-p1-345",
+      "part": 1,
+      "no": 51,
+      "type": "mc",
+      "stem": "[[IMG:h12p1_image4_jpe]]Phản ứng ester hoá giữa salicylic acid với methanol (xúc tác sulfuric acid đặc) thu được methyl salicylate. Methyl salicylate trộn với một số loại tinh dầu (thành phần chủ yếu là các dẫn xuất terpene $\\ce{C10H16}$, $\\ce{C15H24}$ chứa nhóm chức alcohol, aldehyde, ester, ketone)\n\nđược sử dụng làm thuốc giảm đau.\n\nCho các nhận định sau:\n\n(a) Salicylic acid chứa đồng thời nhóm carboxyl và nhóm hydroxyl.\n\n(b) Phản ứng tổng hợp methyl salicylate từ salicylic acid và methanol (xúc tác $\\ce{H2SO4}$ đặc) là phản ứng thuận nghịch.\n\n(c) Methyl salicylate phản ứng được với NaOH trong dung dịch theo tỉ lệ mol 1 : 2.\n\n(d) Tinh dầu hoà tan tốt methyl salicylate do tạo phản ứng được với methyl salicylate.\n\nSố nhận định đúng là",
+      "options": ["1.", "2.", "3.", "4."]
+    },
+    {
+      "id": "h12b01-p1-346",
+      "part": 1,
+      "no": 52,
+      "type": "mc",
+      "stem": "Sáp Carnauba là một loại sáp thực vật thu được từ lá cây cọ Carnauba của Brazil. Sáp Carnauba có thành phần chính là myricyl cerotate, một ester tạo bởi myricyl alcohol có công thức là $\\ce{CH3[CH2]29OH}$ và cerotic acid là một acid béo có công thức $\\ce{C25H51COOH}$. Sáp Carnauba được sử dụng rộng rãi để đánh bóng sàn nhà, ô tô, đồ nội thất.\n\nCho các phát biểu sau:\n\n(a) Cerotic acid là một acid béo chưa bão hoà.\n\n(b) Công thức phân tử của myricyl cerotate là $\\ce{C56H110O2}$.\n\n(c) Sáp Carnauba có thành phần chính là chất béo.\n\n(d) Thực vật ngăn ngừa mất nước bằng cách phủ sáp trên bề mặt lá của chúng.\n\n(e) Thủy phân hoàn toàn 81,6 gam myricyl cerotate trong môi trường kiềm thu được 43,8 gam myricyl alcohol.\n\nSố phát biểu đúng là",
+      "options": ["2.", "4.", "5.", "3."]
+    },
+    {
+      "id": "h12b01-p1-347",
+      "part": 1,
+      "no": 53,
+      "type": "mc",
+      "stem": "Nhiệt độ sôi của các ester thường thấp và chủ yếu phụ thuộc vào khối lượng phân tử. Trong các ester dưới đây, ester nào có nhiệt độ sôi cao nhất?",
+      "options": [
+        "$\\ce{HCOOCH3}$.",
+        "$\\ce{C2H5COOC2H5}$.",
+        "$\\ce{C2H5COOCH3}$.",
+        "$\\ce{CH3COOCH3}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-349",
+      "part": 1,
+      "no": 54,
+      "type": "mc",
+      "stem": "Dầu mỡ khi chiên rán nhiều lần thường có mùi khó chịu do nguyên nhân chính là dầu mỡ bị",
+      "options": ["oxi hoá.", "thuỷ phân.", "xà phòng hoá.", "hydrogen hoá."]
+    },
+    {
+      "id": "h12b01-p1-350",
+      "part": 1,
+      "no": 55,
+      "type": "mc",
+      "stem": "Thực hiện phản ứng ester hoá sau: $\\ce{CH3COOH}$ và $\\ce{C2H5OH}$, có mặt $\\ce{H2SO4}$ đặc làm xúc tác. Đồ thị nào sau đây biểu diễn sự thay đổi số mol (n) ester theo thời gian (t)?",
+      "options": [
+        "[[IMG:h12p1_image116]].",
+        "[[IMG:h12p1_image117]].",
+        "[[IMG:h12p1_image118]].",
+        "[[IMG:h12p1_image119]]."
+      ]
+    },
+    {
+      "id": "h12b01-p1-351",
+      "part": 1,
+      "no": 56,
+      "type": "mc",
+      "stem": "Ethyl acetate được dùng chủ yếu làm dung môi, chiết, tách các chất, khử caffein của hạt cà phê, trà trong sản xuất đồ uống không caffein...Trong công nghiệp, ethyl acetate được điều chế từ acetaldehyde với sự có mặt của chất xúc tác alkoxide theo phương trình sau:\n\n$\\ce{2CH3CHO -> CH3COOC2H5}$\n\n\n\nTừ nguyên liệu ban đầu là 500 kg acetaldehyde, nếu hiệu suất phản ứng đạt 80% thì khối lượng ethyl acetate thu được là bao nhiêu?",
+      "options": ["400 kg.", "625 kg.", "500 kg.", "320 kg."]
+    },
+    {
+      "id": "h12b01-p1-352",
+      "part": 1,
+      "no": 57,
+      "type": "mc",
+      "stem": "Trên phổ khối lượng (MS) của ester X, peak ion phân tử $\\ce{[M^{+}]}$ có giá trị m/z = 74. Mặt khác thủy phân X trong môi trường kiềm thu được methyl alcohol. Công thức cấu tạo của X là",
+      "options": [
+        "$\\ce{HCOOCH3}$.",
+        "$\\ce{HCOOCH2CH3}$.",
+        "$\\ce{CH3COOCH3}$.",
+        "$\\ce{CH3COOCH2CH3}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-353",
+      "part": 1,
+      "no": 58,
+      "type": "mc",
+      "stem": "Thủy phân ester X $\\ce{(C4H8O2)}$ trong môi trường acid thu được alcohol Y và carboxylic acid Z. Biết Y và Z có cùng số nguyên tử carbon. Tên gọi của ester X là",
+      "options": [
+        "methyl propionate.",
+        "ethyl acetate.",
+        "propyl formate.",
+        "isopropyl formate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-354",
+      "part": 1,
+      "no": 59,
+      "type": "mc",
+      "stem": "Phản ứng đun nóng chất béo với dung dịch kiềm (NaOH hoặc KOH) để thu được glycerol và hỗn hợp muối của các acid béo được gọi là phản ứng",
+      "options": ["xà phòng hóa.", "ester hóa.", "hydrogen hóa.", "lên men."]
+    },
+    {
+      "id": "h12b01-p1-355",
+      "part": 1,
+      "no": 60,
+      "type": "mc",
+      "stem": "Xà phòng hóa ester X có công thức phân tử $\\ce{C4H8O2}$ bằng dung dịch NaOH dư thu được muối Y và alcohol Z (bậc II). Công thức cấu tạo thu gọn của X là",
+      "options": [
+        "$\\ce{HCOOCH(CH3)2}$.",
+        "$\\ce{CH3CH2COOCH3}$.",
+        "$\\ce{CH3COOC2H5}$.",
+        "$\\ce{HCOOCH2CH2CH3}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-356",
+      "part": 1,
+      "no": 61,
+      "type": "mc",
+      "stem": "Trong quá trình điều chế ethyl acetate trong phòng thí nghiệm từ ethanol và acetic acid (với xúc tác $\\ce{H2SO4}$ đặc), hỗn hợp thu được sau phản ứng thường lẫn cả acid dư và alcohol dư. Để tách lớp ester nổi lên trên một cách hiệu quả nhất và loại bỏ phần lớn tạp chất, người ta thường cho hỗn hợp vào phễu chiết và lắc đều với dung dịch nào sau đây?",
+      "options": [
+        "Nước cất.",
+        "NaOH đặc, đun nóng.",
+        "$\\ce{Na2CO3}$ bão hòa.",
+        "Dung dịch HCl loãng."
+      ]
+    },
+    {
+      "id": "h12b01-p1-357",
+      "part": 1,
+      "no": 62,
+      "type": "mc",
+      "stem": "Sắp xếp các chất sau theo chiều giảm dần nhiệt độ sôi: $\\ce{CH3COOH}$ (1), $\\ce{HCOOCH3}$ (2), $\\ce{CH3CH2COOH}$ (3), $\\ce{CH3COOCH3}$ (4), $\\ce{CH3­CH2CH2OH}$ (5).",
+      "options": [
+        "(3) > (5) > (1) > (2) > (4).",
+        "(1) > (3) > (4) > (5) > (2).",
+        "(3) > (1) > (4) > (5) > (2).",
+        "(3) > (1) > (5) > (4) > (2)."
+      ]
+    },
+    {
+      "id": "h12b01-p1-358",
+      "part": 1,
+      "no": 63,
+      "type": "mc",
+      "stem": "Tên gọi của ester có công thức cấu tạo thu gọn $\\ce{CH3COOCH(CH3)2}$ là",
+      "options": [
+        "propyl acetate.",
+        "isopropyl acetate.",
+        "sec-propyl acetate.",
+        "propyl formate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-359",
+      "part": 1,
+      "no": 64,
+      "type": "mc",
+      "stem": "Phát biểu nào sau đây sai?",
+      "options": [
+        "Ethyl acetate có công thức phân tử là $\\ce{C4H8O2}$.",
+        "Methyl acrylate có khả năng tham gia phản ứng cộng $\\ce{Br2}$ trong dung dịch.",
+        "Phân tử methyl methacrylate có một liên kết π.",
+        "Ethyl formate có công thức cấu tạo là $\\ce{HCOOC2H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-360",
+      "part": 1,
+      "no": 65,
+      "type": "mc",
+      "stem": "Ester X có mùi đặc trưng giống mùi táo và có công thức phân tử $\\ce{C5H10O2}$. Thuỷ phân X trong dung dịch NaOH, thu được muối của carboxylic acid không phân nhánh và methanol. Công thức của X là",
+      "options": [
+        "$\\ce{CH3COOCH2CH2CH3}$.",
+        "$\\ce{CH3CH2COOCH2CH3}$.",
+        "$\\ce{CH3CH2CH2COOCH3}$.",
+        "$\\ce{(CH3)2CHCOOCH2CH3}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-361",
+      "part": 1,
+      "no": 66,
+      "type": "mc",
+      "stem": "Khi hydrogen hóa hoàn toàn 1 mol chất béo có CTPT là $\\ce{C55H102O6}$ (được tạo từ 2 gốc acid béo thường gặp khác nhau) thì số mol $\\ce{H2}$ cần dùng là",
+      "options": ["3 mol.", "1 mol.", "2 mol.", "1,5 mol."]
+    },
+    {
+      "id": "h12b01-p1-362",
+      "part": 1,
+      "no": 67,
+      "type": "mc",
+      "stem": "Phản ứng thủy phân chất ester trong môi trường kiềm gọi là phản ứng",
+      "options": ["ester hóa.", "xà phòng hóa.", "trung hòa.", "trùng ngưng."]
+    },
+    {
+      "id": "h12b01-p1-363",
+      "part": 1,
+      "no": 68,
+      "type": "mc",
+      "stem": "Chất nào sau đây là một ester, thường được sử dụng làm hương liệu trong thực phẩm?",
+      "options": ["CH₃COOH", "C₂H₅OH", "CH₃COOC₂H₅", "CH₃COONa."]
+    },
+    {
+      "id": "h12b01-p1-364",
+      "part": 1,
+      "no": 69,
+      "type": "mc",
+      "stem": "Tổng số nguyên tử H có trong một phân tử chất béo (tạo từ palmitic acid và oleic acid theo tỷ lệ mol 1: 2) là",
+      "options": ["97.", "102.", "101.", "106"]
+    },
+    {
+      "id": "h12b01-p1-366",
+      "part": 1,
+      "no": 70,
+      "type": "mc",
+      "stem": "Vinyl propionate có công thức là:",
+      "options": [
+        "$\\ce{CH3COOCH=CH2}$.",
+        "$\\ce{CH3COOCH3}$.",
+        "$\\ce{CH3CH2COOCH=CH2}$.",
+        "$\\ce{HCOOC2H5}$"
+      ]
+    },
+    {
+      "id": "h12b01-p1-367",
+      "part": 1,
+      "no": 71,
+      "type": "mc",
+      "stem": "Sáp ong do ong thợ tiết ra, xây dựng thành tổ ong để lưu trữ mật ong và bảo vệ ấu trùng. Sáp ong có thành phần chính là triacontanyl palmitate $\\ce{(C15H31COOC30H61)}$. Ester này thuộc loại",
+      "options": [
+        "không no, đa chức.",
+        "không no, đơn chức.",
+        "no, đơn chức.",
+        "no, đa chức."
+      ]
+    },
+    {
+      "id": "h12b01-p1-368",
+      "part": 1,
+      "no": 72,
+      "type": "mc",
+      "stem": "Một người thợ sơn cần lựa chọn một dung môi dễ bay hơi và có độ phân cực kém pha vào sơn giúp sơn nhanh khô khi sử dụng. Chất nào sau đây phù hợp ?",
+      "options": ["Glucose", "Nước", "Acetic acid", "Isoamyl acetate."]
+    },
+    {
+      "id": "h12b01-p1-369",
+      "part": 1,
+      "no": 73,
+      "type": "mc",
+      "stem": "Một hỗn hợp X gồm hai chất hữu cơ đơn chức. Cho X phản ứng vừa đủ với 500 ml dung dịch KOH 1M. Sau phản ứng, thu được hỗn hợp Y gồm hai muối của hai carboxylic acid và một alcohol. Cho toàn bộ lượng alcohol thu được ở trên tác dụng với Na (dư), sinh ra 3,7185 lít $\\ce{H2}$ (đkc). Hỗn hợp X gồm",
+      "options": [
+        "một ester và một alcohol.",
+        "hai ester.",
+        "một acid và một alcohol.",
+        "một acid và một ester."
+      ]
+    },
+    {
+      "id": "h12b01-p1-370",
+      "part": 1,
+      "no": 74,
+      "type": "mc",
+      "stem": "Hợp chất Y có công thức phân tử $\\ce{C4H8O2}$. Khi cho Y tác dụng với dung dịch NaOH sinh ra chất Z có công thức $\\ce{C3H5O2Na}$. Công thức cấu tạo của Y là",
+      "options": [
+        "$\\ce{CH3COOC2H5}$.",
+        "$\\ce{HCOOC3H7}$.",
+        "$\\ce{C2H5COOCH3}$.",
+        "$\\ce{C2H5COOC2H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-371",
+      "part": 1,
+      "no": 75,
+      "type": "mc",
+      "stem": "Tên gọi của ester có công thức cấu tạo thu gọn $\\ce{CH3COOCH=CH2}$ là",
+      "options": [
+        "vinyl acetate.",
+        "methyl formate.",
+        "methyl acrylate.",
+        "ethyl formate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-372",
+      "part": 1,
+      "no": 76,
+      "type": "mc",
+      "stem": "Cho 2 phản ứng sau đây (thu cùng một sản phẩm giống nhau):\n\n[[IMG:h12p1_image159]]\n\nPhát biểu nào sau đây là sai ?",
+      "options": [
+        "Sản phẩm thu được có tên thay thế là isopropyl acetate.",
+        "Phản ứng (1) thuộc loại phản ứng thế.",
+        "Các nguyên tử trong sản phẩm đều thuộc cùng một mặt phẳng.",
+        "Phản ứng (2) là một trong những phương pháp tổng hợp ester."
+      ]
+    },
+    {
+      "id": "h12b01-p1-374",
+      "part": 1,
+      "no": 77,
+      "type": "mc",
+      "stem": "Thuỷ phân ester X trong môi trường kiềm, thu được sodium acetate và ethyl alcohol. Công thức cấu tạo của X là",
+      "options": [
+        "$\\ce{CH3COOC2H5}$.",
+        "$\\ce{C2H3COOC2H5}$.",
+        "$\\ce{CH3COOCH3}$.",
+        "$\\ce{C2H5COOCH3}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-375",
+      "part": 1,
+      "no": 78,
+      "type": "mc",
+      "stem": "Ester X được tạo bởi methyl alcohol và acetic acid. Công thức của X là",
+      "options": [
+        "$\\ce{HCOOC2H5}$.",
+        "$\\ce{CH3COOC2H5}$.",
+        "$\\ce{CH3COOCH3}$.",
+        "$\\ce{HCOOCH3}$"
+      ]
+    },
+    {
+      "id": "h12b01-p1-376",
+      "part": 1,
+      "no": 79,
+      "type": "mc",
+      "stem": "Công thức nào sau đây có thể là công thức của chất béo?",
+      "options": [
+        "$\\ce{C15H31COOCH3}$.",
+        "$\\ce{(C17H33COO)2C2H4}$.",
+        "$\\ce{CH3COOCH2C6H5}$.",
+        "$\\ce{(C17H35COO)3C3H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-377",
+      "part": 1,
+      "no": 80,
+      "type": "mc",
+      "stem": "Có 4 ester no, đơn chức, mạch hở được kí hiệu ngẫu nhiên lần lượt là X, Y, Z, T. Phân tử ester của mỗi chất nêu trên đều tạo bởi các carboxylic acid mạch không phân nhánh và ethyl alcohol. Độ tan của 4 ester được cho ở bảng sau:\n\n[[TABLE:[[\"Ester                   X\", \"Y   Z\", \"T\", \"\", \"\"], [\"Độ tan (g/100 g nước)   8,7\", \"10,5\", \"2,2\", \"4,9\", \"\"]]]]\n\nTrong số 4 ester trên, ester có số lượng carbon nhiều nhất là",
+      "options": ["Y.", "T.", "X.", "Z."]
+    },
+    {
+      "id": "h12b01-p1-378",
+      "part": 1,
+      "no": 81,
+      "type": "mc",
+      "stem": "Công thức cấu tạo của acid béo dưới đây có tên là\n\n[[IMG:h12p1_image170]]",
+      "options": [
+        "Palmitic acid.",
+        "Stearic acid.",
+        "Oleic acid.",
+        "Linoleic acid."
+      ]
+    },
+    {
+      "id": "h12b01-p1-379",
+      "part": 1,
+      "no": 82,
+      "type": "mc",
+      "stem": "Phổ IR của ethyl benzoate $\\ce{(C6H5COOC2H5)}$ như hình sau:\n\n[[IMG:h12p1_image175]]\n\nKết luận nào sau đây không đúng?",
+      "options": [
+        "Số sóng 1726 cm$^{-1}$ là của liên kết C=O trong nhóm –COO–.",
+        "Số sóng 1286 cm$^{-1}$ là của liên kết đơn C–O trong nhóm –COO–.",
+        "Không xuất hiện tín hiệu của nhóm -OH.",
+        "Số sóng 2986 cm$^{-1}$ là của nhóm -OH."
+      ]
+    },
+    {
+      "id": "h12b01-p1-381",
+      "part": 1,
+      "no": 83,
+      "type": "mc",
+      "stem": "Cho khoảng 1 mL dầu thực vật (dầu dừa) vào ống nghiệm chứa 2 mL dung dịch $\\ce{H2SO4}$ 1M (ống thứ nhất) và 5 mL dung dịch NaOH 20% (ống thứ hai, lượng kiềm đã được tính toán lấy dư so với lượng phản ứng), sau đó ngâm trong nồi nước nóng (khoảng $\\ce{70-80^{o}C}$ và khuấy đều.\n\nCho các nhận định sau:\n\n(a) Khi ngâm trong cốc nước nóng và khuấy đều, tại các ống nghiệm đều xảy ra phản ứng thủy phân.\n\n(b) Trong ống nghiệm thứ nhất, luôn xuất hiện váng mỡ khi ngừng khuấy.\n\n(c) Trong ống nghiệm thứ hai, nếu không xuất hiện váng mỡ chứng tỏ phản ứng thủy phân đã xảy ra hoàn toàn.\n\n(d) Sau một thời gian thí nghiệm, lượng $\\ce{H2SO4}$ và NaOH trong các ống nghiệm đều giảm đi.\n\nSố nhận định đúng là",
+      "options": ["1.", "2.", "3.", "4."]
+    },
+    {
+      "id": "h12b01-p1-382",
+      "part": 1,
+      "no": 84,
+      "type": "mc",
+      "stem": "[[IMG:h12p1_image16_jpe]]Geranyl acetate là chất lỏng có màu vàng có mùi thơm của hoa hồng. Geranyl acetate\n\nlà một thành phần tự nhiên của hơn 60 loại tinh dầu và có nhiều trong tinh dầu hoa hồng.\n\nCho các nhận định sau:\n\n(a) Liên kết C=C số (1) trong geranyl acetate có cấu trúc dạng trans-.\n\n(b) Trong phân tử geranyl acetate, carbon chiếm khoảng 73,47% theo khối lượng.\n\n(c) Độ tan của geranyl acetate trong một số dung môi hữu cơ như rượu và dầu lớn hơn trong nước.\n\n(d) Thuỷ phân geranyl acetate trong dung dịch NaOH, thu được muối và alcohol.\n\nSố nhận định đúng là",
+      "options": ["1.", "2.", "3.", "4."]
+    },
+    {
+      "id": "h12b01-p1-383",
+      "part": 1,
+      "no": 85,
+      "type": "mc",
+      "stem": "Thuỷ phân methyl acetate trong dung dịch KOH, thu được alcohol nào sau đây?",
+      "options": [
+        "$\\ce{CH3OH}$.",
+        "$\\ce{C3H7OH}$.",
+        "$\\ce{CH3CHO}$.",
+        "$\\ce{C2H5OH}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-384",
+      "part": 1,
+      "no": 86,
+      "type": "mc",
+      "stem": "Trong thí nghiệm điều chế ethyl acetate, bạn HS cần lấy 24 mL ethanol 96°. Trong các dụng cụ sau đây thì dụng cụ nào phù hợp với thao tác trên ?\n\n[[IMG:h12p1_image208]]",
+      "options": ["(1).", "(2).", "(3).", "(4)."]
+    },
+    {
+      "id": "h12b01-p1-386",
+      "part": 1,
+      "no": 87,
+      "type": "mc",
+      "stem": "Bảng dưới đây cho biết mùi đặc trưng của một số ester được dùng làm hương liệu thực phẩm, mỹ phẩm.\n\n[[TABLE:[[\"Ester\", \"Công thức\", \"Mùi đặc trưng\"], [\"Isoamyl acetate\", \"$\\\\ce{CH3COOCH2CH2CH(CH3)2}$\", \"chuối chín\"], [\"Ethyl butanoate\", \"$\\\\ce{CH3CH2CH2COOC2H5}$\", \"dứa\"], [\"Benzyl acetate\", \"$\\\\ce{CH3COOCH2C6H5}$\", \"hoa nhài\"], [\"Methyl butanoate\", \"$\\\\ce{CH3CH2CH2COOCH3}$\", \"táo\"], [\"Propyl acetate\", \"$\\\\ce{CH3COOCH2CH2CH3}$\", \"lê\"], [\"Octyl acetate\", \"$\\\\ce{CH3COO[CH2]7CH3}$\", \"cam\"], [\"Geranyl acetate\", \"(ester của geraniol)\", \"hoa hồng\"]]]]\n\nEster ethyl butanoate có mùi",
+      "options": ["hoa nhài.", "lê.", "táo.", "dứa."]
+    },
+    {
+      "id": "h12b01-p1-392",
+      "part": 1,
+      "no": 88,
+      "type": "mc",
+      "stem": "Công thức chung của ester no, đơn chức, mạch hở là",
+      "options": [
+        "$\\ce{C_nH_{2n-2}O2}$ (n ≥ 3).",
+        "$\\ce{C_nH_{2n+2}O}$ (n ≥ 1).",
+        "$\\ce{C_nH_{2n}O}$ (n ≥ 1).",
+        "$\\ce{C_nH_{2n}O2}$ (n ≥ 2)."
+      ]
+    },
+    {
+      "id": "h12b01-p1-393",
+      "part": 1,
+      "no": 89,
+      "type": "mc",
+      "stem": "Ester thường",
+      "options": [
+        "tan tốt trong nước.",
+        "nặng hơn nước, tan vô hạn trong nước.",
+        "nhẹ hơn nước, ít tan trong nước.",
+        "là chất rắn ở điều kiện thường."
+      ]
+    },
+    {
+      "id": "h12b01-p1-394",
+      "part": 1,
+      "no": 90,
+      "type": "mc",
+      "stem": "Phản ứng thuỷ phân ester trong môi trường acid là phản ứng",
+      "options": [
+        "một chiều.",
+        "oxi hoá hoàn toàn.",
+        "trùng hợp.",
+        "thuận nghịch."
+      ]
+    },
+    {
+      "id": "h12b01-p1-395",
+      "part": 1,
+      "no": 91,
+      "type": "mc",
+      "stem": "Tên gọi của $\\ce{HCOOC2H5}$ là",
+      "options": [
+        "ethyl acetate.",
+        "methyl acetate.",
+        "ethyl formate.",
+        "methyl formate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-396",
+      "part": 1,
+      "no": 92,
+      "type": "mc",
+      "stem": "Acid béo là carboxylic acid đơn chức có",
+      "options": [
+        "mạch carbon ngắn, phân nhánh.",
+        "hai nhóm –COOH.",
+        "vòng benzene.",
+        "số nguyên tử carbon chẵn, mạch dài, không phân nhánh."
+      ]
+    },
+    {
+      "id": "h12b01-p1-397",
+      "part": 1,
+      "no": 93,
+      "type": "mc",
+      "stem": "Công thức của stearic acid là",
+      "options": [
+        "$\\ce{C15H31COOH}$.",
+        "$\\ce{C17H33COOH}$.",
+        "$\\ce{C17H35COOH}$.",
+        "$\\ce{C17H31COOH}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-398",
+      "part": 1,
+      "no": 94,
+      "type": "mc",
+      "stem": "Công thức của oleic acid là",
+      "options": [
+        "$\\ce{C15H31COOH}$.",
+        "$\\ce{C17H35COOH}$.",
+        "$\\ce{C17H33COOH}$.",
+        "$\\ce{C17H29COOH}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-399",
+      "part": 1,
+      "no": 95,
+      "type": "mc",
+      "stem": "Chất béo chứa nhiều gốc acid béo không no thường ở trạng thái",
+      "options": ["rắn.", "tinh thể.", "khí.", "lỏng."]
+    },
+    {
+      "id": "h12b01-p1-400",
+      "part": 1,
+      "no": 96,
+      "type": "mc",
+      "stem": "Khi thuỷ phân chất béo trong môi trường acid, thu được",
+      "options": [
+        "ethanol và acid béo.",
+        "glycerol và muối của acid béo.",
+        "glycerol và acid béo.",
+        "glucose và acid béo."
+      ]
+    },
+    {
+      "id": "h12b01-p1-401",
+      "part": 1,
+      "no": 97,
+      "type": "mc",
+      "stem": "Lipid gồm chất béo, sáp, steroid, phospholipid… là những hợp chất hữu cơ có trong tế bào sống,",
+      "options": [
+        "tan tốt trong nước.",
+        "đều là chất khí.",
+        "tan trong nước, không tan trong xăng.",
+        "không tan trong nước, tan trong dung môi hữu cơ không phân cực."
+      ]
+    },
+    {
+      "id": "h12b01-p1-402",
+      "part": 1,
+      "no": 98,
+      "type": "mc",
+      "stem": "Trong phản ứng ester hoá, sulfuric acid đặc đóng vai trò",
+      "options": [
+        "chất phản ứng tạo ester.",
+        "chất oxi hoá.",
+        "chất xúc tác và hút nước.",
+        "dung môi hoà tan ester."
+      ]
+    },
+    {
+      "id": "h12b01-p1-403",
+      "part": 1,
+      "no": 99,
+      "type": "mc",
+      "stem": "Chất nào sau đây là ester của acid béo với glycerol?",
+      "options": [
+        "$\\ce{C3H5(OH)3}$.",
+        "$\\ce{CH3COOC2H5}$.",
+        "$\\ce{C17H35COONa}$.",
+        "$\\ce{(C17H35COO)3C3H5}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-404",
+      "part": 1,
+      "no": 100,
+      "type": "mc",
+      "stem": "Dầu gió, miếng dán giảm đau thường chứa ester có tác dụng giảm đau, tạo cảm giác nóng là",
+      "options": [
+        "ethyl acetate.",
+        "isoamyl acetate.",
+        "methyl salicylate.",
+        "vinyl acetate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-405",
+      "part": 1,
+      "no": 101,
+      "type": "mc",
+      "stem": "Thuốc giảm đau, hạ sốt aspirin có chứa nhóm chức",
+      "options": ["ketone.", "aldehyde.", "amine.", "ester."]
+    },
+    {
+      "id": "h12b01-p1-406",
+      "part": 1,
+      "no": 102,
+      "type": "mc",
+      "stem": "Dầu ăn, mỡ động vật là nguồn cung cấp",
+      "options": ["tinh bột.", "protein.", "chất béo.", "vitamin C."]
+    },
+    {
+      "id": "h12b01-p1-407",
+      "part": 1,
+      "no": 103,
+      "type": "mc",
+      "stem": "Chất béo trong cơ thể có vai trò",
+      "options": [
+        "cung cấp nước cho tế bào.",
+        "chỉ để tạo mùi thơm cho thức ăn.",
+        "làm chất xúc tác cho mọi phản ứng.",
+        "cung cấp, dự trữ năng lượng và hoà tan một số vitamin (A, D, E, K)."
+      ]
+    },
+    {
+      "id": "h12b01-p1-408",
+      "part": 1,
+      "no": 104,
+      "type": "mc",
+      "stem": "Sáp ong (thành phần chính là ester của acid béo và alcohol mạch dài) được dùng để",
+      "options": [
+        "làm phân bón.",
+        "làm nhiên liệu tên lửa.",
+        "làm son môi, sáp đánh bóng, nến.",
+        "làm thuốc kháng sinh."
+      ]
+    },
+    {
+      "id": "h12b01-p1-409",
+      "part": 1,
+      "no": 105,
+      "type": "mc",
+      "stem": "Dầu mỡ để lâu trong không khí bị ôi, có mùi khó chịu chủ yếu do",
+      "options": [
+        "chất béo bị trùng hợp.",
+        "chất béo bị bay hơi.",
+        "chất béo chuyển thành glycerol.",
+        "các gốc acid béo không no bị oxi hoá."
+      ]
+    },
+    {
+      "id": "h12b01-p1-410",
+      "part": 1,
+      "no": 106,
+      "type": "mc",
+      "stem": "Để hạn chế dầu ăn bị ôi, cách bảo quản phù hợp là",
+      "options": [
+        "để nơi có ánh nắng trực tiếp.",
+        "mở nắp để dầu thoáng khí.",
+        "đậy kín, để nơi thoáng mát, tránh ánh sáng.",
+        "đun nóng dầu mỗi ngày."
+      ]
+    },
+    {
+      "id": "h12b01-p1-411",
+      "part": 1,
+      "no": 107,
+      "type": "mc",
+      "stem": "Ethyl acetate được dùng trong công nghiệp thực phẩm để",
+      "options": [
+        "làm chất bảo quản thịt.",
+        "làm chất tạo ngọt.",
+        "làm phân bón lá.",
+        "khử caffeine trong hạt cà phê, chè."
+      ]
+    },
+    {
+      "id": "h12b01-p1-412",
+      "part": 1,
+      "no": 108,
+      "type": "mc",
+      "stem": "Vinyl acetate là monomer dùng để sản xuất poly(vinyl acetate), chất được dùng làm",
+      "options": [
+        "thuốc kháng sinh.",
+        "sơn, keo dán.",
+        "phân bón.",
+        "thuỷ tinh."
+      ]
+    },
+    {
+      "id": "h12b01-p1-413",
+      "part": 1,
+      "no": 109,
+      "type": "mc",
+      "stem": "Nhiên liệu biodiesel được sản xuất từ dầu thực vật là hỗn hợp",
+      "options": [
+        "alcohol đa chức.",
+        "hydrocarbon thơm.",
+        "methyl ester của acid béo.",
+        "muối sodium của acid béo."
+      ]
+    },
+    {
+      "id": "h12b01-p1-414",
+      "part": 1,
+      "no": 110,
+      "type": "mc",
+      "stem": "Bơ thực vật (margarine) được sản xuất từ dầu thực vật bằng phản ứng",
+      "options": ["trùng hợp.", "xà phòng hoá.", "ester hoá.", "hydrogen hoá."]
+    },
+    {
+      "id": "h12b01-p1-415",
+      "part": 1,
+      "no": 111,
+      "type": "mc",
+      "stem": "Isopropyl myristate (một ester) được dùng phổ biến trong",
+      "options": [
+        "thuốc trừ sâu.",
+        "kem dưỡng da, mỹ phẩm.",
+        "nhiên liệu máy bay.",
+        "phân bón."
+      ]
+    },
+    {
+      "id": "h12b01-p1-416",
+      "part": 1,
+      "no": 112,
+      "type": "mc",
+      "stem": "Các loại nước hoa, kẹo có hương trái cây thường dùng ester vì ester",
+      "options": [
+        "có mùi thơm dễ chịu và dễ bay hơi.",
+        "có vị ngọt đậm.",
+        "tan tốt trong nước.",
+        "có màu sắc đẹp."
+      ]
+    },
+    {
+      "id": "h12b01-p1-417",
+      "part": 1,
+      "no": 113,
+      "type": "mc",
+      "stem": "Chất béo trong thực phẩm khi vào cơ thể bị thuỷ phân nhờ",
+      "options": [
+        "enzyme lipase.",
+        "dung dịch NaOH.",
+        "sulfuric acid đặc.",
+        "khí oxygen."
+      ]
+    },
+    {
+      "id": "h12b01-p1-418",
+      "part": 1,
+      "no": 114,
+      "type": "mc",
+      "stem": "Tổ chức Y tế thế giới khuyến cáo hạn chế ăn mỡ động vật, nên dùng dầu thực vật vì",
+      "options": [
+        "dầu thực vật chứa nhiều gốc acid béo không no, tốt hơn cho tim mạch.",
+        "dầu thực vật không có năng lượng.",
+        "mỡ động vật không phải chất béo.",
+        "dầu thực vật tan trong nước."
+      ]
+    },
+    {
+      "id": "h12b01-p1-419",
+      "part": 1,
+      "no": 115,
+      "type": "mc",
+      "stem": "Sáp carnauba (từ lá cây cọ) có thành phần chính là ester, được dùng làm",
+      "options": [
+        "lớp phủ bóng cho kẹo, trái cây, xe hơi.",
+        "chất tẩy rửa bồn cầu.",
+        "thuốc nhuộm tóc.",
+        "nhiên liệu đun nấu."
+      ]
+    },
+    {
+      "id": "h12b01-p1-420",
+      "part": 1,
+      "no": 116,
+      "type": "mc",
+      "stem": "Đồ thị dưới đây biểu diễn hiệu suất tạo ester theo thời gian đun trong hai thí nghiệm (I), (II) (số liệu giả định).\n\n[[IMG:h12s1_yield]]\n\nHiệu suất tối đa của thí nghiệm (I) gần với giá trị",
+      "options": ["50%.", "67%.", "85%.", "100%."]
+    },
+    {
+      "id": "h12b01-p1-421",
+      "part": 1,
+      "no": 117,
+      "type": "mc",
+      "stem": "Đồ thị dưới đây biểu diễn hiệu suất tạo ester theo thời gian đun trong hai thí nghiệm (I), (II) (số liệu giả định).\n\n[[IMG:h12s1_yield]]\n\nSau 20 phút, hiệu suất của thí nghiệm (II) khoảng",
+      "options": ["31%.", "37%.", "51%.", "85%."]
+    },
+    {
+      "id": "h12b01-p1-422",
+      "part": 1,
+      "no": 118,
+      "type": "mc",
+      "stem": "Hình dưới đây là phổ IR của chất X (là một ester).\n\n[[IMG:h12s1_ir_ea]]\n\nPeak hấp thụ mạnh nhất của X xuất hiện ở số sóng khoảng",
+      "options": ["2980 cm⁻¹.", "1740 cm⁻¹.", "1240 cm⁻¹.", "3400 cm⁻¹."]
+    },
+    {
+      "id": "h12b01-p1-423",
+      "part": 1,
+      "no": 119,
+      "type": "mc",
+      "stem": "Biểu đồ dưới đây cho biết tỉ lệ gốc acid béo no và không no trong một số loại dầu mỡ (gần đúng).\n\n[[IMG:h12s1_fat]]\n\nLoại dầu mỡ có tỉ lệ gốc acid béo no cao nhất là",
+      "options": ["dầu dừa.", "mỡ lợn.", "dầu ô liu.", "dầu hướng dương."]
+    },
+    {
+      "id": "h12b01-p1-425",
+      "part": 1,
+      "no": 120,
+      "type": "mc",
+      "stem": "Biểu đồ dưới đây cho biết nhiệt độ nóng chảy gần đúng của tristearin, tripalmitin (chất béo của glycerol với stearic acid, palmitic acid) và triolein (chất béo của glycerol và oleic acid).\n\n[[IMG:h12s1_mp]]\n\nNhiệt độ nóng chảy của tripalmitin là",
+      "options": ["72 °C.", "66 °C.", "–5 °C.", "25 °C."]
+    },
+    {
+      "id": "h12b01-p1-426",
+      "part": 1,
+      "no": 121,
+      "type": "mc",
+      "stem": "Biểu đồ dưới đây cho biết nhiệt độ nóng chảy gần đúng của tristearin, tripalmitin (chất béo của glycerol với stearic acid, palmitic acid) và triolein (chất béo của glycerol và oleic acid).\n\n[[IMG:h12s1_mp]]\n\nỞ 25 °C, chất béo ở trạng thái lỏng là",
+      "options": ["tristearin.", "tripalmitin.", "triolein.", "cả ba chất."]
+    },
+    {
+      "id": "h12b01-p1-427",
+      "part": 1,
+      "no": 122,
+      "type": "mc",
+      "stem": "Biểu đồ dưới đây cho biết nhiệt độ sôi của một số ester, alcohol và carboxylic acid.\n\n[[IMG:h12s1_bp]]\n\nNhiệt độ sôi của methyl acetate là",
+      "options": ["57 °C.", "77 °C.", "97 °C.", "141 °C."]
+    },
+    {
+      "id": "h12b01-p1-428",
+      "part": 1,
+      "no": 123,
+      "type": "mc",
+      "stem": "Khi điều chế ethyl acetate, hiện tượng nào cho biết đã có ester tạo thành?",
+      "options": [
+        "Có lớp chất lỏng nhẹ, mùi thơm nổi trên bề mặt dung dịch.",
+        "Có kết tủa trắng lắng xuống.",
+        "Dung dịch chuyển màu xanh lam.",
+        "Có khí màu nâu thoát ra."
+      ]
+    },
+    {
+      "id": "h12b01-p1-429",
+      "part": 1,
+      "no": 124,
+      "type": "mc",
+      "stem": "Hình dưới đây là phổ IR của chất X.\n\n[[IMG:h12s1_ir_ea]]\n\nNhận xét nào sau đây đúng?",
+      "options": [
+        "Phổ có peak rộng ở vùng 3650 – 3200 cm⁻¹.",
+        "Phổ không có peak rộng của nhóm O–H.",
+        "Phổ không có peak nào trong vùng 1800 – 1600 cm⁻¹.",
+        "Phổ chỉ có một peak."
+      ]
+    },
+    {
+      "id": "h12b01-p1-430",
+      "part": 1,
+      "no": 125,
+      "type": "mc",
+      "stem": "Đồ thị dưới đây biểu diễn hiệu suất tạo ester theo thời gian đun trong hai thí nghiệm (I), (II) (số liệu giả định).\n\n[[IMG:h12s1_yield]]\n\nKết luận nào sau đây phù hợp với số liệu?",
+      "options": [
+        "Dùng dư alcohol làm tăng hiệu suất cân bằng của phản ứng ester hoá.",
+        "Phản ứng ester hoá xảy ra hoàn toàn sau 120 phút.",
+        "Hiệu suất không phụ thuộc tỉ lệ chất phản ứng.",
+        "Đun càng lâu hiệu suất càng tăng mãi đến 100%."
+      ]
+    },
+    {
+      "id": "h12b01-p1-431",
+      "part": 1,
+      "no": 126,
+      "type": "mc",
+      "stem": "Để tăng hiệu suất điều chế ethyl acetate từ acetic acid và ethanol, biện pháp nào sau đây không phù hợp?",
+      "options": [
+        "Dùng dư ethanol.",
+        "Dùng $\\ce{H2SO4}$ đặc để hút nước.",
+        "Chưng cất tách ester ra khỏi hỗn hợp trong khi phản ứng.",
+        "Thêm nhiều nước vào hỗn hợp phản ứng."
+      ]
+    },
+    {
+      "id": "h12b01-p1-432",
+      "part": 1,
+      "no": 127,
+      "type": "mc",
+      "stem": "Hình dưới đây là phổ IR của chất X có công thức phân tử $\\ce{C4H8O2}$.\n\n[[IMG:h12s1_ir_ea]]\n\nBiết O–H (acid) hấp thụ ở 3300 – 2500 cm⁻¹ và C=O ở 1780 – 1650 cm⁻¹. X có thể là",
+      "options": ["butanoic acid.", "ethyl acetate.", "butan-1-ol.", "butanal."]
+    },
+    {
+      "id": "h12b01-p1-433",
+      "part": 1,
+      "no": 128,
+      "type": "mc",
+      "stem": "Biểu đồ dưới đây cho biết tỉ lệ gốc acid béo no và không no trong một số loại dầu mỡ (gần đúng).\n\n[[IMG:h12s1_fat]]\n\nDự đoán nào sau đây hợp lí nhất?",
+      "options": [
+        "Dầu dừa dễ đông đặc khi trời lạnh hơn dầu hướng dương.",
+        "Dầu hướng dương ở thể rắn ở nhiệt độ phòng.",
+        "Mỡ lợn không chứa gốc acid béo không no.",
+        "Dầu ô liu không bị oxi hoá trong không khí."
+      ]
+    },
+    {
+      "id": "h12b01-p1-434",
+      "part": 1,
+      "no": 129,
+      "type": "mc",
+      "stem": "Không nên dùng lại dầu ăn đã chiên rán nhiều lần ở nhiệt độ cao vì",
+      "options": [
+        "dầu bị oxi hoá, phân huỷ tạo các chất có hại như aldehyde, peroxide.",
+        "dầu chuyển thành nước.",
+        "dầu trở nên quá ngọt.",
+        "dầu mất hết năng lượng."
+      ]
+    },
+    {
+      "id": "h12b01-p1-435",
+      "part": 1,
+      "no": 130,
+      "type": "mc",
+      "stem": "Để làm sạch vết dầu ăn bám trên bát đĩa, nên dùng",
+      "options": [
+        "nước lạnh.",
+        "nước rửa chén (chứa chất giặt rửa) và nước ấm.",
+        "giấm ăn đặc.",
+        "muối ăn khô."
+      ]
+    },
+    {
+      "id": "h12b01-p1-436",
+      "part": 1,
+      "no": 131,
+      "type": "mc",
+      "stem": "Một người cho rằng: “Chất béo đều có hại, nên loại bỏ hoàn toàn khỏi khẩu phần ăn”. Nhận xét đúng là",
+      "options": [
+        "Đúng, vì chất béo gây béo phì.",
+        "Sai, vì chất béo cung cấp năng lượng, hoà tan vitamin A, D, E, K; chỉ cần dùng hợp lí.",
+        "Đúng, vì cơ thể không cần năng lượng từ chất béo.",
+        "Sai, vì nên ăn càng nhiều chất béo càng tốt."
+      ]
+    },
+    {
+      "id": "h12b01-p1-437",
+      "part": 1,
+      "no": 132,
+      "type": "mc",
+      "stem": "Kẹo trái cây có ghi “hương chuối tổng hợp”. Chất tạo hương này nhiều khả năng là",
+      "options": [
+        "isoamyl acetate.",
+        "acetic acid.",
+        "glycerol.",
+        "sodium stearate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-438",
+      "part": 1,
+      "no": 133,
+      "type": "mc",
+      "stem": "Khi rửa tay sau khi ăn đồ chiên, rửa bằng nước lạnh vẫn thấy nhờn tay vì",
+      "options": [
+        "chất béo không tan trong nước.",
+        "chất béo tan quá nhanh trong nước.",
+        "nước làm chất béo đông đặc thành muối.",
+        "nước phản ứng với chất béo tạo xà phòng."
+      ]
+    },
+    {
+      "id": "h12b01-p1-439",
+      "part": 1,
+      "no": 134,
+      "type": "mc",
+      "stem": "Dầu dừa thường bị đông đặc trong mùa lạnh, còn dầu hướng dương thì không. Giải thích nào sau đây hợp lí?",
+      "options": [
+        "Dầu dừa chứa nhiều gốc acid béo no hơn nên nhiệt độ nóng chảy cao hơn.",
+        "Dầu dừa chứa nhiều nước hơn.",
+        "Dầu hướng dương có nhiều gốc acid béo no hơn.",
+        "Dầu dừa không phải chất béo."
+      ]
+    },
+    {
+      "id": "h12b01-p1-446",
+      "part": 1,
+      "no": 135,
+      "type": "mc",
+      "stem": "Biểu đồ dưới đây cho biết tỉ lệ gốc acid béo no và không no trong một số loại dầu mỡ (gần đúng).\n\n[[IMG:h12s1_fat]]\n\nTỉ lệ gốc acid béo không no trong dầu ô liu là",
+      "options": ["14%.", "66%.", "86%.", "93%."]
+    },
+    {
+      "id": "h12b01-p1-456",
+      "part": 1,
+      "no": 136,
+      "type": "mc",
+      "stem": "Bảng dưới đây cho biết mùi đặc trưng của một số ester.\n\n[[TABLE:[[\"Ester\", \"Công thức\", \"Mùi đặc trưng\"], [\"Isoamyl acetate\", \"$\\\\ce{CH3COOCH2CH2CH(CH3)2}$\", \"chuối chín\"], [\"Ethyl butanoate\", \"$\\\\ce{CH3CH2CH2COOC2H5}$\", \"dứa\"], [\"Benzyl acetate\", \"$\\\\ce{CH3COOCH2C6H5}$\", \"hoa nhài\"], [\"Methyl butanoate\", \"$\\\\ce{CH3CH2CH2COOCH3}$\", \"táo\"], [\"Propyl acetate\", \"$\\\\ce{CH3COOCH2CH2CH3}$\", \"lê\"], [\"Octyl acetate\", \"$\\\\ce{CH3COO[CH2]7CH3}$\", \"cam\"], [\"Geranyl acetate\", \"(ester của geraniol)\", \"hoa hồng\"]]]]\n\nĐể tạo hương hoa nhài cho sản phẩm, nhà sản xuất có thể dùng ester",
+      "options": [
+        "methyl butanoate.",
+        "propyl acetate.",
+        "octyl acetate.",
+        "benzyl acetate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-461",
+      "part": 1,
+      "no": 137,
+      "type": "mc",
+      "stem": "Chất béo dùng để sản xuất glycerol – nguyên liệu cho mỹ phẩm, thuốc – thông qua phản ứng",
+      "options": ["xà phòng hoá.", "ester hoá.", "trùng hợp.", "cracking."]
+    },
+    {
+      "id": "h12b01-p1-462",
+      "part": 1,
+      "no": 138,
+      "type": "mc",
+      "stem": "Trong y học, dầu cá được dùng bổ sung vì chứa nhiều",
+      "options": [
+        "gốc acid béo không no có lợi cho tim mạch.",
+        "acid vô cơ.",
+        "tinh bột.",
+        "protein."
+      ]
+    },
+    {
+      "id": "h12b01-p1-463",
+      "part": 1,
+      "no": 139,
+      "type": "mc",
+      "stem": "Dầu dừa được dùng trong mỹ phẩm dưỡng da, dưỡng tóc vì là chất béo",
+      "options": [
+        "giúp giữ ẩm, làm mềm da.",
+        "tan tốt trong nước.",
+        "có tính acid mạnh.",
+        "dễ bay hơi."
+      ]
+    },
+    {
+      "id": "h12b01-p1-464",
+      "part": 1,
+      "no": 140,
+      "type": "mc",
+      "stem": "Hạt điều, lạc (đậu phộng), vừng (mè) là các thực phẩm giàu",
+      "options": ["chất béo.", "tinh bột.", "vitamin C.", "chất xơ."]
+    },
+    {
+      "id": "h12b01-p1-465",
+      "part": 1,
+      "no": 141,
+      "type": "mc",
+      "stem": "Khi chiên rán, không nên để dầu ăn bốc khói nhiều vì",
+      "options": [
+        "dầu bị phân huỷ ở nhiệt độ cao, sinh chất có hại.",
+        "dầu chuyển thành nước.",
+        "dầu không còn chất béo.",
+        "dầu trở thành chất giặt rửa."
+      ]
+    },
+    {
+      "id": "h12b01-p1-466",
+      "part": 1,
+      "no": 142,
+      "type": "mc",
+      "stem": "Nhãn dinh dưỡng của gói bánh ghi “Chất béo bão hoà: 5 g”. Chất béo bão hoà là chất béo chứa chủ yếu gốc acid béo",
+      "options": ["no.", "không no.", "có vòng benzene.", "có nhóm –NH₂."]
+    },
+    {
+      "id": "h12b01-p1-467",
+      "part": 1,
+      "no": 143,
+      "type": "mc",
+      "stem": "Tên gọi của ester $\\ce{CH3COOCH2CH2CH3}$ là",
+      "options": [
+        "isopropyl acetate.",
+        "propyl acetate.",
+        "ethyl propionate.",
+        "methyl butanoate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-468",
+      "part": 1,
+      "no": 144,
+      "type": "mc",
+      "stem": "Công thức của linoleic acid là",
+      "options": [
+        "$\\ce{C15H31COOH}$.",
+        "$\\ce{C17H33COOH}$.",
+        "$\\ce{C17H35COOH}$.",
+        "$\\ce{C17H31COOH}$."
+      ]
+    },
+    {
+      "id": "h12b01-p1-469",
+      "part": 1,
+      "no": 145,
+      "type": "mc",
+      "stem": "Thuỷ phân ethyl formate ($\\ce{HCOOC2H5}$) trong môi trường acid thu được",
+      "options": [
+        "formic acid và methanol.",
+        "acetic acid và methanol.",
+        "formic acid và ethanol.",
+        "acetic acid và ethanol."
+      ]
+    },
+    {
+      "id": "h12b01-p1-470",
+      "part": 1,
+      "no": 146,
+      "type": "mc",
+      "stem": "Bảng dưới đây cho biết phân tử khối, nhiệt độ sôi và độ tan trong nước (ở 20 °C) của một số ester.\n\n[[TABLE:[[\"Ester\", \"Methyl formate\", \"Methyl acetate\", \"Ethyl acetate\", \"Propyl acetate\", \"Isoamyl acetate\"], [\"Phân tử khối\", \"60\", \"74\", \"88\", \"102\", \"130\"], [\"Nhiệt độ sôi (°C)\", \"32\", \"57\", \"77\", \"102\", \"142\"], [\"Độ tan (g/100 g nước)\", \"30\", \"24,5\", \"8,3\", \"1,9\", \"0,2\"]]]]\n\nĐộ tan trong nước (ở 20 °C) của isoamyl acetate là",
+      "options": [
+        "0,2 g/100 g nước.",
+        "1,9 g/100 g nước.",
+        "8,3 g/100 g nước.",
+        "24,5 g/100 g nước."
+      ]
+    },
+    {
+      "id": "h12b01-p1-471",
+      "part": 1,
+      "no": 147,
+      "type": "mc",
+      "stem": "Bảng dưới đây cho biết phân tử khối, nhiệt độ sôi và độ tan trong nước (ở 20 °C) của một số ester.\n\n[[TABLE:[[\"Ester\", \"Methyl formate\", \"Methyl acetate\", \"Ethyl acetate\", \"Propyl acetate\", \"Isoamyl acetate\"], [\"Phân tử khối\", \"60\", \"74\", \"88\", \"102\", \"130\"], [\"Nhiệt độ sôi (°C)\", \"32\", \"57\", \"77\", \"102\", \"142\"], [\"Độ tan (g/100 g nước)\", \"30\", \"24,5\", \"8,3\", \"1,9\", \"0,2\"]]]]\n\nEster có nhiệt độ sôi cao nhất trong bảng là",
+      "options": [
+        "isoamyl acetate.",
+        "propyl acetate.",
+        "ethyl acetate.",
+        "methyl formate."
+      ]
+    },
+    {
+      "id": "h12b01-p1-472",
+      "part": 1,
+      "no": 148,
+      "type": "mc",
+      "stem": "Bảng dưới đây cho biết thành phần (% khối lượng, gần đúng) các gốc acid béo trong ba loại chất béo.\n\n[[TABLE:[[\"Loại chất béo\", \"Palmitic acid\", \"Stearic acid\", \"Oleic acid\", \"Linoleic acid\"], [\"Dầu cọ\", \"44\", \"5\", \"39\", \"10\"], [\"Dầu đậu nành\", \"11\", \"4\", \"23\", \"54\"], [\"Mỡ bò\", \"26\", \"19\", \"42\", \"3\"]]]]\n\nTỉ lệ gốc oleic acid trong dầu cọ là",
+      "options": ["5%.", "10%.", "39%.", "44%."]
+    },
+    {
+      "id": "h12b01-p1-473",
+      "part": 1,
+      "no": 149,
+      "type": "mc",
+      "stem": "Bảng dưới đây cho biết thành phần (% khối lượng, gần đúng) các gốc acid béo trong ba loại chất béo.\n\n[[TABLE:[[\"Loại chất béo\", \"Palmitic acid\", \"Stearic acid\", \"Oleic acid\", \"Linoleic acid\"], [\"Dầu cọ\", \"44\", \"5\", \"39\", \"10\"], [\"Dầu đậu nành\", \"11\", \"4\", \"23\", \"54\"], [\"Mỡ bò\", \"26\", \"19\", \"42\", \"3\"]]]]\n\nLoại chất béo có tỉ lệ gốc palmitic acid cao nhất là",
+      "options": ["dầu đậu nành.", "dầu cọ.", "mỡ bò.", "cả ba bằng nhau."]
+    },
+    {
+      "id": "h12b01-p1-474",
+      "part": 1,
+      "no": 150,
+      "type": "mc",
+      "stem": "Bảng dưới đây là thông tin dinh dưỡng trên bao bì một loại bánh quy (tính cho 100 g bánh).\n\n[[TABLE:[[\"Thành phần\", \"Năng lượng\", \"Chất béo\", \"– trong đó chất béo bão hoà\", \"Carbohydrate\", \"Protein\"], [\"Hàm lượng\", \"480 kcal\", \"22 g\", \"10 g\", \"64 g\", \"6 g\"]]]]\n\nBiết 1 g chất béo cung cấp khoảng 9 kcal.\n\nHàm lượng carbohydrate trong 100 g bánh là",
+      "options": ["6 g.", "10 g.", "22 g.", "64 g."]
+    },
+    {
+      "id": "h12b01-p1-475",
+      "part": 1,
+      "no": 151,
+      "type": "mc",
+      "stem": "Cho 2 mL ethyl acetate vào mỗi ống nghiệm (1) và (2). Thêm 2 mL dung dịch $\\ce{H2SO4}$ 20% vào ống (1), 2 mL dung dịch NaOH 30% vào ống (2). Lắc đều rồi đun cách thuỷ (65 – 70 °C) khoảng 5 phút.Hiện tượng quan sát được ở ống (2) sau khi đun là",
+      "options": [
+        "dung dịch chuyển màu xanh lam.",
+        "xuất hiện kết tủa trắng.",
+        "có khí màu nâu thoát ra.",
+        "chất lỏng trở nên đồng nhất."
+      ]
+    },
+{
+	"attempt": {
+		"id": 7485,
+		"mode": "practice",
+		"remaining_ms": null
+	},
+	"answers": {},
+	"questions": [
+		{
+			"id": "h12b01-p2-91",
+			"part": 2,
+			"no": 1,
+			"type": "tf",
+			"stem": "Cho các dữ kiện thực nghiệm về hợp chất hữu cơ đơn chức X, thường được sử dụng làm dung môi, hương liệu:\n\n- Thành phần khối lượng nguyên tố: %C = 54,55%; %H = 9,10%; %O = 36,35%.\n\n- Nhiệt độ nóng chảy là −83,8 °C, nhiệt độ sôi là 77,1 °C.\n\n- Ở 20°C, khối lượng riêng D = 0,90 g/cm³ và độ tan là 8,3 gam/100 gam nước.\n\n- Phổ hồng ngoại và phổ khối lượng:\n\n[[IMG:h12p2_image10]][[IMG:h12p2_image11]]",
+			"items": [
+				{
+					"t": "X có công thức phân tử là $\\ce{C4H8O2}$ và có 4 công thức cấu tạo thỏa mãn."
+				},
+				{
+					"t": "X bị thủy phân hoàn toàn trong cả môi trường acid và môi trường kiềm."
+				},
+				{
+					"t": "Ở 20 °C, dung dịch X bão hòa có nồng độ phần trăm là 8,3%."
+				},
+				{
+					"t": "X là ester no, đơn chức, mạch hở."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-92",
+			"part": 2,
+			"no": 2,
+			"type": "tf",
+			"stem": "Isoamyl acetate thường được sử dụng làm chất phụ gia để tạo mùi chuối trong thực phẩm hoặc được dùng làm hương liệu nhân tạo. Một học sinh tiến hành điều chế isoamyl acetate theo các bước sau:\n\nBước 1: Cho vào bình cầu 26,4 mL isoamyl alcohol (d = 0,81 g/mL), 40 mL acetic acid (d =1,049 g/mL) và 2,5 mL $\\ce{H2SO4}$ đậm đặc, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu. Sau đó đun nóng bình cầu trong khoảng 1,5 giờ.\n\nBước 2: Sau khi đun, để nguội rồi rót sản phẩm vào phễu chiết, thêm 50 mL nước cất vào phiễu, lắc đều rồi để yên khoảng 5 phút, lúc đó chất lỏng tách thành hai lớp, loại bỏ phần chất lỏng phía dưới, lấy phần chất lỏng phía trên.\n\nBước 3: Cho từ từ dung dịch $\\ce{Na2CO3}$ 10% vào phần chất lỏng thu lấy ở bước 2 và lắc đều cho đến khi không còn khí thoát ra, thêm tiếp 20 mL dung dịch NaCl bão hòa rồi để yên khi đó chất lỏng tách thành hai lớp. Chiết lấy phần chất lỏng phía trên, thu được 26,0 mL isoamyl acetate (d = 0,876 g/mL).\n\nCho các phát biểu sau:",
+			"items": [
+				{
+					"t": "Biết tổng lượng isoamyl acetate bị thất thoát ở bước 2 và 3 là 5% so với lượng thu được ở trên, hiệu suất phản ứng ester hóa ở bước 1 bằng 72,1 %."
+				},
+				{
+					"t": "Việc lắp ống sinh hàn ở bước 1 nhằm mục đích hạn chế sự thất thoát chất lỏng ra khỏi bình cầu."
+				},
+				{
+					"t": "Tiến hành đo phổ khối lượng (MS) của isoamyl acetate sẽ xuất hiện peak ion phân tử có m/z = 130"
+				},
+				{
+					"t": "Thêm dung dịch $\\ce{Na2CO3}$ ở bước 3 nhằm mục đích loại bỏ acid lẫn trong isoamyl acetate."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-93",
+			"part": 2,
+			"no": 3,
+			"type": "tf",
+			"stem": "Benzyl acetate là một ester có mùi thơm dễ chịu, thường được dùng trong nước hoa và mỹ phẩm. Benzyl acetate được điều chế bằng cách đun hồi lưu hỗn hợp nguyên liệu và $\\ce{H2SO4}$ đậm đặc trong 1,5 giờ. Sau đó, hỗn hợp sản phẩm được xử lí bằng nước, dung dịch $\\ce{Na2CO3}$ 10% và NaCl bão hòa để tách và tinh chế ester.\n\nCho các phát biểu sau:",
+			"items": [
+				{
+					"t": "Sau khi thêm NaCl, hỗn hợp bị tách thành hai lớp, phần chất lỏng phía dưới chứa benzyl acetate."
+				},
+				{
+					"t": "Benzyl acetate tan tốt trong nước nên cần thêm NaCl bão hòa để tách sản phẩm."
+				},
+				{
+					"t": "Nguyên liệu của phản ứng trên gồm có phenol và acetic acid."
+				},
+				{
+					"t": "$\\ce{Na2CO3}$ được thêm vào để trung hòa acid trong hỗn hợp."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-94",
+			"part": 2,
+			"no": 4,
+			"type": "tf",
+			"stem": "Cho các hợp chất hữu cơ đơn chức, mạch hở X có công thức phân tử $\\ce{C4H8O2}$.",
+			"items": [
+				{
+					"t": "Có 2 chất vừa phản ứng với dung dịch NaOH vừa phản ứng với Na."
+				},
+				{
+					"t": "Trong một phân tử của X có 1 liên kết π."
+				},
+				{
+					"t": "Có 5 công thức cấu tạo phù hợp với X."
+				},
+				{
+					"t": "Có 4 chất phản ứng với dung dịch NaOH tạo thành alcohol bậc 1."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-95",
+			"part": 2,
+			"no": 5,
+			"type": "tf",
+			"stem": "Thực hiện thí nghiệm theo các bước như sau :\n\n[[IMG:h12p2_image3]]\n\nBước 1: Thêm 4 mL isoamyl alcohol và 4 mL acetic acid và khoảng 2 mL $\\ce{H2SO4}$ đậm đặc vào một ống nghiệm (1) khô. Lắc đều.\n\nBước 2: Đưa ống nghiệm (1) vào nồi nước sôi từ 10-15 phút. Sau đó lấy ống nghiệm (1) ra.\n\nBước 3: Cho ống nghiệm (1) vào một ống nghiệm (2) lớn hơn chứa 10 mL nước lạnh.",
+			"items": [
+				{
+					"t": "Tại bước 2 xảy ra phản ứng ester hóa."
+				},
+				{
+					"t": "Sau bước 3, hỗn hợp chất lỏng thu được có mùi chuối chín."
+				},
+				{
+					"t": "Sau bước 3, hỗn hợp chất lỏng trong ống nghiệm (1) tách thành 2 lớp."
+				},
+				{
+					"t": "$\\ce{H2SO4}$ đặc đóng vai trò chất xúc tác và hút nước để chuyển dịch cân bằng theo chiều thuận."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-96",
+			"part": 2,
+			"no": 6,
+			"type": "tf",
+			"stem": "Đun nóng hỗn hợp gồm ethyl alcohol, acetic acid và sulfuric acid đặc ở điều kiện thích hợp để tổng hợp ra ester E. Sau một thời gian phản ứng thì thu được hỗn hợp X. Tiến hành tách được chất E từ X. Cho các thông số tính chất vật lý sau:\n\n[[TABLE:[[\"Chất\", \"Khối lượng riêng (g/mL)\", \"Độ tan\", \"Nhiệt độ sôi (°C)\"], [\"$\\\\ce{H2O}$\", \"1,00\", \"\", \"100\"], [\"$\\\\ce{C2H5OH}$\", \"0,79\", \"∞\", \"78\"], [\"$\\\\ce{CH3COOH}$\", \"1,05\", \"∞\", \"118\"], [\"$\\\\ce{CH3COOC2H5}$\", \"0,90\", \"2\", \"77\"]]]]",
+			"items": [
+				{
+					"t": "Phản ứng ester hóa giữa ethyl alcohol và acetic acid là phản ứng một chiều."
+				},
+				{
+					"t": "Để tách E ra khỏi X, sử dụng phương pháp chưng cất sẽ phù hợp hơn phương pháp chiết."
+				},
+				{
+					"t": "Phổ IR của E có peak hấp thụ đặc trưng của liên kết C=O và C-O."
+				},
+				{
+					"t": "Ở phản ứng trên có sự tách OH từ phân tử acetic acid và H từ phân tử ethyl alcohol."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-97",
+			"part": 2,
+			"no": 7,
+			"type": "tf",
+			"stem": "Cho salicylic acid (hay 2-hydroxybenzoic acid) phản ứng với methyl alcohol có mặt sulfuric acid làm xúc tác, thu được methyl salicylate $\\ce{(C8H8O3)}$ dùng làm chất giảm đau (có trong miếng dán giảm đau khi vận động hoặc chơi thể thao).",
+			"items": [
+				{
+					"t": "Phản ứng giữa salicylic acid với methyl alcohol có mặt $\\ce{H2SO4}$ đặc làm xúc tác là phản ứng thuận nghịch."
+				},
+				{
+					"t": "Nhiệt độ sôi của methyl salicylate cao hơn của salicylic acid."
+				},
+				{
+					"t": "1 mol methyl salicylate có thể tác dụng tối đa với 1 mol NaOH."
+				},
+				{
+					"t": "Công thức cấu tạo của salicylic acid là $\\ce{o-HOC6H4COOH}$."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-98",
+			"part": 2,
+			"no": 8,
+			"type": "tf",
+			"stem": "Ethyl propionate là một hợp chất hữu cơ có mùi như mùi quả dứa, một số quả như quả kiwi và quả dâu tây tự nhiên có chứa ethyl propionate với một lượng nhỏ. Để điều chế ethyl propionate trong phòng thí nghiệm, một học sinh đã thực hiện các bước sau:\n\nBước 1: Cho vào ống nghiệm 2 mL dung dịch ethyl alcohol và 2 mL propionic acid. Sau đó, lắc đều ống nghiệm, sau đó cho thêm từ 5 đến 10 giọt dung dịch sulfuric acid đặc vào.\n\nBước 2: Lắc đều ống nghiệm trên rồi tiến hành đun cách thủy khoảng 5 phút ở 65°C.\n\nBước 3: Làm lạnh, sau đó cho thêm khoảng 2 mL dung dịch sodium chloride bão hòa vào ống nghiệm.",
+			"items": [
+				{
+					"t": "Ở bước 3, có thể thay dung dịch sodium chloride bão hòa bằng dung dịch sodium hydroxide bão hòa."
+				},
+				{
+					"t": "Thí nghiệm trên có thể dùng điều chế ethyl formate từ ethyl alcohol và formic acid."
+				},
+				{
+					"t": "Kết thúc thí nghiệm, thu được dung dịch đồng nhất."
+				},
+				{
+					"t": "Ở bước 2, xảy ra phản ứng ester hóa."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-99",
+			"part": 2,
+			"no": 9,
+			"type": "tf",
+			"stem": "Cho bảng nhiệt độ sôi (°C) đo ở áp suất 1 atm như sau:\n\n[[TABLE:[[\"Công thức chất\", \"$\\\\ce{C2H5OH}$\", \"$\\\\ce{CH3COOH}$\", \"$\\\\ce{H2O}$\", \"$\\\\ce{CH3COOC2H5}$\", \"$\\\\ce{H2SO4}$\"], [\"Nhiệt độ sôi\", \"78,3\", \"118\", \"100\", \"77\", \"337\"]]]]\n\nEthyl acetate được điều chế bằng cách đun nóng hỗn hợp gồm acetic acid, ethanol và dung dịch $\\ce{H2SO4}$ 98%, đựng trong bình cầu có nhánh. Nhiệt độ bếp điện được thiết lập ở 80°C. Mô hình điều chế và tách ethyl acetate được thực hiện như sau:\n\n[[IMG:h12p2_image4]]",
+			"items": [
+				{
+					"t": "Để tăng hiệu suất chiết ethyl acetate từ bình hứng, ta thêm dung dịch muối ăn bão hòa vào."
+				},
+				{
+					"t": "Phản ứng điều chế ethyl acetate từ các nguyên liệu trên được gọi là phản ứng ester hóa."
+				},
+				{
+					"t": "Một trong những vai trò của $\\ce{H2SO4}$ là hút nước để chuyển dịch cân bằng trong phản ứng ester hóa."
+				},
+				{
+					"t": "Trong quá trình phản ứng, phần hơi tách ra từ bình cầu có nhánh sang bình hứng là ethyl acetate và nước."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-100",
+			"part": 2,
+			"no": 10,
+			"type": "tf",
+			"stem": "Phân tích nguyên tố hợp chất hữu cơ E cho kết quả phần trăm khối lượng carbon, hydrogen và oxygen lần lượt là 54,55%; 9,09% và 36,36%. Dựa vào phương pháp phân tích khối phổ (MS) xác định được phân tử khối của E là 88. Mặt khác, phổ hồng ngoại (IR) cho thấy phân tử E không chứa nhóm -OH (peak có số sóng > 3000 cm$^{-1}$) nhưng lại chứa nhóm C=O (1780 cm$^{-1}$). Thuỷ phân hoàn toàn E trong dung dịch NaOH, thu được muối của carboxylic acid X và chất Y. Chất Y có nhiệt độ sôi (64,7°C) nhỏ hơn nhiệt độ sôi của ethanol (78,3°C) (nhiệt độ sôi đều đo ở áp suất 1 atm).",
+			"items": [
+				{
+					"t": "Dung dịch muối tạo bởi carboxylic acid X và NaOH có môi trường trung tính."
+				},
+				{
+					"t": "Nhiệt độ sôi của E, X và Y được sắp xếp theo thứ tự như sau: X > E > Y."
+				},
+				{
+					"t": "Chất E có thể được điều chế trực tiếp từ phản ứng ester hóa giữa chất Y với propanoic acid."
+				},
+				{
+					"t": "Trong công nghiệp, chất Y được phổi trộn với xăng RON 92 để tạo ra xăng sinh học."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-101",
+			"part": 2,
+			"no": 11,
+			"type": "tf",
+			"stem": "Phân tích phần trăm khối lượng các nguyên tố của ester X cho thấy X chứa 60% carbon, 8% hydrogen, còn lại là oxygen. Thủy phân X trong môi trường acid thu được methyl alcohol (Y) và carboxylic acid Z. Phổ khối lượng và phổ hồng ngoại của X được cho trong hình dưới đây :\n\n[[IMG:h12p2_image8]]\n\n[[IMG:h12p2_image9]]",
+			"items": [
+				{
+					"t": "Khối lượng phân tử của X là 100."
+				},
+				{
+					"t": "Tổng số nguyên tử hydrogen và oxygen trong phân tử X là 12."
+				},
+				{
+					"t": "Tín hiệu hấp thụ đặc trưng cho liên kết C=O (ester) của X trên phổ hồng ngoại là điểm B."
+				},
+				{
+					"t": "Điều chế X trong phòng thí nghiệm bằng cách đun nóng 0,099 mol alcohol Y với 8,00 mL carboxylic acid Z (D = 1,02 g/mL), có dung dịch $\\ce{H2SO4}$ đặc làm xúc tác, thu được 5,58 gam ester X. Hiệu suất của phản ứng ester hóa là 50% (kết quả làm tròn đến hàng đơn vị). Cho H = 1, C = 12, O = 16."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-102",
+			"part": 2,
+			"no": 12,
+			"type": "tf",
+			"stem": "Trong phòng thí nghiệm, ethyl acetate được điều chế từ acetic acid và ethanol, xúc tác $\\ce{H2SO4}$ đặc, theo mô hình thí nghiệm sau:\n\n[[IMG:h12p2_image13]]\n\nBiết nhiệt độ trong bình cầu (4) giữ ở mức 65-70°C, nhiệt độ trong ống sinh hàn (3) duy trì ở 25°C. Sau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của acetic acid, ethanol và ethyl acetate. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau:.\n\n[[TABLE:[[\"Liên kết\", \"O-H (alcohol)\", \"O-H (carboxylic acid)\", \"C=O (ester, carboxylic acid)\"], [\"Số sóng $\\\\ce{(cm^{-1})}$\", \"3650 - 3200\", \"3300 - 2500\", \"1780 - 1650\"]]]]",
+			"items": [
+				{
+					"t": "Chất lỏng trong bình hứng (5) có ethyl acetate."
+				},
+				{
+					"t": "Vai trò của ống sinh hàn (3) để ngưng tụ hơi; nước vào từ (1), nước ra ở (2)."
+				},
+				{
+					"t": "Có thể thay $\\ce{H2SO4}$ đặc bằng dung dịch $\\ce{H2SO4}$ loãng mà hiệu suất tạo ester không thay đổi."
+				},
+				{
+					"t": "Dựa vào phổ hồng ngoại, phân biệt được acetic acid, ethanol và ethyl acetate."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-103",
+			"part": 2,
+			"no": 13,
+			"type": "tf",
+			"stem": "Phản ứng thủy phân ester trong môi trường kiềm được biểu diễn như sau:\n\nR-COO-R' + NaOH → RCOONa + R'OH\n\nMột nhóm học sinh dự đoán \"nồng độ NaOH càng lớn thì tốc độ phản ứng thủy phân càng lớn\". Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi (60°C) nhưng thay đổi nồng độ NaOH để kiểm tra dự đoán trên như sau:\n\n• Bước 1: Thêm 4 mL ethyl acetate (d = 0,9 g/mL) vào một ống nghiệm chứa 20 mL dung dịch NaOH nồng độ C (mol/L). Các giá trị nồng độ này không giống nhau giữa các thí nghiệm.\n\n• Bước 2: Ngâm ống nghiệm trong nồi nước nóng (nhiệt độ nước khoảng 60°C) và đo thời gian cho đến khi phần chất lỏng trong ống nghiệm trở lên đồng nhất.\n\nKết quả thí nghiệm được cho ở bảng sau:\n\n[[TABLE:[[\"Nồng độ NaOH (mol/L)\", \"4,0\", \"3,6\", \"3,2\", \"2,8\", \"2,4\", \"2,0\"], [\"Thời gian hỗn hợp đồng nhất (phút)\", \"5,2\", \"6,0\", \"7,0\", \"8,2\", \"9,5\", \"11,0\"]]]]",
+			"items": [
+				{
+					"t": "Sau bước 1, phần chất lỏng trong các ống nghiệm tách thành hai lớp."
+				},
+				{
+					"t": "Phản ứng thủy phân ethyl acetate xảy ra ở bước 2 của các thí nghiệm."
+				},
+				{
+					"t": "Phản ứng thủy phân hoàn toàn tại thời điểm hỗn hợp trong ống nghiệm đồng nhất."
+				},
+				{
+					"t": "Kết quả thí nghiệm chứng tỏ dự đoán của học sinh ban đầu là chính xác."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-104",
+			"part": 2,
+			"no": 14,
+			"type": "tf",
+			"stem": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể (môi trường acid) tạo thành chất X (hợp chất hữu cơ tạp chức). Chất X ức chế quá trình sinh tổng hợp prostaglandin (chất gây đau, sốt và viêm khi nồng độ trong máu cao hơn bình thường). Aspirin có công thức cấu tạo như sau:\n\n[[IMG:h12p2_image14]]",
+			"items": [
+				{
+					"t": "Mỗi viên thuốc nén chứa 500 mg aspirin. Để sản xuất 100 000 viên nén từ nguyên liệu ban đầu là chất X với hiệu suất của cả quá trình là 80% thì khối lượng của X cần dùng là 47,92 kg (chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng phần trăm)."
+				},
+				{
+					"t": "X là acetic acid."
+				},
+				{
+					"t": "Aspirin được điều chế từ carboxylic acid và alcohol tương ứng."
+				},
+				{
+					"t": "Công thức phân tử của aspirin là $\\ce{C9H8O4}$."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-105",
+			"part": 2,
+			"no": 15,
+			"type": "tf",
+			"stem": "Khi đun nóng oxalic acid với methyl alcohol (xúc tác dung dịch $\\ce{H2SO4}$ đặc) thu được chất hữu cơ X là sản phẩm của phản ứng. X tác dụng được với $\\ce{NaHCO3}$ thu được khí $\\ce{CO2}$ và chất hữu cơ Y.",
+			"items": [
+				{
+					"t": "Công thức phân tử của oxalic acid là $\\ce{C2H2O2}$."
+				},
+				{
+					"t": "Methyl alcohol là alcohol no, đơn chức, mạch hở."
+				},
+				{
+					"t": "Chất X là hợp chất hữu cơ đa chức."
+				},
+				{
+					"t": "Đốt cháy hoàn toàn 1 mol Y thu được 3 mol khí $\\ce{CO2}$."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-106",
+			"part": 2,
+			"no": 16,
+			"type": "tf",
+			"stem": "Methyl salicylate (chất X) thường được kết hợp với các loại tinh dầu khác dùng làm thuốc bôi ngoài da, thuốc xoa bóp, cao dán giảm đau, chống viêm. X được tổng hợp từ salicylic acid và methanol theo phản ứng sau:\n\n$\\ce{o-HO-C6H4-COOH}$ + $\\ce{CH3OH}$ $\\ce{(H2SO4}$, t°) ⇋ $\\ce{o-HO-C6H4-COOCH3}$ + $\\ce{H2O}$",
+			"items": [
+				{
+					"t": "Công thức phân tử của X là $\\ce{C8H7O3}$."
+				},
+				{
+					"t": "1 mol X phản ứng tối đa với 1 mol KOH."
+				},
+				{
+					"t": "X là hợp chất hữu cơ tạp chức."
+				},
+				{
+					"t": "Để sản xuất được 3,04 triệu miếng dán salonpas (mỗi miếng chứa 1,8 mg methyl salicylate) thì khối lượng salicylic acid cần dùng là 6,21 kg. Biết hiệu suất tổng hợp tính theo salicylic acid là 80%"
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-107",
+			"part": 2,
+			"no": 17,
+			"type": "tf",
+			"stem": "Isopropyl myristate là một ester thường được sử dụng trong kem dưỡng da, dầu tẩy trang và sản phẩm chăm sóc tóc như một chất làm mềm, chất kết dính và chất tăng hương thơm vì khả năng thẩm thấu tốt mà không gây nhờn rít. Ester này được tạo ra từ phản ứng giữa acid béo bão hòa myristic và isopropyl alcohol. Công thức khung phân tử của isopropyl myristate như sau:\n\n[[IMG:h12p2_image15]]",
+			"items": [
+				{
+					"t": "Công thức phân tử của isopropyl myristate là $\\ce{C17H34O2}$."
+				},
+				{
+					"t": "Để điều chế 5,4 g isopropyl myristate trong một sản phẩm mỹ phẩm cần 4,56 g isopropyl alcohol (giả sử hiệu suất phản ứng là 80%)."
+				},
+				{
+					"t": "Một lọ kem dưỡng da có thể tích thực là 100 mL cho biết thành phần có chứa 3% isopropyl myristate theo khối lượng. Giả sử khối lượng riêng của kem dưỡng da đã cho là 0,85 g/mL. Lượng ester cần dùng để sản xuất 500 lọ kem trên là 1,275 kg."
+				},
+				{
+					"t": "Isopropyl myristate là một chất béo bão hòa."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-108",
+			"part": 2,
+			"no": 18,
+			"type": "tf",
+			"stem": "Biodiesel (diesel sinh học) là một loại nhiên liệu lỏng, thân thiện hơn với môi trường so với diesel truyền thống. Biodiesel được sản xuất thông qua phản ứng giữa chất béo với các alcohol mạch ngắn (thường là methanol), với xúc tác là kiềm, thu được biodiesel (ester của acid béo) và glycerol. Một nhà máy tái chế dầu ăn đã qua sử dụng để sản xuất biodiesel theo phương trình phản ứng tổng quát sau:\n\n($\\ce{RCOO)3C3H5}$ + $\\ce{3CH3OH}$ (NaOH) → $\\ce{3RCOOCH3}$ + $\\ce{C3H5(OH)3}$ (1)",
+			"items": [
+				{
+					"t": "Biodiesel có thành phần nguyên tố giống dầu diesel truyền thống."
+				},
+				{
+					"t": "Phương pháp trên giúp tận dụng dầu ăn đã qua sử dụng, giảm ô nhiễm môi trường do dầu ăn thải gây ra."
+				},
+				{
+					"t": "Phản ứng (1) là phản ứng thủy phân ester trong môi trường kiềm."
+				},
+				{
+					"t": "Từ 500 kg một loại dầu ăn đã qua sử dụng có chứa 86% chất béo (phân tử khối trung bình của chất béo là 860 amu), còn lại là tạp chất không có khả năng chuyển hóa thành biodiesel, có thể tạo tối đa 432 kg biodiesel dạng methyl ester với hiệu suất chuyển hóa là 90%."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-109",
+			"part": 2,
+			"no": 19,
+			"type": "tf",
+			"stem": "[[IMG:h12p2_image55]]Methyl cinnamate là một ester có công thức cấu tạo dưới đây và có mùi thơm của dâu tây (strawberry) được sử dụng trong ngành công nghiệp hương liệu và nước hoa. Để điều chế 16,2 gam ester methyl cinnamate người ta cho 29,6 gam cinnamic acid $\\ce{(C6H5CH=CH-COOH)}$ phản ứng với lượng dư methyl alcohol $\\ce{(CH3OH)}$.\n\nCho các phát biểu sau:",
+			"items": [
+				{
+					"t": "Methyl cinnamate phản ứng với dung dịch NaOH, khi đun nóng theo tỉ lệ mol 1: 1."
+				},
+				{
+					"t": "Methyl cinnamate có đồng phân hình học."
+				},
+				{
+					"t": "Hiệu suất phản ứng ester hóa theo cinnamic acid trong trường hợp này là 60%."
+				},
+				{
+					"t": "Methyl cinnamate có công thức phân tử là $\\ce{C10H10O2}$."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-110",
+			"part": 2,
+			"no": 20,
+			"type": "tf",
+			"stem": "\"Aspirin 81\" là một loại thuốc chống đột quỵ, trong mỗi viên có chứa 81 mg aspirin. Aspirin được tổng hợp bằng cách đun hỗn hợp salicylic acid và anhydride acetic khi có mặt xúc tác sulfuric acid đặc theo phương trình hóa học sau:\n\n$\\ce{HOC6H4COOH + (CH3CO)2O ->[H2SO4][t^\\circ] CH3COOC6H4COOH + CH3COOH}$\n\n\n\nHỗn hợp sau phản ứng được làm lạnh để tạo tinh thể aspirin. Sau đó tiến hành lọc, rửa, làm khô sản phẩm.Cho các phát biểu sau:",
+			"items": [
+				{
+					"t": "Phân tử aspirin có nhóm chức ester và nhóm carboxyl (–COOH)."
+				},
+				{
+					"t": "Sử dụng phương pháp chiết để tách aspirin ra khỏi hỗn hợp sau phản ứng."
+				},
+				{
+					"t": "1 mol aspirin tác dụng tối đa với 3 mol NaOH trong dung dịch."
+				},
+				{
+					"t": "Để tổng hợp aspirin đủ để sản xuất 1 triệu viên \"aspirin 81\" thì cần dùng ít nhất 621 gam salicylic acid."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-111",
+			"part": 2,
+			"no": 21,
+			"type": "tf",
+			"stem": "Khi nghiên cứu đặc điểm của phản ứng ester hoá để tổng hợp ethyl acetate, một nhóm học sinh dự đoán \"nhiệt độ càng cao, hiệu suất phản ứng ester hoá càng cao\". Từ đó nhóm học sinh tiến hành thí nghiệm tổng hợp ethyl acetate với nồng độ ethyl alcohol và acetic acid không đổi nhưng thay đổi nhiệt độ phản ứng để kiểm tra dự đoán trên như sau:\n\n• Bước 1: Cho 32,5 mL ethyl alcohol, 30,0 mL acetic acid và 10,5 mL $\\ce{H2SO4}$ đặc vào bình cầu, lắc đều.\n\n• Bước 2: Lắp ống sinh hàn hồi lưu vào bình phản ứng và đun trên bếp cách thuỷ có điều chỉnh nhiệt độ ở nhiệt độ 60°C trong 60 phút. Tắt bếp và để nguội bình phản ứng.\n\n• Bước 3: Chưng cất tách hỗn hợp sản phẩm, tách ethyl acetate bằng phễu chiết, rửa sạch, làm khô bằng $\\ce{CaCl2}$ khan.\n\n• Bước 4: Tiến hành chưng cất lại ethyl acetate bằng hệ sinh hàn ở khoảng nhiệt độ 77°C, thu ethyl acetate và đong thể tích ethyl acetate thu được bằng ống đong.\n\nLặp lại thí nghiệm trên, chỉ thay đổi nhiệt độ ở bước 2 lần lượt là 65; 70; 75; 80; 85. Nhóm học sinh ghi lại thể tích ethyl acetate thu được với thời gian thí nghiệm tương ứng và kết quả ở bảng sau:\n\n[[TABLE:[[\"Nhiệt độ (°C)\", \"60\", \"65\", \"70\", \"75\", \"80\", \"85\"], [\"Thể tích ethyl acetate (mL)\", \"25,8\", \"30,5\", \"35,1\", \"39,8\", \"36,6\", \"32,9\"]]]]\n\nCho các phát biểu sau:",
+			"items": [
+				{
+					"t": "Theo kết quả thí nghiệm trên, thể tích ethyl acetate thu được ở 70°C là nhiều nhất."
+				},
+				{
+					"t": "Với các giá trị nhiệt độ khảo sát, phản ứng ester hoá tạo ethyl acetate ở 80°C có hiệu suất cao hơn ở 60°C."
+				},
+				{
+					"t": "Số liệu cho thấy phản ứng có nhiệt độ tối ưu ở 75°C, sau đó hiệu suất tổng hợp ethyl acetate giảm."
+				},
+				{
+					"t": "Từ kết quả thí nghiệm, kết luận được khi nhiệt độ tăng thì hiệu suất phản ứng ester hoá càng tăng."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-112",
+			"part": 2,
+			"no": 22,
+			"type": "tf",
+			"stem": "Hợp chất hữu cơ X có phần trăm khối lượng C và H lần lượt là 68,04%, 7,22%, còn lại là O. Hình ảnh dưới đây là kết quả chụp phổ khối lượng (MS) của X:\n\n[[IMG:h12p2_image61]]\n\nBiết X được tạo bởi từ phản ứng ester hoá giữa alcohol Y (no, đơn chức, mạch phân nhánh, $\\ce{MY}$ = 74) với acid hữu cơ Z (trong phân tử chứa nhóm -OH và -COOH liên kết trực tiếp vào vòng benzene ở vị trí ortho).",
+			"items": [
+				{
+					"t": "X có công thức phân tử $\\ce{C11H14O5}$."
+				},
+				{
+					"t": "X có tên gọi là isobutyl salicylate."
+				},
+				{
+					"t": "Trong phân tử của X có chứa 2 loại nhóm chức khác nhau là ester và alcohol."
+				},
+				{
+					"t": "X tác dụng tối đa với NaOH trong dung dịch theo tỷ lệ mol 1 : 2."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-114",
+			"part": 2,
+			"no": 23,
+			"type": "tf",
+			"stem": "Phản ứng ester hoá giữa isoamyl alcohol (3-methylbutan-1-ol) và acetic acid (xúc tác $\\ce{H2SO4}$ đặc, đun nóng) thu được isoamyl acetate. Đây là một ester có mùi chuối chín đặc trưng, được sử dụng làm dung môi pha sơn và làm chất tạo hương trong công nghiệp thực phẩm.",
+			"items": [
+				{
+					"t": "Isoamyl alcohol dùng trong phản ứng trên là một alcohol bậc II."
+				},
+				{
+					"t": "Do isoamyl alcohol thường có giá thành cao hơn acetic acid, trong sản xuất công nghiệp, người ta thường dùng dư một lượng lớn acetic acid để tối ưu hoá hiệu suất chuyển hoá của isoamyl alcohol."
+				},
+				{
+					"t": "Một cơ sở cần sản xuất một mẻ nước giải khát có sử dụng 130 gam isoamyl acetate làm hương liệu. Giả sử hiệu suất của quá trình ester hoá đạt 60%, khối lượng acetic acid tối thiểu cần sử dụng là 90 gam."
+				},
+				{
+					"t": "Isoamyl acetate tách lớp và nổi lên trên mặt nước do ester này nhẹ hơn nước và không tan trong nước."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-115",
+			"part": 2,
+			"no": 24,
+			"type": "tf",
+			"stem": "Propyl ethanoate (X) là ester có mùi đặc trưng của quả lê, isoamyl acetate (Y) là ester có mùi đặc trưng của chuối chín.",
+			"items": [
+				{
+					"t": "X và Y đều là ester no, đơn chức, mạch hở."
+				},
+				{
+					"t": "Không thể phân biệt X và Y bằng phương pháp phổ MS."
+				},
+				{
+					"t": "Thủy phân hoàn toàn X và Y trong dung dịch NaOH đều thu được cùng một loại muối."
+				},
+				{
+					"t": "Ở cùng điều kiện, X bay hơi chậm hơn nên thường lưu hương lâu hơn Y."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-116",
+			"part": 2,
+			"no": 25,
+			"type": "tf",
+			"stem": "Một nhóm học sinh dưới sự hướng dẫn của giáo viên thực hiện thí nghiệm điều chế ester, đã tiến hành theo các bước sau:\n\nBước 1: Cho vào bình cầu đáy tròn 22 mL pentyl alcohol (D = 0,81 g/mL) và V mL acetic acid (D = 1,05 g/mL).\n\nBước 2: Thêm tiếp vào bình cầu đó 4 mL dung dịch sulfuric acid đặc và một ít đá bọt. Đun hồi lưu hỗn hợp trong khoảng 30 phút.\n\nBước 3: Sau khi tách khỏi hỗn hợp và làm sạch, nhóm học sinh tiến hành cân khối lượng ester, xác định được khối lượng là 17 gam.\n\nTrong hỗn hợp phản ứng ban đầu ở bình cầu đáy tròn, nhóm thí nghiệm còn cho thêm một ít hạt silicagel có màu xanh (do được nhuộm $\\ce{CoCl2)}$ vào trước khi đun hồi lưu.",
+			"items": [
+				{
+					"t": "Vai trò của đá bọt là giúp hỗn hợp phản ứng không bị sôi mạnh."
+				},
+				{
+					"t": "Để tỉ lệ mol giữa pentyl alcohol và acetic acid là 1 : 1 thì giá trị của V là 11 mL (cho phép làm tròn đáp án đến hàng đơn vị)"
+				},
+				{
+					"t": "Mục đích của việc thêm vào các hạt silicagel là hấp thụ nước sinh ra trong phản ứng ester hoá, nhờ đó giúp hiệu suất ester hoá tăng lên."
+				},
+				{
+					"t": "Khi kết thúc thí nghiệm, các hạt silicagel từ màu xanh chuyển sang màu hồng do tạo thành phức $\\ce{[Co(H2O)4]Cl2}$ có màu hồng."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-118",
+			"part": 2,
+			"no": 26,
+			"type": "tf",
+			"stem": "Methyl paraben (Z) là một chất bảo quản phổ biến trong mỹ phẩm và được điều chế từ methanol (Y) và acid 4-hydroxybenzoic (X) và theo phương trình hóa học sau:\n\np-$\\ce{HOC6H4COOH}$ (X) + $\\ce{CH3OH}$ (Y) ⇌ p-$\\ce{HOC6H4COOCH3}$ (Z) + $\\ce{H2O}$\n\nỞ một nhiệt độ xác định, hằng số cân bằng của phản ứng trên là $K_C$ = 4.",
+			"items": [
+				{
+					"t": "Trong phản ứng trên, phân tử nước được tạo thành do sự phân cắt nhóm -OH của chất Y và nguyên tử H của chất X."
+				},
+				{
+					"t": "Trong phản ứng trên, $\\ce{H2SO4}$ đặc chỉ đóng vai trò là chất xúc tác."
+				},
+				{
+					"t": "Không thể phân biệt chất X và Z bằng dùng dung dịch $\\ce{NaHCO3}$."
+				},
+				{
+					"t": "Đun nóng hỗn hợp gồm 138 gam chất X và 51,2 gam chất Y (xúc tác acid, giả thiết thể tích hỗn hợp không đổi). Khi phản ứng đạt đến trạng thái cân bằng, hiệu suất của phản ứng đạt 80%."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-120",
+			"part": 2,
+			"no": 27,
+			"type": "tf",
+			"stem": "[[IMG:h12p2_image90]]Methyl salicylate còn được gọi là dầu nóng, một hoạt chất giảm đau, chống viêm dùng ngoài da phổ biến. Quy trình điều chế trong phòng thí nghiệm thực hiện theo các bước sau:\n\nBước 1: Hòa tan 1,38 gam salicylic acid với 4 mL methanol (D = 0,792 g/mL)\n\ntrong bình cầu ba cổ 250 mL, thêm 0,25 mL dung dịch $\\ce{H2SO4}$ 98%. Lắp ống\n\nsinh hàn dạng ruột xoắn, dựng đứng. Đun hỗn hợp ở 90 °C trong 6 giờ.\n\nBước 2: Chuyển hỗn hợp từ bình cầu ba cổ ra bình cầu có lắp ống sinh hàn nghiêng và đun hỗn hợp ở 65 °C đến khi không còn hơi thoát ra.\n\nBước 3: Cho hỗn hợp trong bình cầu vào phễu chiết, tráng sạch bình cầu bằng dung dịch $\\ce{NaHCO3}$ bão hòa và tiếp tục cho thêm 5 mL $\\ce{NaHCO3}$ bão hòa vào phễu chiết. Lắc nhẹ phễu chiết rồi để yên, thu lấy lớp chất lỏng phía dưới. Rửa lại lớp dưới bằng $\\ce{NaHCO3}$ bão hòa nhiều lần (3-5 lần).\n\nBước 4: Tiếp tục rửa hỗn hợp với lần lượt 5 và 10 mL nước cất. Cho hỗn hợp vào cốc thuỷ tinh, thêm khoảng 0,5 gam $\\ce{Na2SO4}$ khan. Gạn lấy lớp ester sạch.",
+			"items": [
+				{
+					"t": "Mục đích chính của Bước 2 là tách lấy hơi methanol ra khỏi hỗn hợp sau phản ứng."
+				},
+				{
+					"t": "Trong Bước 3, $\\ce{NaHCO3}$ đóng vai trò loại bỏ sulfuric acid và salicylic acid ra khỏi ester."
+				},
+				{
+					"t": "Trong Bước 3, thay $\\ce{NaHCO3}$ bằng $\\ce{Na2CO3}$ sẽ không ảnh hưởng đến lượng ester trong hỗn hợp."
+				},
+				{
+					"t": "Sau Bước 4, khối lượng ester thu được là 1,368 gam thì hiệu suất phản ứng ester hoá đạt được là 90%."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-121",
+			"part": 2,
+			"no": 28,
+			"type": "tf",
+			"stem": "Đồ thị dưới đây biểu diễn hiệu suất tạo ethyl acetate theo thời gian đun trong hai thí nghiệm: (I) tỉ lệ mol acid : alcohol = 1 : 1; (II) tỉ lệ 1 : 3 (số liệu giả định).\n\n[[IMG:h12s1_yield]]\n\n",
+			"items": [
+				{
+					"t": "Sau 40 phút, hiệu suất của thí nghiệm (II) cao hơn thí nghiệm (I)."
+				},
+				{
+					"t": "Hiệu suất của thí nghiệm (I) đạt 100% sau 120 phút."
+				},
+				{
+					"t": "Kết quả phù hợp với nhận định phản ứng ester hoá là phản ứng thuận nghịch."
+				},
+				{
+					"t": "Trong sản xuất, người ta thường dùng dư chất phản ứng rẻ tiền hơn để tăng hiệu suất ester hoá."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-122",
+			"part": 2,
+			"no": 29,
+			"type": "tf",
+			"stem": "Hình dưới đây là phổ IR của chất X ($\\ce{C4H8O2}$) được dùng làm dung môi trong nước rửa sơn móng tay.\n\n[[IMG:h12s1_ir_ea]]\n\n",
+			"items": [
+				{
+					"t": "Phổ có peak hấp thụ mạnh ở khoảng 1740 cm⁻¹."
+				},
+				{
+					"t": "Phổ có peak rộng trong vùng 3300 – 2500 cm⁻¹."
+				},
+				{
+					"t": "X là ethyl acetate."
+				},
+				{
+					"t": "Nước rửa sơn móng tay chứa X cần để xa nguồn lửa vì X dễ bay hơi, dễ cháy."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-123",
+			"part": 2,
+			"no": 30,
+			"type": "tf",
+			"stem": "Biểu đồ dưới đây cho biết tỉ lệ gốc acid béo no và không no trong một số loại dầu mỡ (gần đúng).\n\n[[IMG:h12s1_fat]]\n\n",
+			"items": [
+				{
+					"t": "Dầu hướng dương có tỉ lệ gốc acid béo không no cao nhất."
+				},
+				{
+					"t": "Mỡ lợn có tỉ lệ gốc acid béo no cao hơn dầu dừa."
+				},
+				{
+					"t": "Người có nguy cơ tim mạch nên ưu tiên dầu ô liu, dầu hướng dương hơn mỡ lợn."
+				},
+				{
+					"t": "Dầu hướng dương dễ bị ôi hơn dầu dừa khi để lâu ngoài không khí."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-124",
+			"part": 2,
+			"no": 31,
+			"type": "tf",
+			"stem": "Biểu đồ dưới đây cho biết nhiệt độ nóng chảy gần đúng của tristearin, tripalmitin (chất béo của glycerol với stearic acid, palmitic acid) và triolein (chất béo của glycerol và oleic acid).\n\n[[IMG:h12s1_mp]]\n\n",
+			"items": [
+				{
+					"t": "Tristearin có nhiệt độ nóng chảy cao nhất."
+				},
+				{
+					"t": "Ở nhiệt độ phòng (25 °C), tripalmitin ở thể lỏng."
+				},
+				{
+					"t": "Chất béo có gốc acid béo không no có nhiệt độ nóng chảy thấp hơn chất béo có gốc acid béo no."
+				},
+				{
+					"t": "Hydrogen hoá triolein tạo thành tristearin là cơ sở để chuyển dầu lỏng thành bơ thực vật dạng rắn."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-125",
+			"part": 2,
+			"no": 32,
+			"type": "tf",
+			"stem": "Bảng dưới đây cho biết mùi đặc trưng của một số ester dùng làm hương liệu.\n\n[[TABLE:[[\"Ester\", \"Công thức\", \"Mùi đặc trưng\"], [\"Isoamyl acetate\", \"$\\\\ce{CH3COOCH2CH2CH(CH3)2}$\", \"chuối chín\"], [\"Ethyl butanoate\", \"$\\\\ce{CH3CH2CH2COOC2H5}$\", \"dứa\"], [\"Benzyl acetate\", \"$\\\\ce{CH3COOCH2C6H5}$\", \"hoa nhài\"], [\"Methyl butanoate\", \"$\\\\ce{CH3CH2CH2COOCH3}$\", \"táo\"], [\"Propyl acetate\", \"$\\\\ce{CH3COOCH2CH2CH3}$\", \"lê\"], [\"Octyl acetate\", \"$\\\\ce{CH3COO[CH2]7CH3}$\", \"cam\"], [\"Geranyl acetate\", \"(ester của geraniol)\", \"hoa hồng\"]]]]\n\n",
+			"items": [
+				{
+					"t": "Isoamyl acetate được dùng tạo hương chuối chín cho bánh kẹo."
+				},
+				{
+					"t": "Benzyl acetate có mùi dứa."
+				},
+				{
+					"t": "Methyl butanoate và propyl acetate là đồng phân của nhau."
+				},
+				{
+					"t": "Có thể điều chế propyl acetate bằng phản ứng ester hoá giữa acetic acid và propan-1-ol."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-126",
+			"part": 2,
+			"no": 33,
+			"type": "tf",
+			"stem": "Biểu đồ dưới đây cho biết nhiệt độ sôi của một số ester, alcohol và carboxylic acid.\n\n[[IMG:h12s1_bp]]\n\n",
+			"items": [
+				{
+					"t": "Butan-1-ol có nhiệt độ sôi 118 °C."
+				},
+				{
+					"t": "Ethyl acetate có nhiệt độ sôi cao hơn butanoic acid."
+				},
+				{
+					"t": "Có thể tách riêng hoàn toàn ethyl acetate khỏi ethanol (sôi ở 78 °C) chỉ bằng chưng cất thường."
+				},
+				{
+					"t": "Ester phân tử khối nhỏ dễ bay hơi nên được dùng làm dung môi cho sơn, keo nhanh khô."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-127",
+			"part": 2,
+			"no": 34,
+			"type": "tf",
+			"stem": "Chất béo cung cấp khoảng 9 kcal/g, gấp đôi chất bột đường và chất đạm (khoảng 4 kcal/g). Trong cơ thể, chất béo bị thuỷ phân nhờ enzyme lipase.",
+			"items": [
+				{
+					"t": "Chất béo là nguồn dự trữ năng lượng của cơ thể."
+				},
+				{
+					"t": "Sản phẩm thuỷ phân chất béo trong cơ thể là glycerol và acid béo."
+				},
+				{
+					"t": "20 g chất béo cung cấp năng lượng bằng khoảng 45 g tinh bột."
+				},
+				{
+					"t": "Để giảm cân an toàn, nên bỏ hoàn toàn chất béo khỏi khẩu phần."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-128",
+			"part": 2,
+			"no": 35,
+			"type": "tf",
+			"stem": "Một nhóm học sinh điều chế isoamyl acetate: đun hồi lưu hỗn hợp isoamyl alcohol, acetic acid dư và vài giọt $\\ce{H2SO4}$ đặc; để nguội, rót vào nước lạnh, rửa lớp hữu cơ bằng dung dịch $\\ce{NaHCO3}$, rồi làm khô.",
+			"items": [
+				{
+					"t": "Rửa bằng dung dịch $\\ce{NaHCO3}$ để loại bỏ acid còn lẫn trong ester."
+				},
+				{
+					"t": "Khi rót vào nước lạnh, isoamyl acetate tạo lớp riêng nằm dưới đáy cốc."
+				},
+				{
+					"t": "Đun hồi lưu giúp hạn chế chất dễ bay hơi thoát ra ngoài trong quá trình phản ứng."
+				},
+				{
+					"t": "Sản phẩm thu được có thể dùng làm hương liệu tạo mùi chuối chín."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-129",
+			"part": 2,
+			"no": 36,
+			"type": "tf",
+			"stem": "Biodiesel được sản xuất bằng cách cho dầu thực vật hoặc dầu ăn thải phản ứng với methanol (xúc tác NaOH), thu được methyl ester của acid béo và glycerol.",
+			"items": [
+				{
+					"t": "Sản xuất biodiesel từ dầu ăn thải vừa tạo nhiên liệu vừa giảm ô nhiễm."
+				},
+				{
+					"t": "Từ 1 mol chất béo thu được tối đa 1 mol methyl ester."
+				},
+				{
+					"t": "Glycerol tạo thành có thể tách khỏi biodiesel vì hai chất hầu như không tan vào nhau, tạo hai lớp."
+				},
+				{
+					"t": "Biodiesel cháy sinh ra ít khí lưu huỳnh dioxide hơn dầu diesel từ dầu mỏ."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-130",
+			"part": 2,
+			"no": 37,
+			"type": "tf",
+			"stem": "Một nhóm học sinh điều chế ethyl acetate từ acetic acid và lượng dư ethanol (xúc tác $\\ce{H2SO4}$ đặc). Kết quả được ghi trong bảng:\n\n[[TABLE:[[\"Đại lượng\", \"Giá trị\"], [\"Khối lượng acetic acid đem dùng (g)\", \"6\"], [\"Khối lượng ethyl acetate thu được (g)\", \"5,28\"], [\"Phân tử khối acetic acid / ethyl acetate\", \"60 / 88\"]]]]\n\n",
+			"items": [
+				{
+					"t": "Khối lượng ethyl acetate thu được là 5,28 g."
+				},
+				{
+					"t": "Ethyl acetate được dùng làm phân bón lá."
+				},
+				{
+					"t": "Hiệu suất phản ứng ester hoá là 70%."
+				},
+				{
+					"t": "Với hiệu suất như trên, để thu được 1 kg ethyl acetate cần khoảng 1,14 kg acetic acid."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-135",
+			"part": 2,
+			"no": 38,
+			"type": "tf",
+			"stem": "Một nhóm học sinh điều chế methyl salicylate từ salicylic acid và lượng dư methanol (xúc tác $\\ce{H2SO4}$ đặc). Kết quả được ghi trong bảng:\n\n[[TABLE:[[\"Đại lượng\", \"Giá trị\"], [\"Khối lượng salicylic acid đem dùng (g)\", \"13,8\"], [\"Khối lượng methyl salicylate thu được (g)\", \"12,16\"], [\"Phân tử khối salicylic acid / methyl salicylate\", \"138 / 152\"]]]]\n\n",
+			"items": [
+				{
+					"t": "Khối lượng methyl salicylate thu được là 13,16 g."
+				},
+				{
+					"t": "Methyl salicylate được dùng làm thuốc xoa bóp giảm đau."
+				},
+				{
+					"t": "Hiệu suất phản ứng ester hoá là 80%."
+				},
+				{
+					"t": "Với hiệu suất như trên, để thu được 1 kg methyl salicylate cần khoảng 0,91 kg salicylic acid."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-136",
+			"part": 2,
+			"no": 39,
+			"type": "tf",
+			"stem": "Bảng dưới đây cho biết phân tử khối, nhiệt độ sôi và độ tan trong nước (ở 20 °C) của một số ester.\n\n[[TABLE:[[\"Ester\", \"Methyl formate\", \"Methyl acetate\", \"Ethyl acetate\", \"Propyl acetate\", \"Isoamyl acetate\"], [\"Phân tử khối\", \"60\", \"74\", \"88\", \"102\", \"130\"], [\"Nhiệt độ sôi (°C)\", \"32\", \"57\", \"77\", \"102\", \"142\"], [\"Độ tan (g/100 g nước)\", \"30\", \"24,5\", \"8,3\", \"1,9\", \"0,2\"]]]]\n\n",
+			"items": [
+				{
+					"t": "Ethyl acetate có nhiệt độ sôi 57 °C."
+				},
+				{
+					"t": "Methyl formate có độ tan trong nước nhỏ nhất."
+				},
+				{
+					"t": "Với các ester trong bảng, khi phân tử khối tăng thì nhiệt độ sôi tăng và độ tan trong nước giảm."
+				},
+				{
+					"t": "Methyl formate dễ bay hơi nhất trong các ester ở bảng nên cần được bảo quản trong lọ kín, nơi thoáng mát."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-137",
+			"part": 2,
+			"no": 40,
+			"type": "tf",
+			"stem": "Bảng dưới đây cho biết thành phần (% khối lượng, gần đúng) các gốc acid béo trong ba loại chất béo.\n\n[[TABLE:[[\"Loại chất béo\", \"Palmitic acid\", \"Stearic acid\", \"Oleic acid\", \"Linoleic acid\"], [\"Dầu cọ\", \"44\", \"5\", \"39\", \"10\"], [\"Dầu đậu nành\", \"11\", \"4\", \"23\", \"54\"], [\"Mỡ bò\", \"26\", \"19\", \"42\", \"3\"]]]]\n\n",
+			"items": [
+				{
+					"t": "Dầu đậu nành có tỉ lệ gốc linoleic acid cao nhất trong ba loại chất béo."
+				},
+				{
+					"t": "Tỉ lệ gốc stearic acid trong mỡ bò là 4%."
+				},
+				{
+					"t": "Tổng tỉ lệ các gốc acid béo no (palmitic, stearic) trong dầu cọ là 39%."
+				},
+				{
+					"t": "Ở nhiệt độ phòng, mỡ bò dễ đông đặc hơn dầu đậu nành vì mỡ bò chứa nhiều gốc acid béo no hơn."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-138",
+			"part": 2,
+			"no": 41,
+			"type": "tf",
+			"stem": "Bảng dưới đây là thông tin dinh dưỡng trên bao bì một loại bánh quy (tính cho 100 g bánh).\n\n[[TABLE:[[\"Thành phần\", \"Năng lượng\", \"Chất béo\", \"– trong đó chất béo bão hoà\", \"Carbohydrate\", \"Protein\"], [\"Hàm lượng\", \"480 kcal\", \"22 g\", \"10 g\", \"64 g\", \"6 g\"]]]]\n\nBiết 1 g chất béo cung cấp khoảng 9 kcal.\n\n",
+			"items": [
+				{
+					"t": "100 g bánh chứa tổng cộng 10 g chất béo."
+				},
+				{
+					"t": "Ăn quá nhiều chất béo bão hoà làm tăng nguy cơ mắc bệnh tim mạch."
+				},
+				{
+					"t": "Chất béo trong 100 g bánh cung cấp khoảng 198 kcal."
+				},
+				{
+					"t": "Với nhu cầu 2000 kcal/ngày, ăn 300 g bánh này mỗi ngày vẫn bảo đảm năng lượng từ chất béo bão hoà dưới 10% tổng năng lượng."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-139",
+			"part": 2,
+			"no": 42,
+			"type": "tf",
+			"stem": "Cho 2 mL ethyl acetate vào mỗi ống nghiệm (1) và (2). Thêm 2 mL dung dịch $\\ce{H2SO4}$ 20% vào ống (1), 2 mL dung dịch NaOH 30% vào ống (2). Lắc đều rồi đun cách thuỷ (65 – 70 °C) khoảng 5 phút.",
+			"items": [
+				{
+					"t": "Trước khi đun, chất lỏng trong mỗi ống nghiệm đều tách thành hai lớp."
+				},
+				{
+					"t": "Sau khi đun, chất lỏng trong ống (2) trở nên đồng nhất, còn ống (1) vẫn còn lớp ester."
+				},
+				{
+					"t": "Phản ứng thuỷ phân ethyl acetate trong ống (1) là phản ứng một chiều."
+				},
+				{
+					"t": "Đun trực tiếp ống nghiệm trên ngọn lửa đèn cồn an toàn hơn đun cách thuỷ."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-140",
+			"part": 2,
+			"no": 43,
+			"type": "tf",
+			"stem": "Các vitamin A, D, E, K tan trong chất béo; carotene trong cà rốt, gấc là tiền chất của vitamin A.",
+			"items": [
+				{
+					"t": "Vitamin C là vitamin tan trong chất béo."
+				},
+				{
+					"t": "Ăn cà rốt xào với dầu giúp cơ thể hấp thụ carotene tốt hơn ăn cà rốt luộc."
+				},
+				{
+					"t": "Chất béo trong khẩu phần ăn giúp cơ thể hấp thụ các vitamin tan trong dầu."
+				},
+				{
+					"t": "Có thể uống viên vitamin A dạng dầu càng nhiều càng tốt vì vitamin tan trong chất béo được đào thải rất nhanh."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-141",
+			"part": 2,
+			"no": 44,
+			"type": "tf",
+			"stem": "Nhỏ 1 mL ethyl acetate vào ống nghiệm chứa 3 mL nước, lắc đều rồi để yên.",
+			"items": [
+				{
+					"t": "Chất lỏng tách thành hai lớp, lớp ethyl acetate nằm phía trên."
+				},
+				{
+					"t": "Ngửi (phẩy nhẹ) thấy mùi khai đặc trưng."
+				},
+				{
+					"t": "Thêm vài giọt dung dịch iodine (màu nâu) rồi lắc, màu của iodine tập trung chủ yếu ở lớp ester phía trên vì iodine tan tốt trong ethyl acetate hơn trong nước."
+				},
+				{
+					"t": "Ethyl acetate không dùng được để chiết các chất hữu cơ vì tan vô hạn trong nước."
+				}
+			]
+		},
+		{
+			"id": "h12b01-p2-142",
+			"part": 2,
+			"no": 45,
+			"type": "tf",
+			"stem": "Dầu thực vật và mỡ động vật là các chất béo quen thuộc trong bữa ăn.",
+			"items": [
+				{
+					"t": "Dầu lạc, dầu vừng, dầu đậu nành là chất béo ở thể rắn ở nhiệt độ phòng."
+				},
+				{
+					"t": "Mỡ lợn, mỡ bò thường ở thể rắn hoặc đông đặc ở nhiệt độ phòng mát."
+				},
+				{
+					"t": "Dầu thực vật thường ở thể lỏng vì chứa nhiều gốc acid béo không no."
+				},
+				{
+					"t": "Khi thiếu dầu ăn, có thể dùng dầu nhớt máy (hydrocarbon) để chiên rán."
+				}
+			]
+		}
+	]
+}
+{
+	"questions": [
+		{
+			"id": "h12b01-p3-88",
+			"part": 3,
+			"no": 1,
+			"type": "short",
+			"stem": "Methyl cinnamate (ester của cinnamic acid) là chất rắn có mùi thơm nồng. Methyl cinnamate có công thức cấu tạo C6H5CH=CHCOOCH3.\n\nXác định tỷ lệ khối lượng carbon và oxygen trong phân tử methyl cinnamate.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-89",
+			"part": 3,
+			"no": 2,
+			"type": "short",
+			"stem": "Cho các chất có công thức cấu tạo sau đây: (1) $\\ce{HCOOC2H5}$; (2) $\\ce{CH3COOH}$; (3) $\\ce{CH3COOCH3}$; (4) $\\ce{CH2=CHCOOCH3}$; (5) $\\ce{HOCH2CH2OH}$ ; (6) $\\ce{CH3OOC-COOC6H5}$. Số thứ tự từ nhỏ đến lớn gồm các hợp chất thuộc loại ester và xếp theo một dãy gồm bốn số (ví dụ: 1234, 2456...)",
+			"kind": "digits"
+		},
+		{
+			"id": "h12b01-p3-90",
+			"part": 3,
+			"no": 3,
+			"type": "short",
+			"stem": "Một học sinh gọi tên các ester như sau:\n\n(1) $\\ce{HCOOCH3}$: methyl formate.\n\n(2) $\\ce{CH3CH2COOCH=CH2}$: vinyl propanoate.\n\n(3) $\\ce{CH2=C(CH3)-COOCH2CH3}$: ethyl methacrylate.\n\n(4) $\\ce{CH2=CHCOOCH2CH2CH3}$: isopropyl acrylate.\n\n(5) $\\ce{CH3COOCH2CH2CH(CH3)2}$: isoamyl acetate.\n\n(6) $\\ce{C6H5COOCH2C6H5}$: phenyl benzoate.\n\nCó bao nhiêu ester gọi không đúng tên?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-91",
+			"part": 3,
+			"no": 4,
+			"type": "short",
+			"stem": "Thủy phân ester có công thức phân tử $\\ce{C4H8O2}$ trong môi trường acid thu được formic acid và một alcohol Y. Tổng số nguyên tử trong một phân tử Y bằng bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-92",
+			"part": 3,
+			"no": 5,
+			"type": "short",
+			"stem": "Ester X có công thức phân tử là $\\ce{C5H10O2¸}$ xà phòng hóa X bằng dung dịch NaOH thì thu được sodium acetate. Có bao nhiêu đồng phân cấu tạo phù hợp với X?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-93",
+			"part": 3,
+			"no": 6,
+			"type": "short",
+			"stem": "Để điều chế isoamyl acetate trong phòng thí nghiệm, một học sinh đã đun nóng 4,0 mL acetic acid (D = 1,05 g/mL) với 8,0 mL isoamyl alcohol $\\ce{(CH3)2CHCH2CH2OH}$ (D = 0,81 g/mL), có dung dịch $\\ce{H2SO4}$ đặc làm xúc tác, thu được 5,2 mL isoamyl acetate (D = 0,88 g/mL). Hiệu suất phản ứng là y%. Hãy xác định giá trị của y (làm tròn đến hàng phần mười).",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-94",
+			"part": 3,
+			"no": 7,
+			"type": "short",
+			"stem": "Cho salicylic acid (2-hydroxylbenzoic acid) phản ứng với methyl alcohol có mặt sulfuric acid làm xúc tác, thu được methyl salicylate $\\ce{(C8H8O3)}$ dùng làm chất giảm đau. Để sản xuất 15,4 triệu miếng cao dán giảm đau khi vận động thể thao cần tối thiểu m tấn salicylic acid từ phản ứng trên. Biết mỗi miếng cao dán có chứa 105 mg methyl salicylate và hiệu suất phản ứng đạt 70%. Giá trị của m là bao nhiêu? (kết quả làm tròn đến hàng phần mười)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-95",
+			"part": 3,
+			"no": 8,
+			"type": "short",
+			"stem": "Aspirin là một hợp chất được sử dụng làm giảm đau, hạ sốt được điều chế theo phản ứng sau:\n\n$\\ce{(CH3CO)2O}$ + $\\ce{HOC6H4COOH}$ → $\\ce{CH3COOC6H4COOH}$ + $\\ce{CH3COOH}$\n\nTừ 5 tấn salicylic acid có thể sản xuất tối đa được x triệu viên thuốc aspirin. Biết rằng mỗi viên thuốc có chứa 500 mg aspirin và hiệu suất phản ứng đạt 75%. Giá trị của x là (làm tròn đến hàng phần chục).",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-96",
+			"part": 3,
+			"no": 9,
+			"type": "short",
+			"stem": "Methyl salicylate dùng làm thuốc xoa bóp giảm đau, được điều chế theo phản ứng sau:\n\n$\\ce{HOC6H4COOH}$ + $\\ce{CH3OH}$ ⇋ $\\ce{HOC6H4COOCH3}$ + $\\ce{H2O}$.\n\nĐể sản xuất 7,6 triệu tuýp thuốc xoa bóp giảm đau cần tối thiểu m tấn salicylic acid. Biết mỗi tuýp thuốc chứa 2,7 gam methyl salicylate và hiệu suất phản ứng tính theo salicylic acid là 80%. Giá trị của m là bao nhiêu? (Kết quả làm tròn tới hàng phần chục)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-97",
+			"part": 3,
+			"no": 10,
+			"type": "short",
+			"stem": "Aspirin là loại thuốc dùng để trị các chứng đau đầu, đau cơ, hạ sốt. Một viên nén thường chứa 325 mg aspirin và các tá dược khác. Biết công thức aspirin như sau: $\\ce{o-CH3COO-C6H4-COOH}$. Khối lượng KOH cần để tác dụng hết với aspirin có trong 2 viên nén là bao nhiêu miligam? (Làm tròn đến hàng đơn vị)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-98",
+			"part": 3,
+			"no": 11,
+			"type": "short",
+			"stem": "Ester X đơn chức, mạch hở có tỉ khối so với oxygen bằng 2,75. Đun nóng 6,6 gam X với 52 gam dung dịch NaOH 10%, cô cạn dung dịch sau phản ứng thu được phần rắn có khối lượng 8,35 gam và phần hơi chứa alcohol Y. Tổng số nguyên tử trong phân tử Y là bao nhiêu ?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-99",
+			"part": 3,
+			"no": 12,
+			"type": "short",
+			"stem": "Đun nóng một loại mỡ động vật với dung dịch KOH, sản phẩm thu được có chứa muối potassium palmitate $\\ce{(C15H31COOK)}$. Phân tử khối của potassium palmitate là bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-100",
+			"part": 3,
+			"no": 13,
+			"type": "short",
+			"stem": "Xà phòng hóa hoàn toàn triglyceride X trong dung dịch NaOH (vừa đủ), thu được sodium oleate và sodium palmitate theo tỷ lệ mol tương ứng 1 : 2. Phân tử khối của X là bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-101",
+			"part": 3,
+			"no": 14,
+			"type": "short",
+			"stem": "Xà phòng hóa hoàn toàn triglyceride X trong dung dịch NaOH dư, thu được glycerol, sodium oleate, sodium stearate và sodium palmitate. Phân tử khối của X là bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-102",
+			"part": 3,
+			"no": 15,
+			"type": "short",
+			"stem": "Thủy phân một loại chất béo trong dung dịch NaOH thu được sản phẩm là hỗn hợp của muối sodium palmitate $\\ce{(C15H31COONa)}$ và sodium stearate $\\ce{(C17H35COONa)}$ có tỉ lệ mol 1 : 2. Phân tử khối của loại chất béo trên là bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-103",
+			"part": 3,
+			"no": 16,
+			"type": "short",
+			"stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 10000 kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo cho phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-104",
+			"part": 3,
+			"no": 17,
+			"type": "short",
+			"stem": "Thuỷ phân hoàn toàn m gam triglyceride X bằng 48 gam dung dịch NaOH 30% đun nóng (dùng dư 20% so với lượng lượng phản ứng), thu được glycerol và 89,0 gam hỗn hợp muối của acid béo. Khối lượng mol của X có giá trị bằng bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-105",
+			"part": 3,
+			"no": 18,
+			"type": "short",
+			"stem": "Cho 2 mol $\\ce{CH3COOH}$ phản ứng với 3 mol $\\ce{C2H5OH}$ trong môi trường acid với hiệu suất phản ứng ester hóa đạt 66,67%. Hằng số cân bằng Kc của phản ứng có giá trị là bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-106",
+			"part": 3,
+			"no": 19,
+			"type": "short",
+			"stem": "Carboxylic acid X đơn chức có tác dụng kháng khuẩn nhẹ, được sử dụng trong điều trị một số loại bệnh. Kết quả phân tích nguyên tố (theo khối lượng) cho thấy X chứa 53,33% oxygen. Ethanol phản ứng với X trong môi trường $\\ce{H2SO4}$ đặc tạo thành chất hữu cơ Y theo phương trình hoá học sau:\n\n$\\ce{C2H5OH}$(l) + X(l) ⇌ Y(l) + $\\ce{H2O}$(l)\n\nỞ nhiệt độ t °C, giá trị $K_C$ của phản ứng trên là 3,4. Nếu cho 46,0 gam ethanol phản ứng với 60,0 gam X trong bình dung tích 1 L ở t °C thì khối lượng Y thu được ở trạng thái cân bằng là bao nhiêu gam? (làm tròn kết quả đến hàng đơn vị) (Coi tổng thể tích của hệ phản ứng không đổi).",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-107",
+			"part": 3,
+			"no": 20,
+			"type": "short",
+			"stem": "Hình vẽ sau minh họa sơ đồ điều chế isoamyl acetate trong phòng thí nghiệm:\n\n[[IMG:h12p3_image33]]\n\nCho các phát biểu sau:\n\n(a). Phản ứng xảy ra trong thí nghiệm trên là phản ứng một chiều.\n\n(b). Nhiệt kế giúp để kiểm soát nhiệt độ trong bình cầu có nhánh.\n\n(c). Trong phễu chiết, lớp chất lỏng nhẹ hơn là isoamyl acetate.\n\n(d). Hợp chất hữu cơ trong bình hứng đều có phổ hồng ngoại IR có số sóng hấp thụ đặc trưng của liên kết OH.\n\nCó bao nhiêu phát biểu là đúng?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-108",
+			"part": 3,
+			"no": 21,
+			"type": "short",
+			"stem": "Tổng số nguyên tử trong một phân tử palmitic acid là bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-109",
+			"part": 3,
+			"no": 22,
+			"type": "short",
+			"stem": "Biodiesel là hỗn hợp methyl ester của acid béo $\\ce{(RCOOCH3)}$, được tạo thành khi chất béo phản ứng với methanol dư trong môi trường kiềm. Từ 300 kg mỡ cá tra (chứa 75% chất béo về khối lượng, còn lại là tạp chất không tham gia phản ứng) sản xuất được tối đa m (kg) biodiesel. Biết: phân tử khối trung bình của chất béo là 890 amu, hiệu suất của toàn bộ quá trình sản xuất đạt 85%. Giá trị của m là bao nhiêu? (Làm tròn kết quả cuối cùng đến hàng đơn vị).",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-110",
+			"part": 3,
+			"no": 23,
+			"type": "short",
+			"stem": "Xà phòng hóa hoàn toàn 100 gam dầu thực vật chỉ gồm các triglyceride bằng 100 gam dung dịch NaOH 16% đun nóng, sau phản ứng thu được 100,66 gam muối của acid béo. Sau khi tách sản phẩm đem trung hòa kiềm dư cần dùng 40 ml dung dịch HCl 1M. Thành phần % theo khối lượng các tạp chất không tác dụng với kiềm có trong dầu thực vật trên?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-111",
+			"part": 3,
+			"no": 24,
+			"type": "short",
+			"stem": "Thủy phân hoàn toàn một triglyceride X trong dung dịch NaOH đun nóng, thu được glycerol và hỗn hợp gồm 2 muối là sodium palmitate $\\ce{(C15H31COONa)}$ và sodium stearate $\\ce{(C17H35COONa)}$. Có tối đa bao nhiêu công thức cấu tạo phù hợp với triglyceride X?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-112",
+			"part": 3,
+			"no": 25,
+			"type": "short",
+			"stem": "Một loại dầu hướng dương có thành phần chất béo chứa hai gốc linoleate, một gốc oleate, có chỉ số ester là 168. Phần trăm khối lượng chất béo trong dầu thực vật đó là bao nhiêu? (Biết chỉ số ester là số miligam KOH dùng để xà phòng hoá hết lượng triglycerid có trong 1 gam chất béo).",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-113",
+			"part": 3,
+			"no": 26,
+			"type": "short",
+			"stem": "Một người có nhu cầu năng lượng hàng ngày là 2200 kcal. Biết rằng mỗi gam chất béo cung cấp 9 kcal và Tổ chức Y tế Thế giới (WHO) khuyến nghị chất béo bão hòa không nên vượt quá 10% tổng lượng calo hàng ngày. Hỏi người này có thể tiêu thụ tối đa bao nhiêu gam chất béo bão hòa mỗi ngày để tuân theo khuyến nghị? (Làm tròn kết quả đến phần chục)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-114",
+			"part": 3,
+			"no": 27,
+			"type": "short",
+			"stem": "Methyl 4-hydroxybenzoate là ester được sử dụng làm chất bảo quản thực phẩm hoặc mĩ phẩm để ngăn chặn sự phát triển của nấm mốc, vi khuẩn có hại.\n\nThuỷ phân methyl 4-hydroxybenzoate trong môi trường acid thu được chất hữu cơ X và một alcohol. Phân tử khối của X bằng bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-115",
+			"part": 3,
+			"no": 28,
+			"type": "short",
+			"stem": "Triolein là chất béo của glycerol và oleic acid, có công thức $\\ce{(C17H33COO)3C3H5}$. Triolein là chất béo thường ở thể lỏng vì trong phân tử chất béo chứa nhiều gốc acid béo không no.Vậy trong chất béo triolein có chứa mấy liên kết π trong phân tử.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-116",
+			"part": 3,
+			"no": 29,
+			"type": "short",
+			"stem": "Trong thành phần của một số dầu để pha sơn có chứa ester của các acid không no oleic acid (X), linoleic acid (Y) với glycerol (A). Số liên kết $\\pi$ trong triester $\\ce{X2YA}$ là bao nhiêu?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-117",
+			"part": 3,
+			"no": 30,
+			"type": "short",
+			"stem": "Trong phòng thí nghiệm, một nhóm học sinh đun nóng 6,0 g acetic acid với lượng dư ethanol (xúc tác $\\ce{H2SO4}$ đặc), sau khi tinh chế thu được 5,28 g ethyl acetate. Tính hiệu suất phản ứng ester hoá (%). (Phân tử khối: acetic acid 60; ethyl acetate 88. Làm tròn đến hàng đơn vị.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-122",
+			"part": 3,
+			"no": 31,
+			"type": "short",
+			"stem": "Trong phòng thí nghiệm, một nhóm học sinh đun nóng 13,8 g salicylic acid với lượng dư methanol (xúc tác $\\ce{H2SO4}$ đặc), sau khi tinh chế thu được 12,16 g methyl salicylate. Tính hiệu suất phản ứng ester hoá (%). (Phân tử khối: salicylic acid 138; methyl salicylate 152. Làm tròn đến hàng đơn vị.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-123",
+			"part": 3,
+			"no": 32,
+			"type": "short",
+			"stem": "Đồ thị dưới đây biểu diễn hiệu suất tạo ester theo thời gian đun (số liệu giả định).\n\n[[IMG:h12s1_yield]]\n\nỞ thí nghiệm (II), dùng 0,5 mol acetic acid. Sau 60 phút, thu được bao nhiêu gam ethyl acetate? (Phân tử khối ethyl acetate là 88. Làm tròn đến hàng đơn vị.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-124",
+			"part": 3,
+			"no": 33,
+			"type": "short",
+			"stem": "Biểu đồ dưới đây cho biết tỉ lệ gốc acid béo no và không no trong một số loại dầu mỡ (gần đúng).\n\n[[IMG:h12s1_fat]]\n\nTỉ lệ gốc acid béo không no trong dầu hướng dương gấp bao nhiêu lần trong dầu dừa? (Làm tròn đến hàng phần mười.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-125",
+			"part": 3,
+			"no": 34,
+			"type": "short",
+			"stem": "Một nhà máy cần 26 kg isoamyl acetate làm hương liệu chuối. Biết hiệu suất ester hoá là 80%, tính khối lượng acetic acid (kg) cần dùng. (Phân tử khối: acetic acid 60; isoamyl acetate 130)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-126",
+			"part": 3,
+			"no": 35,
+			"type": "short",
+			"stem": "Mỗi viên thuốc chứa 500 mg aspirin ($\\ce{C9H8O4}$). Tính khối lượng salicylic acid ($\\ce{C7H6O3}$) (kg) cần để sản xuất 100 000 viên, biết 1 mol salicylic acid tạo 1 mol aspirin và hiệu suất 80%. (H = 1; C = 12; O = 16. Làm tròn đến hàng phần trăm.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-127",
+			"part": 3,
+			"no": 36,
+			"type": "short",
+			"stem": "Mỗi miếng dán giảm đau chứa 15,2 mg methyl salicylate (M = 152). Tính khối lượng methanol (gam) tối thiểu cần để sản xuất 1 triệu miếng dán, biết hiệu suất ester hoá theo methanol là 50%. (Methanol M = 32)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-128",
+			"part": 3,
+			"no": 37,
+			"type": "short",
+			"stem": "Một người cần 2400 kcal mỗi ngày, trong đó năng lượng từ chất béo chiếm 30%. Biết 1 g chất béo cung cấp 9 kcal. Tính khối lượng chất béo (gam) người đó cần mỗi ngày.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-129",
+			"part": 3,
+			"no": 38,
+			"type": "short",
+			"stem": "Sản xuất biodiesel từ 1 tấn dầu ăn thải (coi là chất béo, phân tử khối trung bình 884) phản ứng hoàn toàn với methanol. Tính khối lượng glycerol (kg) thu được. (Làm tròn đến hàng đơn vị.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-130",
+			"part": 3,
+			"no": 39,
+			"type": "short",
+			"stem": "Dầu ô liu chứa chủ yếu triolein (chất béo của glycerol và oleic acid, M = 884). Hydrogen hoá hoàn toàn 8,84 kg triolein cần bao nhiêu mol khí hydrogen?",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-131",
+			"part": 3,
+			"no": 40,
+			"type": "short",
+			"stem": "Một chai nước giải khát hương dứa 330 mL chứa 0,01% (khối lượng/thể tích) ethyl butanoate. Tính khối lượng ethyl butanoate (mg) trong chai.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-133",
+			"part": 3,
+			"no": 41,
+			"type": "short",
+			"stem": "Đồ thị dưới đây biểu diễn hiệu suất tạo ester theo thời gian đun (số liệu giả định); hiệu suất cân bằng của (I) là 67%, của (II) là 85%.\n\n[[IMG:h12s1_yield]]\n\nDùng 0,3 mol acetic acid theo điều kiện thí nghiệm (I), đun đến khi đạt cân bằng. Tính khối lượng ethyl acetate (gam) thu được. (Phân tử khối ethyl acetate là 88. Làm tròn đến hàng phần mười.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-144",
+			"part": 3,
+			"no": 42,
+			"type": "short",
+			"stem": "Một cơ sở sản xuất cần 30,4 kg methyl salicylate (dùng làm thuốc xoa bóp giảm đau). Biết hiệu suất ester hoá là 50%, tính khối lượng salicylic acid (kg) cần dùng. (Phân tử khối: salicylic acid 138; methyl salicylate 152. Làm tròn đến hàng phần trăm.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-147",
+			"part": 3,
+			"no": 43,
+			"type": "short",
+			"stem": "Xà phòng hoá hoàn toàn 1,78 tấn tristearin (chất béo của glycerol và stearic acid, M = 890) để sản xuất xà phòng. Tính khối lượng glycerol (kg) thu được.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-148",
+			"part": 3,
+			"no": 44,
+			"type": "short",
+			"stem": "Để sản xuất 1 tấn bơ thực vật cần hydrogen hoá triolein (chất béo của glycerol và oleic acid, M = 884) thành tristearin (M = 890). Tính số mol khí $\\ce{H2}$ cần để hydrogen hoá hoàn toàn 442 kg triolein.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-149",
+			"part": 3,
+			"no": 45,
+			"type": "short",
+			"stem": "Một viên nang dầu cá chứa 1 g dầu, trong đó 30% là các acid béo không no có nhiều liên kết đôi. Tính tổng khối lượng (gam) acid béo này khi uống 2 viên mỗi ngày trong 30 ngày.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-150",
+			"part": 3,
+			"no": 46,
+			"type": "short",
+			"stem": "Bảng dưới đây cho biết phân tử khối, nhiệt độ sôi và độ tan trong nước (ở 20 °C) của một số ester.\n\n[[TABLE:[[\"Ester\", \"Methyl formate\", \"Methyl acetate\", \"Ethyl acetate\", \"Propyl acetate\", \"Isoamyl acetate\"], [\"Phân tử khối\", \"60\", \"74\", \"88\", \"102\", \"130\"], [\"Nhiệt độ sôi (°C)\", \"32\", \"57\", \"77\", \"102\", \"142\"], [\"Độ tan (g/100 g nước)\", \"30\", \"24,5\", \"8,3\", \"1,9\", \"0,2\"]]]]\n\nỞ 20 °C, 200 g nước hoà tan được tối đa bao nhiêu gam ethyl acetate? (Làm tròn đến hàng phần mười.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-151",
+			"part": 3,
+			"no": 47,
+			"type": "short",
+			"stem": "Bảng dưới đây cho biết thành phần (% khối lượng, gần đúng) các gốc acid béo trong ba loại chất béo.\n\n[[TABLE:[[\"Loại chất béo\", \"Palmitic acid\", \"Stearic acid\", \"Oleic acid\", \"Linoleic acid\"], [\"Dầu cọ\", \"44\", \"5\", \"39\", \"10\"], [\"Dầu đậu nành\", \"11\", \"4\", \"23\", \"54\"], [\"Mỡ bò\", \"26\", \"19\", \"42\", \"3\"]]]]\n\nTính tổng tỉ lệ (%) các gốc acid béo no (palmitic, stearic) trong mỡ bò.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-152",
+			"part": 3,
+			"no": 48,
+			"type": "short",
+			"stem": "Bảng dưới đây là thông tin dinh dưỡng trên bao bì một loại bánh quy (tính cho 100 g bánh).\n\n[[TABLE:[[\"Thành phần\", \"Năng lượng\", \"Chất béo\", \"– trong đó chất béo bão hoà\", \"Carbohydrate\", \"Protein\"], [\"Hàm lượng\", \"480 kcal\", \"22 g\", \"10 g\", \"64 g\", \"6 g\"]]]]\n\nBiết 1 g chất béo cung cấp khoảng 9 kcal.\n\nTính phần trăm năng lượng do chất béo cung cấp trong 100 g bánh. (Làm tròn đến hàng đơn vị.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-153",
+			"part": 3,
+			"no": 49,
+			"type": "short",
+			"stem": "Xà phòng hoá hoàn toàn 8,8 gam ethyl acetate cần vừa đủ V mL dung dịch NaOH 1 M. Tính V. (H = 1; C = 12; O = 16)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-154",
+			"part": 3,
+			"no": 50,
+			"type": "short",
+			"stem": "Bảng dưới đây là thông tin dinh dưỡng trên bao bì một loại bánh quy (tính cho 100 g bánh).\n\n[[TABLE:[[\"Thành phần\", \"Năng lượng\", \"Chất béo\", \"– trong đó chất béo bão hoà\", \"Carbohydrate\", \"Protein\"], [\"Hàm lượng\", \"480 kcal\", \"22 g\", \"10 g\", \"64 g\", \"6 g\"]]]]\n\nBiết 1 g chất béo cung cấp khoảng 9 kcal.\n\nMột người có nhu cầu 2000 kcal/ngày và muốn năng lượng từ chất béo bão hoà không vượt quá 10% tổng năng lượng. Nếu chỉ tính chất béo bão hoà từ loại bánh này, người đó ăn được tối đa bao nhiêu gam bánh mỗi ngày? (Làm tròn đến hàng đơn vị.)",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-155",
+			"part": 3,
+			"no": 51,
+			"type": "short",
+			"stem": "Một xưởng làm kẹo cần dùng 0,05 g isoamyl acetate cho mỗi kilogam kẹo hương chuối. Tính khối lượng isoamyl acetate (gam) cần cho 200 kg kẹo.",
+			"kind": "number"
+		},
+		{
+			"id": "h12b01-p3-156",
+			"part": 3,
+			"no": 52,
+			"type": "short",
+			"stem": "Hydrogen hoá hoàn toàn 884 kg dầu thực vật (coi chỉ gồm chất béo của glycerol và oleic acid, M = 884) để sản xuất bơ thực vật. Tính thể tích khí hydrogen (m³, ở đkc, 1 mol khí chiếm 24,79 L) cần dùng. (Làm tròn đến hàng phần mười.)",
+			"kind": "number"
+		}
+	]
+}
+
+]

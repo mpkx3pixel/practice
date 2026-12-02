@@ -1,0 +1,217 @@
+[
+  {
+    "title": "Câu 1: (D2, B, B, H, V, NLb) Trong buổi học Tin học, cả lớp đang học về lập trình chủ đề Giải quyết vấn đề với sự trợ giúp của máy tính. Bạn Linh đang tìm hiểu về thuộc tính style trong HTML. Em hãy giải thích giúp bạn Linh một số vấn đề sau đúng/ sai :",
+    "items": [
+      {
+        "t": "a) Thuộc tính style dùng để thiết lập định dạng văn bản như chọn màu sắc, phông chữ, cỡ chữ, kiểu chữ, căn lề, tạo khung,… cho một phần tử HTML.",
+        "a": true
+      },
+      {
+        "t": "b) Trên trang HTML, giá trị màu sắc được sử dụng theo giá trị trong hệ màu CMYK.",
+        "a": false
+      },
+      {
+        "t": "c) Thuộc tính font-family dùng để thiết lặp cỡ chữ.",
+        "a": false
+      },
+      {
+        "t": "d) Đoạn mã HTML để hiển thị công thức H2SO4 là <p>H<sub>2</sub>SO<sub>4</sub></p>",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 2: (D2, B, B, H, H, NLb) Cả nhóm lớp 12ĐSTS đang cùng nhau tìm hiểu chủ đề Giải quyết vấn đề với sự trợ giúp của máy tính. Bạn Nga nêu nhận xét sau: Sử dụng danh sách và bảng sẽ giúp văn bản được trình bày khoa học hơn” . Một số bạn cũng có nêu quan điểm như sau:",
+    "items": [
+      {
+        "t": "a) Để chọn kí tự đầu dòng, ta thiết lập giá trị của đặc tính list-style-type trong thuộc tính style bằng một trong 4 giá trị disc, circle, square và none.",
+        "a": false
+      },
+      {
+        "t": "b) Có hai dạng danh sách trong HTML là danh sách có thứ tự và danh sách không có thứ tự.",
+        "a": false
+      },
+      {
+        "t": "c) Để thêm tiêu đề cho bảng, ta sử dụng thẻ <caption>, ngay trước thẻ <table>.",
+        "a": false
+      },
+      {
+        "t": "d) Sử dụng đặc tính con width và height của thuộc tính style để điều chỉnh kích thước của bảng",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 3: (D2, B, H, V, V, NLb) Trong một buổi học thực hành Tin học, Giáo viên yêu cầu học sinh đọc nội dung sau đây để chuẩn bị làm một website giới thiệu Trường mình:",
+    "img": "exercises/008/images/C3.png",
+    "items": [
+      {
+        "t": "a) Thẻ <tr> được sử dụng tạo hàng.",
+        "a": true
+      },
+      {
+        "t": "b) Thuộc tính colspan được sử dụng để gộp các hàng trong bảng.",
+        "a": false
+      },
+      {
+        "t": "c) Đoạn code sau sẽ hiển thị đúng nội dung dòng thứ 2:\n <i> Nguyễn Văn Cánh, Phú Tân, Vĩnh Long </i> .",
+        "a": true
+      },
+      {
+        "t": "d) Để hiển thị nội dung dòng thứ 3, sử dụng các thẻ <span> như sau:\n Số lớp chuyên: <span style=\"color:white; background:black\"> 27 lớp chuyên </span>.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 4: (D2, B, B, H, V, NLc) Trong một buổi học thực hành Tin học, Giáo viên yêu cầu học sinh đọc nội dung sau đây để chuẩn bị làm một website giới thiệu Trường mình:",
+    "img": "exercises/008/images/C4.png",
+    "items": [
+      {
+        "t": "a) Để hiển thị tiêu đề dòng 1, sử dụng thẻ <p>.",
+        "a": true
+      },
+      {
+        "t": "b) Thẻ td: tạo các ô dữ liệu.",
+        "a": true
+      },
+      {
+        "t": "c) Đoạn code sau sẽ hiển thị đúng nội dung dòng thứ 2:\n <u> Nguyễn Văn Cánh, Phú Tân, Vĩnh Long </u> .",
+        "a": false
+      },
+      {
+        "t": "d) Để hiển thị nội dung dòng thứ 4, sử dụng thẻ <strong> như sau:\n Giờ học trong ngày: <strong> 6:50 - 16:45</strong> .",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 5: (D2, B, B, H, V, NLb) Căn tin của nhà trường muốn đưa thông tin về thực đơn của quán lên website Nhà trường đã yêu cầu thành viên của Câu lạc bộ Lập trình CBT hỗ trợ. Các thành viên của câu lạc bộ sau khi nghiên cứu thực đơn đã có các phát biểu như sau đây:",
+    "items": [
+      {
+        "t": "a) Thẻ <ol> được sử dụng để tạo danh sách có thứ tự.",
+        "a": true
+      },
+      {
+        "t": "b) Thẻ <dl> được sử dụng để tạo danh sách không có thứ tự.",
+        "a": false
+      },
+      {
+        "t": "c) Hình ảnh từ file cafe.jpg được đặt trong 1 ô , sử dụng đoạn mã lệnh HTML như sau:\n <td width=\"300px\"> <img src=\"cafe.jpg\"> </td>.",
+        "a": true
+      },
+      {
+        "t": "d) Danh sách đồ uống CAFÉ được đặt trong ô 2, sử dụng đoạn mã lệnh HTML như sau:\n<td> <b>CAFÉ</b>\n<ul type=\"square\">\n<li>Capuchỉno: 50K\n<li>Socola: 40K\n <li>Matcha: 50K\n</ul>\n</td> .",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 6: (D2, B, H,V, V, NLb) Căng tin của nhà trường muốn đưa thông tin về thực đơn của quán lên website Nhà trường đã yêu cầu thành viên của Câu lạc bộ Lập trình CBT hỗ trợ. Các thành viên của câu lạc bộ sau khi nghiên cứu thực đơn đã có các phát biểu như sau đây:",
+    "items": [
+      {
+        "t": "a) Thẻ <ul> không hỗ trợ thay đổi kí tự đầu dòng.",
+        "a": false
+      },
+      {
+        "t": "b) Đặc tính list-style-type trong thuộc tính Style được sử dụng để thay đổi kiểu kí tự đầu dòng trong danh sách không có thứ tự.",
+        "a": true
+      },
+      {
+        "t": "c) Để hiển thị nội dung thực đơn trên, cần sử dụng một bảng không có biên bao gồm 4 ô có cấu trúc như sau:\n <table>\n <tr><td>{Nội dung ô 1}</td><td>{Nội dung ô 2}</td></tr>\n <tr><td>{Nội dung ô 3}</td><td>{Nội dung ô 4}</td></tr>\n </table>.",
+        "a": true
+      },
+      {
+        "t": "d) Danh sách thực đơn NƯỚC ÉP được đặt trong ô 3, sử dụng đoạn mã lệnh HTML như sau: \n <td> <b>NƯỚC ÉP</b> <ol type=\"circle\">\n <li> Chanh leo: 50K\n <li> Nước dứa: 50K\n <li> Nước cam: 40K\n </ol>\n </td>.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 7: (D2, B, H, V, V, NLd) Trong buổi thực hành Tin học về HTML, Giáo viên Tin đã cắt được một website về 1 câu lạc bộ. Câu lạc bộ này muốn đưa một số tệp nhạc lên website. Thành viên của câu lạc bộ đã thiết kế giao diện như hình sau đây.",
+    "img": "exercises/008/images/C7.png",
+    "items": [
+      {
+        "t": "a) Sử dụng thuộc tính font-family trong thẻ <body> để đặt font chữ cho toàn bộ nội dung trang web.",
+        "a": true
+      },
+      {
+        "t": "b) Đoạn mã sau đây cho phép hiển thị nội dung ngày phát hành như thiết kế: Ngày phát hành: <font color=\"grey\">12/02/2024</font>.",
+        "a": true
+      },
+      {
+        "t": "c) Để hiển thị nội dung dòng thứ 2, sử dụng đoạn mã lệnh sau:\n Tên bài hát: <b style: \"background-image: new.jpg\">Thuỷ Triều</b>.",
+        "a": false
+      },
+      {
+        "t": "d) Để chèn file nhạc thuytrieu.mp3, sử dụng đoạn mã sau:\n <center>\n <audio controls>\n <source src=\"thuytrieu.mp3\" type=\"audio/mpeg\"> Your browser does not support the audio element.\n </audio>\n </center>.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 8: (D2, B, H, V, V, NLb) Một trung tâm gia sư muốn làm một website có thông tin và định dạng như sau đây:",
+    "img": "exercises/008/images/C8.png",
+    "items": [
+      {
+        "t": "a) Có thể sử dụng thẻ <h2> cho nội dung dòng thứ nhất.",
+        "a": true
+      },
+      {
+        "t": "b) Đoạn code sau sẽ hiển thị đúng nội dung dòng thứ 2:\n <em> 50 Phạm Thái Bường, Phước Hậu, Vĩnh Long </em>.",
+        "a": true
+      },
+      {
+        "t": "c) Để hiển thị dòng thứ 3, sử dụng đoạn mã lệnh sau:\n <b style=\"color:#999999\"> Hotline: 0909.000.111 - 0909.222.333 - 0909.123.444 </b>",
+        "a": false
+      },
+      {
+        "t": "d) Để hiển thị nội dung dòng thứ 4, sử dụng đoạn mã lệnh sau: Email: <a href=\"mailto:ttvpgs@ntt.edu.vn\">ttvpgs@ntt.edu.vn</a>",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 9: (D2, B, B, H, V, NLb) Cho đoạn mã nguồn HTML như sau:\n <table border=\"1\">\n <tr>\n <td colspan=\"2\"><b>MENU</b></td>\n </tr>\n <tr>\n <td>\n <ul>\n <li>Canh ngao</li>\n <li>Cá thu</li>\n <li>Khoai môn</li>\n </ul>\n </td>\n <td>\n <img href=\"https://hnue.edu.vn/menu.jpg\" alt=\"Thực đơn\">\n </td>\n </tr>\n </table>",
+    "items": [
+      {
+        "t": "a) Thẻ ảnh sử dụng href là sai thuộc tính xác định địa chỉ ảnh.",
+        "a": true
+      },
+      {
+        "t": "b) Không cần cặp thẻ <td></td> cho dòng đầu tiên của bảng.",
+        "a": false
+      },
+      {
+        "t": "c) Trong ô đầu tiên của dòng thứ 2, các món ăn được liệt kê theo một danh sách xác định thứ tự, bắt đầu bằng 1.",
+        "a": false
+      },
+      {
+        "t": "d) Chương trình sẽ hiển thị văn bản trong 1 bảng có 2 hàng và mỗi hàng có 2 cột.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 10: (D2, B, H, V, V, NLb) Một thầy giáo muốn đưa thông tin liên hệ của mình lên website của nhà trường bằng mã HTML với nội dung và định dạng như sau:",
+    "img": "exercises/008/images/C10.png",
+    "items": [
+      {
+        "t": "a) Tiêu đề được in hoa, in đậm và gạch chân.",
+        "a": true
+      },
+      {
+        "t": "b) Sử dụng thẻ <hr> để hiển thị dòng gạch dưới nội dung tiêu đề “THÔNG TIN LIÊN HỆ”.",
+        "a": false
+      },
+      {
+        "t": "c) Đoạn mã sau cho phép căn giữa nội dung dòng tiêu đề “THÔNG TIN LIÊN HỆ”.\n <h1 style=\"text-align: center;\">THÔNG TIN LIÊN HỆ</h1>",
+        "a": true
+      },
+      {
+        "t": "d) Để hiển thị nội dung dòng cuối cùng, sử dụng mã lệnh HTML sau:\n <p>Fax: <b style=”color:#999999\">0703 822734</b>\n Điện thoại: <b style=\"color:#999999\">0703 822734</b></p>",
+        "a": false
+      }
+    ]
+  }
+]

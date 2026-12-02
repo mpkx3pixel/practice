@@ -1,0 +1,151 @@
+[
+  {
+    "q": "(D1, B, NLb) Trong HTML danh sách cơ bản gồm mấy loại:",
+    "options": ["1", "2", "3", "4"],
+    "a": "3"
+  },
+  {
+    "q": "(D1, B, NLb) Thẻ nào dưới đây trong HTML dùng để tạo danh sách không có thứ tự?",
+    "options": ["<ul></ul>.", "<il></il>.", "<ol></ol>.", "<al></al>."],
+    "a": "<ul></ul>."
+  },
+  {
+    "q": "(D1, B, NLb) Trong HTML, danh sách mô tả dùng để liệt kê các mục kèm với mô tả cho từng mục ta sử dụng thẻ nào?",
+    "options": ["<ul></ul>.", "<il></il>.", "<ol></ol>.", "<dl></dl>."],
+    "a": "<dl></dl>."
+  },
+  {
+    "q": "(D1, B, NLb) Cặp thẻ nào dưới đây trong HTML dùng để tạo danh sách có thứ tự?",
+    "options": ["<ul></ul>.", "<il></il>.", "<ol></ol>.", "<al></al>."],
+    "a": "<ol></ol>."
+  },
+  {
+    "q": "(D1, B, NLc) Thẻ HTML nào trong các thẻ bên dưới dùng để tạo bảng?",
+    "options": ["<td>.", "<th>.", "<table>.", "<tr>."],
+    "a": "<table>."
+  },
+  {
+    "q": "(D1, B, NLc) Thuộc tính nào được sử dụng để thêm tiêu đề cho bảng trong HTML?",
+    "options": ["<caption>", "<title>", "<header>", "<thead>"],
+    "a": "<caption>"
+  },
+  {
+    "q": "(D1, B, NLc) Thuộc tính nào trong HTML được sử dụng để điều chỉnh kích thước của bảng?",
+    "options": [
+      "width và height",
+      "size và length",
+      "dimension và length",
+      "width và size"
+    ],
+    "a": "width và height"
+  },
+  {
+    "q": "(D1, B, NLc) Để gộp ô trong một bảng, chúng ta sử dụng thuộc tính nào?",
+    "options": ["mergecell", "colspan và rowspan", "span", "cellmerge"],
+    "a": "colspan và rowspan"
+  },
+  {
+    "q": "(D1, H, NLb) Thuộc tính nào được sử dụng để xác định kiểu đánh số trong danh sách có thứ tự?",
+    "options": ["start", "list-style-type", "type", "order"],
+    "a": "type"
+  },
+  {
+    "q": "(D1, B, NLc) Khi định dạng tạo khung bảng, thuộc tính kiểu_viền của thuộc tính con border trong thuộc tính style không nhận giá trị nào sau đây?",
+    "options": ["Dotted.", "None.", "Shadow.", "Solid."],
+    "a": "Shadow."
+  },
+  {
+    "q": "(D1, H, NLc) Để điều chỉnh kích thước của bảng ta sử dụng:",
+    "options": [
+      "Đặc tính con width của thuộc tính style để điều chỉnh kích thước bảng.",
+      "Đặc tính con width và height của thuộc tính style để điều chỉnh kích thước bảng.",
+      "Đặc tính con height của thuộc tính style để điều chỉnh kích thước bảng.",
+      "Kích thước được điều chỉnh tự động."
+    ],
+    "a": "Đặc tính con width và height của thuộc tính style để điều chỉnh kích thước bảng."
+  },
+  {
+    "q": "(D1, H, NLc) Để thay đổi kí tự đầu dòng trong danh sách không có thứ tự, chúng ta sử dụng thuộc tính nào?",
+    "options": ["type", "list-style-type", "start", "bullet-type"],
+    "a": "list-style-type"
+  },
+  {
+    "q": "(D1, H, NLc) Trong cấu trúc danh sách mô tả, thẻ <dt> có chức năng gì?",
+    "options": [
+      "Định nghĩa mô tả",
+      "Định nghĩa từ khóa",
+      "Tạo mục không có thứ tự",
+      "Tạo mục có thứ tự"
+    ],
+    "a": "Định nghĩa từ khóa"
+  },
+  {
+    "q": "(D1, H, NLb) Trong HTML, dùng thẻ nào để tạo danh sách sau: ",
+    "img": "exercises/008/images/C14.png",
+    "options": ["<ul></ul>.", "<il></il>.", "<ol></ol>.", "<al></al>."],
+    "a": "<ul></ul>."
+  },
+  {
+    "q": "(D1, VD, NLb) Đoạn mã HTML nào dưới đây dùng để tạo danh sách: ",
+    "img": "exercises/008/images/C15.png",
+    "options": ["A ul style = list—style—type: circle", "B list—style—type : square", "C ol style=list—style—type:circle>", "D : list-style-type: disc"],
+    "a": "A ul style = list—style—type: circle"
+  },
+  {
+    "q": "(D1, VD, NLb) Viết đoạn mã HTML để được kết quả như sau:",
+    "img": "exercises/008/images/C16.png",
+    "options": ["A <dl>\n<dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dd>Món ăn vặt, giá 25k/6 cái</dd>\n</dl>", "B <dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dd>Món ăn vặt, giá 25k/6 cái</dd>", "C <dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dl>Món ăn vặt, giá 25k/6 cái</dl>", "D <dt>\n<dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dd>Món ăn vặt, giá 25k/6 cái</dd>\n</dt>"],
+    "a": "A <dl><dt>Bánh khọt</dt> <dd>Món ăn vặt, giá 30k/6 cái</dd><dt>Bánh tằm bì</dt><dd>Món ăn vặt, giá 25k/6 cái</dd></dl>"
+  },
+  {
+    "q": "(D1, V, NLc) Việc tạo danh sách có hoặc không có thứ tự trong HTML có thể được tùy chỉnh thông qua các thẻ và thuộc tính. Xác định trong các phát biểu sau nào là phát biểu SAI:",
+    "options": [
+      "Thẻ <li> được sử dụng để tạo mục trong cả danh sách có thứ tự và không có thứ tự.",
+      "Thuộc tính list-style-type chỉ áp dụng cho danh sách không có thứ tự.",
+      "Ta có thể lồng một danh sách khác vào bên trong một mục danh sách bằng cách đặt danh sách đó trong thẻ <li>.",
+      "Thuộc tính start có thể được dùng để đặt giá trị bắt đầu của danh sách có thứ tự."
+    ],
+    "a": "Thuộc tính list-style-type chỉ áp dụng cho danh sách không có thứ tự."
+  },
+  {
+    "q": "(D1, B, NLb) HTML cho phép sử dụng các thuộc tính đặc biệt để điều chỉnh kiểu hiển thị của danh sách và bảng. Hãy xác định phát biểu đúng trong các phát biểu sau:",
+    "options": [
+      "Thuộc tính start có thể được áp dụng cho danh sách không có thứ tự.",
+      "Ta có thể dùng thuộc tính type để thay đổi kiểu đánh số của danh sách có thứ tự thành chữ cái hoặc số La Mã.",
+      "Các giá trị của list-style-type chỉ bao gồm disc, circle và square.",
+      "Thuộc tính border không thể tùy chỉnh màu sắc của viền bảng."
+    ],
+    "a": "Ta có thể dùng thuộc tính type để thay đổi kiểu đánh số của danh sách có thứ tự thành chữ cái hoặc số La Mã."
+  },
+  {
+    "q": "(D1, V, NLc) Phát biểu nào sau đây đúng?",
+    "options": [
+      "Để thêm tiêu đề cho bảng, ta sử dụng thẻ <caption>, ngay trước thẻ <table>.",
+      "Các dạng danh sách trong HTML cơ bản gồm danh sách có thứ tự, danh sách khống có thứ tự và danh sách mô tả.",
+      "Để chọn kí tự đầu dòng, ta thiết lập giá trị của đặc tính list-style-type trong thuộc tính style bằng một trong 2 giá trị disc và none.",
+      "Sử dụng thuộc tính con length và height của thuộc tính style để điều chỉnh kích thước của bảng."
+    ],
+    "a": "Các dạng danh sách trong HTML cơ bản gồm danh sách có thứ tự, danh sách khống có thứ tự và danh sách mô tả."
+  },
+  {
+    "q": "(D1, V, NLc) Khi tạo danh sách có thứ tự, thuộc tính type được dùng để làm gì?",
+    "options": [
+      "Xác định giá trị bắt đầu đánh số, nhận giá trị là các số nguyên.",
+      "Xác định kiểu danh sách.",
+      "Xác định kiểu kí tự đầu dòng.",
+      "Xác định kiểu đánh số, các kiểu đánh số là \"1\", \"A\", \"a\", \"I\" và \"i\"."
+    ],
+    "a": "Xác định kiểu đánh số, các kiểu đánh số là \"1\", \"A\", \"a\", \"I\" và \"i\"."
+  },
+  {
+    "q": "(D1, V, NLc) Cho đoạn mã HTML sau: \n<hl>Giảỉ phương trình bậc 2 sau đây: </hl>\n <p>3x<Sup>2</Sup> + 2x + 1 = 0 </p>\n Phương án nào sau đây nêu đúng kết quả khi chạy chương trình?",
+    "img": "exercises/008/images/C21.png",
+    "options": ["A x thường 2 thường", "B x thường 2 nằm dưới", "C x thường 2 nằm trên", "D x hoa 2 thường"],
+    "a": "C x thường 2 nằm trên"
+  },
+  {
+    "q": "(D1, B, NLb) Thẻ HTML nào sau đây được sử dụng để tạo các ô trong bảng?",
+    "options": ["<tc>", "<tr>", "<tcell>", "<td>"],
+    "a": "<td>"
+  }
+]

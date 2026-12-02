@@ -1,0 +1,491 @@
+[
+  {
+    "q": "Kĩ thuật điện là ngành kĩ thuật nghiên cứu và ứng dụng công nghệ điện, điện từ vào",
+    "options": [
+      "sản xuất, truyền tải, phân phối và sử dụng điện năng.",
+      "thiết kế phần mềm máy tính.",
+      "chế tạo cơ khí ô tô.",
+      "khai thác dầu khí."
+    ],
+    "a": "sản xuất, truyền tải, phân phối và sử dụng điện năng."
+  },
+  {
+    "q": "Một trong các lĩnh vực chính của kĩ thuật điện là",
+    "options": [
+      "thiết kế kiến trúc.",
+      "truyền tải điện năng.",
+      "sản xuất vật liệu xây dựng.",
+      "thiết kế thời trang."
+    ],
+    "a": "truyền tải điện năng."
+  },
+  {
+    "q": "Trong hệ thống điện, nguồn điện có chức năng",
+    "options": [
+      "tiêu thụ điện năng.",
+      "truyền thông tin.",
+      "tạo ra điện năng.",
+      "lưu trữ dữ liệu."
+    ],
+    "a": "tạo ra điện năng."
+  },
+  {
+    "q": "Lưới điện có vai trò chính là",
+    "options": [
+      "tạo ra điện năng.",
+      "truyền tải và phân phối điện năng.",
+      "tiêu thụ điện năng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "truyền tải và phân phối điện năng."
+  },
+  {
+    "q": "Đối tượng sử dụng điện năng trong hệ thống điện được gọi là",
+    "options": ["nguồn điện.", "lưới điện.", "tải tiêu thụ.", "trạm biến áp."],
+    "a": "tải tiêu thụ."
+  },
+  {
+    "q": "Thiết bị nào sau đây thuộc nhóm thiết bị tạo ra điện?",
+    "options": ["bóng đèn.", "máy phát điện.", "tủ lạnh.", "quạt điện."],
+    "a": "máy phát điện."
+  },
+  {
+    "q": "Trạm biến áp có chức năng chính là",
+    "options": [
+      "tăng/giảm điện áp.",
+      "tạo ra điện năng.",
+      "tiêu thụ điện năng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "tăng/giảm điện áp."
+  },
+  {
+    "q": "Kĩ thuật điện bao gồm các hoạt động",
+    "options": [
+      "sản xuất, truyền tải, phân phối và sử dụng điện năng.",
+      "kinh doanh thương mại.",
+      "thiết kế thời trang.",
+      "nghiên cứu sinh học."
+    ],
+    "a": "sản xuất, truyền tải, phân phối và sử dụng điện năng."
+  },
+  {
+    "q": "Thiết bị nào sau đây thuộc nhóm tiêu thụ điện?",
+    "options": [
+      "nhà máy điện.",
+      "đường dây truyền tải.",
+      "quạt điện.",
+      "trạm biến áp."
+    ],
+    "a": "quạt điện."
+  },
+  {
+    "q": "Điện năng được tạo ra từ quá trình",
+    "options": [
+      "biến đổi từ các dạng năng lượng khác thành điện năng.",
+      "tiêu thụ điện năng.",
+      "truyền tải điện năng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "biến đổi từ các dạng năng lượng khác thành điện năng."
+  },
+  {
+    "q": "Kĩ thuật điện có vai trò quan trọng nhất trong sản xuất là",
+    "options": ["giảm chi phí marketing.", "nâng cao năng suất và chất lượng sản phẩm.", "tăng dân số.", "thay đổi khí hậu."],
+    "a": "nâng cao năng suất và chất lượng sản phẩm."
+  },
+  {
+    "q": "Thiết bị điện trong sản xuất có vai trò",
+    "options": ["thay thế hoàn toàn con người trong mọi công việc.", "hỗ trợ cơ giới hóa và tự động hóa sản xuất.", "chỉ dùng để chiếu sáng.", "chỉ dùng để giải trí."],
+    "a": "hỗ trợ cơ giới hóa và tự động hóa sản xuất."
+  },
+  {
+    "q": "Trong đời sống, điện năng giúp",
+    "options": ["giảm chất lượng cuộc sống.", "tăng sự bất tiện.", "nâng cao chất lượng cuộc sống.", "làm giảm hiệu quả công việc."],
+    "a": "nâng cao chất lượng cuộc sống."
+  },
+  {
+    "q": "Lưới điện thông minh có đặc điểm",
+    "options": ["không cần điều khiển.", "chỉ truyền điện một chiều.", "tích hợp đo lường và điều khiển tự động.", "không sử dụng công nghệ số."],
+    "a": "tích hợp đo lường và điều khiển tự động."
+  },
+  {
+    "q": "Năng lượng tái tạo là",
+    "options": ["năng lượng không thể tái sinh.", "năng lượng từ nhiên liệu hóa thạch.", "năng lượng có thể tái sinh tự nhiên.", "năng lượng hạt nhân."],
+    "a": "năng lượng có thể tái sinh tự nhiên."
+  },
+  {
+    "q": "Xe điện thuộc xu hướng phát triển nào?",
+    "options": ["giao thông sử dụng năng lượng hóa thạch.", "giao thông sử dụng năng lượng điện.", "giao thông truyền thống.", "giao thông đường thủy."],
+    "a": "giao thông sử dụng năng lượng điện."
+  },
+  {
+    "q": "Hệ sinh thái thông minh được hiểu là",
+    "options": ["hệ thống không kết nối.", "các thiết bị không liên quan nhau.", "hệ thống thiết bị kết nối qua internet và chia sẻ dữ liệu.", "hệ thống thủ công."],
+    "a": "hệ thống thiết bị kết nối qua internet và chia sẻ dữ liệu."
+  },
+  {
+    "q": "Vai trò của kĩ thuật điện trong đời sống là",
+    "options": ["giảm tiện nghi sinh hoạt.", "nâng cao chất lượng cuộc sống.", "làm giảm giao tiếp xã hội.", "hạn chế công nghệ."],
+    "a": "nâng cao chất lượng cuộc sống."
+  },
+  {
+    "q": "Thiết bị điện gia dụng thông minh giúp",
+    "options": ["giảm hiệu quả sử dụng năng lượng.", "tiết kiệm năng lượng và tăng tiện nghi.", "tăng tiêu hao điện năng.", "làm giảm chất lượng cuộc sống."],
+    "a": "tiết kiệm năng lượng và tăng tiện nghi."
+  },
+  {
+    "q": "Xu hướng phát triển vật liệu mới trong kĩ thuật điện nhằm",
+    "options": ["tăng tiêu hao năng lượng.", "giảm hiệu suất thiết bị.", "tăng hiệu suất và tiết kiệm năng lượng.", "giảm độ bền thiết bị."],
+    "a": "tăng hiệu suất và tiết kiệm năng lượng."
+  },
+  {
+    "q": "Khi nghiên cứu hệ thống nhà thông minh, học sinh nhận thấy khả năng điều khiển thiết bị điện từ xa giúp",
+    "options": ["tăng tiêu thụ điện không kiểm soát.", "giảm khả năng quản lý năng lượng.", "tối ưu hóa sử dụng điện năng.", "không có lợi ích gì."],
+    "a": "tối ưu hóa sử dụng điện năng."
+  },
+  {
+    "q": "Trong một gia đình sử dụng điện mặt trời, lợi ích chính là",
+    "options": ["tăng phụ thuộc vào lưới điện quốc gia.", "giảm sử dụng năng lượng tái tạo.", "giảm chi phí điện và bảo vệ môi trường.", "tăng phát thải khí nhà kính."],
+    "a": "giảm chi phí điện và bảo vệ môi trường."
+  },
+  {
+    "q": "Lý do chính khiến xe điện được xem là xu hướng phát triển hiện nay là do",
+    "options": ["gây ô nhiễm nhiều hơn xe xăng.", "không cần năng lượng.", "giảm phát thải khí nhà kính.", "không thể sử dụng thực tế."],
+    "a": "giảm phát thải khí nhà kính."
+  },
+  {
+    "q": "Trong nhà máy thông minh, hệ thống điều khiển tự động giúp",
+    "options": ["giảm năng suất.", "tăng lỗi sản xuất.", "tối ưu hóa quy trình sản xuất.", "làm gián đoạn sản xuất."],
+    "a": "tối ưu hóa quy trình sản xuất."
+  },
+  {
+    "q": "Một thành phố muốn giảm tải điện giờ cao điểm bằng lưới điện thông minh. Giải pháp phù hợp là",
+    "options": ["tăng điện tiêu thụ không kiểm soát.", "điều khiển phân phối điện theo thời gian thực.", "ngắt toàn bộ hệ thống điện.", "giảm số hộ dùng điện."],
+    "a": "điều khiển phân phối điện theo thời gian thực."
+  },
+  {
+    "q": "Một khu công nghiệp muốn nâng cao hiệu suất năng lượng. Giải pháp phù hợp là",
+    "options": ["sử dụng thiết bị lạc hậu.", "không dùng tự động hóa.", "áp dụng hệ thống điều khiển và giám sát thông minh.", "giảm sản xuất."],
+    "a": "áp dụng hệ thống điều khiển và giám sát thông minh."
+  },
+  {
+    "q": "Trong đời sống, việc sử dụng thiết bị tiết kiệm điện giúp",
+    "options": ["tăng chi phí điện.", "giảm hiệu quả sử dụng năng lượng.", "giảm chi phí và bảo vệ môi trường.", "tăng ô nhiễm."],
+    "a": "giảm chi phí và bảo vệ môi trường."
+  },
+  {
+    "q": "Khi sử dụng hệ thống điện thông minh, người dùng có thể",
+    "options": ["không kiểm soát được điện năng.", "giám sát và điều chỉnh tiêu thụ điện.", "tăng lãng phí điện.", "giảm tiện ích sinh hoạt."],
+    "a": "giám sát và điều chỉnh tiêu thụ điện."
+  },
+  {
+    "q": "Xu hướng phát triển kĩ thuật điện hiện nay là",
+    "options": ["giảm ứng dụng công nghệ số.", "quay lại hệ thống thủ công.", "phát triển lưới điện thông minh và năng lượng tái tạo.", "giảm tự động hóa."],
+    "a": "phát triển lưới điện thông minh và năng lượng tái tạo."
+  },
+  {
+    "q": "Việc kết nối thiết bị qua internet trong hệ sinh thái thông minh giúp",
+    "options": ["giảm khả năng quản lý.", "tăng sự bất tiện.", "tăng hiệu quả điều khiển và giám sát.", "không có giá trị thực tế."],
+    "a": "tăng hiệu quả điều khiển và giám sát."
+  },
+  {
+    "q": "Nghề nghiệp trong lĩnh vực kĩ thuật điện gắn với các công việc chủ yếu là",
+    "options": ["thiết kế điện; kinh doanh điện năng; lắp đặt điện; kiểm toán năng lượng.", "thiết kế điện; lập trình phần mềm; lắp đặt điện; kinh doanh thiết bị điện.", "thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện.", "sản xuất, chế tạo thiết bị điện; lắp đặt điện; tiếp thị sản phẩm điện; kế toán điện lực."],
+    "a": "thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện."
+  },
+  {
+    "q": "Người làm nghề thiết kế điện ở vị trí kĩ sư phải có trình độ",
+    "options": ["sơ cấp nghề điện.", "trung cấp nghề kĩ thuật điện.", "đại học ngành kĩ thuật điện.", "cao đẳng nghề kĩ thuật điện."],
+    "a": "đại học ngành kĩ thuật điện."
+  },
+  {
+    "q": "Công việc sản xuất thiết bị điện chủ yếu diễn ra ở",
+    "options": ["văn phòng hành chính.", "nhà máy, xưởng sản xuất, chế tạo thiết bị điện.", "trường học.", "khu dân cư."],
+    "a": "nhà máy, xưởng sản xuất, chế tạo thiết bị điện."
+  },
+  {
+    "q": "Lắp đặt điện là công việc",
+    "options": ["thiết kế mạch điện trên giấy.", "thi công, lắp đặt, đấu nối hệ thống điện.", "quản lí tài chính điện lực.", "Sản xuất thiết bị điện."],
+    "a": "thi công, lắp đặt, đấu nối hệ thống điện."
+  },
+  {
+    "q": "Vận hành điện nhằm",
+    "options": ["tạo ra thiết bị điện mới.", "duy trì hệ thống điện hoạt động ổn định.", "thiết kế nhà máy điện.", "chế tạo máy móc cơ khí."],
+    "a": "duy trì hệ thống điện hoạt động ổn định."
+  },
+  {
+    "q": "Bảo dưỡng và sửa chữa điện là công việc nhằm",
+    "options": ["tạo ra điện năng.", "duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện.", "duy trì hệ thống điện và thiết bị điện hoạt động bình thường.", "khắc phục sự cố hệ thống điện, thiết bị điện."],
+    "a": "duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện."
+  },
+  {
+    "q": "Một nghề thuộc lĩnh vực kĩ thuật điện là",
+    "options": ["thợ điện.", "nhà văn.", "kế toán.", "luật sư."],
+    "a": "thợ điện."
+  },
+  {
+    "q": "Việc lập bản vẽ và tính toán sơ bộ thiết bị cho hệ thống điện gia đình thuộc ngành nghề nào dưới đây?",
+    "options": ["Thiết kế điện.", "Vận hành điện.", "Sản xuất, chế tạo thiết bị điện.", "Bảo dưỡng, sửa chữa điện."],
+    "a": "Thiết kế điện."
+  },
+  {
+    "q": "Công việc vận hành điện thường diễn ra ở",
+    "options": ["phòng điều hành và quản lí điện.", "xưởng may.", "phòng học.", "cửa hàng bán lẻ."],
+    "a": "phòng điều hành và quản lí điện."
+  },
+  {
+    "q": "Mục tiêu chính của ngành kĩ thuật điện là",
+    "options": ["tạo ra điện năng và thiết bị điện phục vụ sản xuất và đời sống.", "nghiên cứu văn học.", "thiết kế thời trang.", "sản xuất nông nghiệp."],
+    "a": "tạo ra điện năng và thiết bị điện phục vụ sản xuất và đời sống."
+  },
+  {
+    "q": "Nghề thiết kế điện yêu cầu người lao động",
+    "options": ["không cần kiến thức chuyên môn.", "chỉ cần kinh nghiệm thực tế.", "có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện.", "chỉ cần kỹ năng giao tiếp."],
+    "a": "có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện."
+  },
+  {
+    "q": "Trong sản xuất thiết bị điện, vai trò của thợ điện là người",
+    "options": ["quản lí chiến lược.", "thiết kế hệ thống điện.", "trực tiếp vận hành dây chuyền sản xuất.", "nghiên cứu khoa học cơ bản."],
+    "a": "trực tiếp vận hành dây chuyền sản xuất."
+  },
+  {
+    "q": "Lắp đặt điện đòi hỏi người thực hiện phải",
+    "options": ["hiểu bản vẽ, kĩ năng lắp đặt và quy chuẩn kỹ thuật.", "có kĩ năng đọc hiểu sơ đồ thiết kế điện, kĩ năng lắp đặt điện, các quy chuẩn kỹ thuật và an toàn điện..", "không cần đào tạo.", "làm việc theo cảm tính."],
+    "a": "có kĩ năng đọc hiểu sơ đồ thiết kế điện, kĩ năng lắp đặt điện, các quy chuẩn kỹ thuật và an toàn điện.."
+  },
+  {
+    "q": "Nhóm công việc vận hành điện gồm các vị trí việc làm nào sau đậy?",
+    "options": ["Kĩ sư và kĩ thuật viên.", "Kĩ sư, kĩ thuật viên và thợ điện.", "Kĩ thuật viên và thợ điện.", "Kĩ sư và thợ điện."],
+    "a": "Kĩ sư và kĩ thuật viên."
+  },
+  {
+    "q": "Điểm khác nhau cơ bản giữa bảo dưỡng và sửa chữa điện là",
+    "options": ["bảo dưỡng được thực hiện khi có sự cố, còn sửa chữa được thực hiện thường kì.", "bảo dưỡng chỉ do kĩ sư thực hiện, còn sửa chữa chỉ do thợ điện thực hiện.", "bảo dưỡng được thực hiện thường kì để tránh hỏng hóc, còn sửa chữa được thực hiện khi có sự cố để phục hồi trạng thái hoạt động bình thường.", "bảo dưỡng chỉ áp dụng cho thiết bị điện, còn sửa chữa chỉ áp dụng cho hệ thống điện."],
+    "a": "bảo dưỡng được thực hiện thường kì để tránh hỏng hóc, còn sửa chữa được thực hiện khi có sự cố để phục hồi trạng thái hoạt động bình thường."
+  },
+  {
+    "q": "Có trình độ trung cấp hoặc cao đẳng nghề kĩ thuật điện đối với ngành sản xuất, chế tạo thiết bị điện với vị trí",
+    "options": ["kĩ thuật viên.", "thợ điện.", "kĩ sư điện.", "kĩ thuật viên, thợ điện."],
+    "a": "thợ điện."
+  },
+  {
+    "q": "Người làm nghề thiết kế điện thường làm việc tại",
+    "options": ["phòng kĩ thuật của các công ty cung cấp dịch vụ tư vấn, thiết kế điện.", "hiện trường thi công, lắp đặt đường dây điện.", "xưởng sản xuất mô tơ, máy phát điện.", "dây chuyền lắp ráp, hàn linh kiện đèn LED."],
+    "a": "phòng kĩ thuật của các công ty cung cấp dịch vụ tư vấn, thiết kế điện."
+  },
+  {
+    "q": "Trong nhóm công việc sản xuất, chế tạo thiết bị điện, vị trí việc làm chịu trách nhiệm kiểm soát chất lượng sản phẩm là",
+    "options": ["kĩ sư quản lí chất lượng.", "kĩ sư sản xuất.", "thợ sản xuất, chế tạo.", "kĩ thuật viên lắp đặt điện. VẬN DỤNG"],
+    "a": "kĩ sư quản lí chất lượng."
+  },
+  {
+    "q": "Một kỹ sư thiết kế hệ thống điện cho nhà máy, xí nghiệp cần ưu tiên",
+    "options": ["thẩm mỹ công trình.", "chi phí thấp nhất mà không cần an toàn.", "an toàn và hiệu quả vận hành.", "an toàn."],
+    "a": "an toàn và hiệu quả vận hành."
+  },
+  {
+    "q": "Trong thực tế, việc lắp đặt điện sai kỹ thuật có thể gây",
+    "options": ["tăng hiệu quả sản xuất.", "tiết kiệm điện năng.", "nguy cơ chập cháy điện.", "giảm chi phí bảo trì."],
+    "a": "nguy cơ chập cháy điện."
+  },
+  {
+    "q": "Một nhà máy muốn tăng năng suất và chất lượng sản phẩm nên",
+    "options": ["giảm tự động hóa.", "sử dụng thiết bị điện hiện đại, và tự động hóa.", "dùng hoàn toàn thủ công.", "Sản xuất tự động hóa."],
+    "a": "sử dụng thiết bị điện hiện đại, và tự động hóa."
+  },
+  {
+    "q": "Trong hệ thống điện thông minh, dữ liệu được dùng để",
+    "options": ["điều khiển và tối ưu vận hành.", "trang trí giao diện.", "in tài liệu.", "thay thế con người hoàn toàn."],
+    "a": "điều khiển và tối ưu vận hành."
+  },
+  {
+    "q": "Một khu công nghiệp muốn giảm sự cố điện, giải pháp phù hợp nhất là",
+    "options": ["bỏ hệ thống giám sát.", "tăng số lượng công nhân thủ công.", "áp dụng hệ thống giám sát và bảo trì thông minh.", "giảm kiểm tra thiết bị."],
+    "a": "áp dụng hệ thống giám sát và bảo trì thông minh."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện cho đô thị thông minh, yếu tố quan trọng nhất là",
+    "options": ["màu sắc thiết bị.", "độ an toàn và khả năng mở rộng hệ thống.", "giá trị thẩm mỹ.", "số lượng dây điện."],
+    "a": "độ an toàn và khả năng mở rộng hệ thống."
+  },
+  {
+    "q": "Trong sản xuất thiết bị điện, tự động hóa giúp",
+    "options": ["tăng chất lượng sản phẩm.", "tăng sai sót.", "tăng số lượng sản phẩm, hạ giá thành.", "tăng số lượng, chất lượng sản phẩm, hạ giá thành."],
+    "a": "tăng số lượng, chất lượng sản phẩm, hạ giá thành."
+  },
+  {
+    "q": "Bạn An đã hoàn thành khoá đào tạo trình độ sơ cấp nghề điện. Theo vị trí việc làm phù hợp với trình độ của An là",
+    "options": ["thợ điện lắp đặt điện hoặc bảo dưỡng, sửa chữa điện.", "kĩ sư thi công điện.", "kĩ thuật viên vận hành hệ thống điện.", "kĩ sư thiết kế điện."],
+    "a": "thợ điện lắp đặt điện hoặc bảo dưỡng, sửa chữa điện."
+  },
+  {
+    "q": "Định kì 6 tháng, kĩ thuật viên của một toà nhà kiểm tra, vệ sinh và siết lại các đầu nối trong tủ điện dù hệ thống vẫn đang hoạt động bình thường. Hoạt động này thuộc công việc",
+    "options": ["sửa chữa điện, nhằm phục hồi hệ thống điện sau khi có sự cố.", "bảo dưỡng điện, nhằm duy trì hệ thống điện hoạt động bình thường, tránh hỏng hóc.", "lắp đặt điện, nhằm kết nối đường dây và thiết bị điện theo hồ sơ thiết kế.", "thiết kế điện, nhằm lựa chọn vật liệu, thiết bị điện cho hệ thống điện."],
+    "a": "bảo dưỡng điện, nhằm duy trì hệ thống điện hoạt động bình thường, tránh hỏng hóc."
+  },
+  {
+    "q": "Xu hướng phát triển nghề điện hiện nay là",
+    "options": ["giảm ứng dụng công nghệ.", "quay lại thủ công.", "tăng tự động hóa và số hóa.", "giảm an toàn lao động."],
+    "a": "tăng tự động hóa và số hóa."
+  },
+  {
+    "q": "Hệ thống điện xoay chiều ba pha gồm bao nhiêu dòng điện xoay chiều một pha?",
+    "options": ["1 dòng.", "2 dòng.", "3 dòng.", "4 dòng."],
+    "a": "3 dòng."
+  },
+  {
+    "q": "Góc lệch pha giữa các pha trong hệ thống ba pha là",
+    "options": ["60°.", "90°.", "120°.", "180°."],
+    "a": "120°."
+  },
+  {
+    "q": "Trong hệ thống ba pha đối xứng, các pha có đặc điểm nào?",
+    "options": ["Cùng biên độ, cùng pha.", "Khác biên độ, cùng pha.", "Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°.", "Khác tần số."],
+    "a": "Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°."
+  },
+  {
+    "q": "Máy phát điện xoay chiều ba pha có phần quay gọi là",
+    "options": ["stato.", "rôto.", "cuộn dây.", "lõi thép."],
+    "a": "rôto."
+  },
+  {
+    "q": "Trong hệ thống điện ba pha, số dây trung tính trong nối hình sao có thể là",
+    "options": ["0 hoặc 1.", "2.", "3.", "4."],
+    "a": "0 hoặc 1."
+  },
+  {
+    "q": "Trong sơ đồ máy phát điện ba pha, cuộn dây AX, BY, CZ lệch nhau bao nhiêu độ?",
+    "options": ["90°.", "60°.", "120°.", "180°."],
+    "a": "120°."
+  },
+  {
+    "q": "Đơn vị của tần số dòng điện xoay chiều là",
+    "options": ["Volt (V).", "Ampe (A).", "Hertz (Hz).", "Ohm (Ω)."],
+    "a": "Hertz (Hz)."
+  },
+  {
+    "q": "Trong mạch điện xoay chiều ba pha, tải có thể đấu nối theo kiểu",
+    "options": ["hình tròn.", "hình vuông.", "hình sao hoặc tam giác.", "hình chữ nhật."],
+    "a": "hình sao hoặc tam giác."
+  },
+  {
+    "q": "Dòng điện pha trong mạch ba pha đối xứng có quan hệ với dòng điện dây trong nối sao là",
+    "options": ["Id = Ip.", "Id = 2Ip.", "Id = Ip/2.", "Id = √3 Ip."],
+    "a": "Id = Ip."
+  },
+  {
+    "q": "Điện áp dây trong mạch ba pha nối sao được tính theo biểu thức",
+    "options": ["Ud = Up", "Ud = √3 Up.", "Ud = 2Up.", "Ud = Up/√3."],
+    "a": "Ud = √3 Up."
+  },
+  {
+    "q": "Vì sao hệ thống điện ba pha được sử dụng phổ biến trong truyền tải điện?",
+    "options": ["Vì rẻ tiền.", "Vì dễ chế tạo.", "Vì hiệu suất cao và tiết kiệm dây dẫn.", "Vì không cần biến áp."],
+    "a": "Vì hiệu suất cao và tiết kiệm dây dẫn."
+  },
+  {
+    "q": "Trong máy phát điện ba pha, vì sao các cuộn dây đặt lệch nhau 120°?",
+    "options": ["Để giảm kích thước máy.", "Để tạo ra dòng điện một chiều.", "Để tạo ba sức điện động lệch pha nhau.", "Để tăng điện trở."],
+    "a": "Để tạo ba sức điện động lệch pha nhau."
+  },
+  {
+    "q": "Khi nối tải hình tam giác, đặc điểm điện áp pha là",
+    "options": ["Ud = Up.", "Ud = 2Up.", "Ud = Up/2.", "Ud = √3 Up."],
+    "a": "Ud = Up."
+  },
+  {
+    "q": "Trong thực tế, động cơ điện ba pha được sử dụng vì",
+    "options": ["giá rẻ.", "hoạt động không cần điện.", "công suất lớn, vận hành ổn định.", "không cần bảo trì."],
+    "a": "công suất lớn, vận hành ổn định."
+  },
+  {
+    "q": "Một tải ba pha đối xứng nối hình sao có điện áp pha Up = 127 V, dòng điện pha Ip = 5A. Xác định dòng điện dây và điện áp dây của tải.",
+    "options": ["Id = 5 A; Ud = 220 V.", "Id = 8,66 A; Ud = 220 V.", "Id = 5 A; Ud = 380 V.", "Id = 8,66 A; Ud = 127 V."],
+    "a": "Id = 5 A; Ud = 220 V."
+  },
+  {
+    "q": "Cho sơ đồ mạch điện ba pha như hình dưới đây, biết rằng điện áp trên các tải điện là Up = 220V. Hãy cho biết cách nối tải ba pha và xác định điện áp dây đặt lên các tải điện?",
+    "img": "exercises/007/images/CNB3.png",
+    "options": [
+      "Tải ba pha nối hình tam giác, Ud = 380 V.",
+      "Tải ba pha nối hình sao, Ud = 380 V.",
+      "Tải ba pha nối hình sao có dây trung tính, Ud = 220 V.",
+      "Tải ba pha nối hình sao có dây trung tính, Ud = 380 V."
+    ],
+    "a": "Tải ba pha nối hình sao có dây trung tính, Ud = 380 V."
+  },
+  {
+    "q": "Một tải ba pha đối xứng gồm 3 điện trở R = 15 Ω , nối hình tam giác, đấu vào nguồn điện ba pha có điện áp dây Ud = 380V. Dòng điện pha và dòng điện dây của tải là:",
+    "options": ["Ip = 25,33 A; Id = 43,9A.", "Ip =10 A; Id = 17,3A.", "Ip =19 A; Id = 19A.", "Ip =43,9 A; Id = 25,33A."],
+    "a": "Ip = 25,33 A; Id = 43,9A."
+  },
+  {
+    "q": "Tần số dòng điện xoay chiều công nghiệp ở Việt Nam là",
+    "options": ["25 Hz.", "50 Hz.", "60 Hz.", "100 Hz."],
+    "a": "50 Hz."
+  },
+  {
+    "q": "Trong hệ thống ba pha, ưu điểm quan trọng của nối hình sao có dây trung tính là",
+    "options": ["tăng điện áp.", "cân bằng tải.", "cung cấp điện cho tải một pha.", "giảm tần số."],
+    "a": "cung cấp điện cho tải một pha."
+  },
+  {
+    "q": "Máy phát điện ba pha hoạt động dựa trên nguyên lí",
+    "options": ["quang điện.", "cảm ứng điện từ.", "hóa học.", "nhiệt điện."],
+    "a": "cảm ứng điện từ."
+  },
+  {
+    "q": "Một xưởng sản xuất sử dụng động cơ ba pha thay vì một pha vì",
+    "options": ["tiết kiệm diện tích.", "giảm tiếng ồn.", "công suất lớn và ổn định hơn.", "không cần điện áp."],
+    "a": "công suất lớn và ổn định hơn."
+  },
+  {
+    "q": "Một nhà máy cần truyền tải công suất lớn đi xa. Giải pháp tối ưu là",
+    "options": ["dùng điện một chiều.", "dùng điện ba pha và tăng điện áp truyền tải.", "dùng pin dự phòng.", "giảm điện áp truyền tải."],
+    "a": "dùng điện ba pha và tăng điện áp truyền tải."
+  },
+  {
+    "q": "Một tải ba pha gồm ba điện trở R=50 Ω, mạch nối hình tam giác, được cấp bởi nguồn điện ba pha có điện áp dây Ud = 380V. Dòng điện pha của tải gần bằng giá trị nào sau đây?",
+    "options": ["10,4 A.", "5,2 A.", "3,8 A.", "7,6 A."],
+    "a": "7,6 A."
+  },
+  {
+    "q": "Đâu là hình đúng khi giới thiệu cách nối tải 3 pha hình tam giác?",
+    "img": "exercises/007/images/CNB3-24.png",
+    "options": ["Hình 1.", "Hình 2.", "Hình 3.", "Hình 4."],
+    "a": "Hình 4."
+  },
+  {
+    "q": "Một tải ba pha nối tam giác bị đo điện áp dây bằng 380V. Điện áp pha là",
+    "options": ["220V.", "380V.", "110V.", "660V."],
+    "a": "380V."
+  },
+  {
+    "q": "Một khu công nghiệp dùng hệ thống ba pha cân bằng để",
+    "options": ["tăng hao phí điện.", "giảm hiệu suất.", "tối ưu truyền tải điện năng.", "giảm công suất thiết bị."],
+    "a": "tối ưu truyền tải điện năng."
+  },
+  {
+    "q": "Đâu là hình đúng khi giới thiệu cách nối nguồn 3 pha hình sao không có dây trung tính ?",
+    "img": "exercises/007/images/CNB3-27.png",
+    "options": ["Hình 1.", "Hình 2.", "Hình 3.", "Hình 4."],
+    "a": "Hình 1."
+  },
+  {
+    "q": "Trong lưới điện thông minh, việc giám sát pha giúp",
+    "options": ["tăng chi phí.", "phát hiện mất cân bằng tải.", "giảm điện áp.", "tăng tần số."],
+    "a": "phát hiện mất cân bằng tải."
+  },
+  {
+    "q": "Đây là cách đấu nối nguồn và tải kiểu",
+    "img": "exercises/007/images/CNB3-29.png",
+    "options": ["nối 4 dây song song.", "nối sao - sao.", "nối hình sao có dây trung tính.", "nối tam giác và tam giác."],
+    "a": "nối hình sao có dây trung tính."
+  },
+  {
+    "q": "Một hệ thống điện ba pha cung cấp cho tải gồm: Một tải thuần trở ba pha R=50 Ω, mạch nối tam giác, nguồn điện có điện áp dây Ud = 380V. Biết rằng dòng điện dây của tải thuần trở được tính theo công thức mạch ba pha đối xứng và hệ thống hoạt động ổn định. Hãy cho biết dòng điện dây của hệ thống gần bằng giá trị nào sau đây?",
+    "options": ["8,8 A.", "13,1 A.", "22,0 A.", "15,2 A."],
+    "a": "13,1 A."
+  }
+]
