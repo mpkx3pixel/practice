@@ -88,10 +88,17 @@ const Outline = {
       const letter = el('span', 'opt-letter');
       letter.textContent = `${letters[i]}.`;
 
-      const optionText = el('span', 'opt-text');
-      optionText.textContent = text;
+      const optionContent = el('span', 'opt-text');
+      if (text.startsWith('img:')) {
+        const img = el('img', 'opt-image');
+        img.src = text.slice(4);
+        img.loading = 'lazy';
+        optionContent.appendChild(img);
+      } else {
+        optionContent.textContent = text;
+      }
 
-      row.append(letter, optionText);
+      row.append(letter, optionContent);
       card.appendChild(row);
     });
 
@@ -114,8 +121,15 @@ const Outline = {
       const badge = el('span', `tf-badge ${item_.a ? 'true' : 'false'}`);
       badge.textContent = item_.a ? 'Đúng' : 'Sai';
 
-      const text = el('span');
-      text.textContent = item_.t;
+      const text = el('span', 'tf-text-content');
+      if (item_.t.startsWith('img:')) {
+        const img = el('img', 'tf-image');
+        img.src = item_.t.slice(4);
+        img.loading = 'lazy';
+        text.appendChild(img);
+      } else {
+        text.textContent = item_.t;
+      }
 
       row.append(badge, text);
       card.appendChild(row);
@@ -211,4 +225,39 @@ function el(tag, className) {
   const node = document.createElement(tag);
   if (className) node.className = className;
   return node;
+}
+
+/**
+ * Chèn ảnh câu hỏi nếu dữ liệu có trường `img` (URL tuyệt đối hoặc
+ * đường dẫn tương đối, ví dụ "exercises/001/images/q5.png").
+ * Sau đó chèn đoạn mã nguồn (nếu có) kèm trường `codeLang`.
+ * Cả outline.js và practice.js đều dùng hàm này.
+ */
+function appendQuestionImage(buffer, item) {
+  // 1) Render hình ảnh nếu có
+  if (item && item.img) {
+    const fig = el('figure', 'q-image');
+    const img = el('img');
+    img.src = item.img;
+    img.alt = item.q ? item.q.slice(0, 100) : 'Hình minh họa câu hỏi';
+    img.loading = 'lazy';
+    fig.appendChild(img);
+    buffer.appendChild(fig);
+  }
+
+  // 2) Render đoạn mã nguồn nếu có
+  if (item && item.code) {
+    const details = el('details', 'code-block-wrapper');
+    details.open = true;
+
+    const summary = el('summary', 'code-summary');
+    const lang = item.codeLang || 'html';
+    summary.textContent = `Mã nguồn (${lang.toUpperCase()})`;
+    details.appendChild(summary);
+
+    const codeEl = el('code', 'code-block');
+    codeEl.textContent = item.code;
+    details.appendChild(codeEl);
+    buffer.appendChild(details);
+  }
 }

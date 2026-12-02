@@ -1,0 +1,117 @@
+[
+  {
+    "q": "(D1, B, NLb) Thuộc tính nào sau đây là bắt buộc khi chèn tệp ảnh vào trang web?",
+    "options": ["alt", "width", "height", "src"],
+    "a": "src"
+  },
+  {
+    "q": "(D1, B, NLb) Thuộc tính nào được sử dụng để chỉ đường dẫn đến tệp tin âm thanh?",
+    "options": ["controls", "src", "autoplay", "muted"],
+    "a": "src"
+  },
+  {
+    "q": "(D1, B, NLb) Thẻ nào được sử dụng để chèn âm thanh vào trang web?",
+    "options": ["<music>", "<audio>", "<sound>", "<track>"],
+    "a": "<audio>"
+  },
+  {
+    "q": "(D1, B, NLb) Thuộc tính nào không có trong thẻ <audio>?",
+    "options": ["controls", "autoplay", "poster", "src"],
+    "a": "poster"
+  },
+  {
+    "q": "(D1, B, NLb) Thẻ nào được sử dụng để chèn video vào trang web?",
+    "options": ["<audio>", "<media>", "<video>", "<movie>"],
+    "a": "<video>"
+  },
+  {
+    "q": "(D1, B, NLb) Để video tự động phát khi trang web được mở, bạn cần sử dụng thuộc tính nào trong thẻ <video>?",
+    "options": ["controls", "poster", "autoplay", "loop"],
+    "a": "autoplay"
+  },
+  {
+    "q": "(D1, B, NLb) Khi chèn liên kết đến trang web khác vào khung nội tuyến bằng thẻ <iframe>, thuộc tính nào được sử dụng để xác định nội dung hiển thị?",
+    "options": ["src", "link", "ref", "url"],
+    "a": "src"
+  },
+  {
+    "q": "(D1, B, NLb) Thuộc tính nào của thẻ <iframe> không đúng?",
+    "options": ["src", "alt", "width", "height"],
+    "a": "alt"
+  },
+  {
+    "q": "(D1, B, NLb) Thẻ <audio> không có thuộc tính nào sau đây?",
+    "options": ["preload.", "width.", "muted.", "autoplay."],
+    "a": "width."
+  },
+  {
+    "q": "(D1, B, NLb) Mục đích chính của thuộc tính alt trong thẻ <img> là gì?",
+    "options": [
+      "Chỉ định đường dẫn đến tệp ảnh.",
+      "Tự động căn giữa hình ảnh trên trang web.",
+      "Thiết lập kích thước chiều cao của ảnh.",
+      "Cung cấp văn bản thay thế cho ảnh khi ảnh không tải được hoặc cho người dùng sử dụng trình đọc màn hình."
+    ],
+    "a": "Cung cấp văn bản thay thế cho ảnh khi ảnh không tải được hoặc cho người dùng sử dụng trình đọc màn hình."
+  },
+  {
+    "q": "(D1, B, NLb) Thuộc tính nào của thẻ <img> là bắt buộc?",
+    "options": ["src.", "url.", "sizes.", "alt."],
+    "a": "src."
+  },
+  {
+    "q": "(D1, B, NLb) Phương án nào sau đây không phải là một cú pháp đúng của một cấu trúc:",
+    "options": [
+      "<html><head><title></title></head><body></body></html>",
+      "<html><head><meta></head><body></body></html>",
+      "<html><title></title><head></head><body></body></html>",
+      "<html><head></head><body><p></p></body></html>"
+    ],
+    "a": "<html><title></title><head></head><body></body></html>"
+  },
+  {
+    "q": "(D1, B, NLb) Để hiển thị một video player có các nút điều khiển (phát, tạm dừng, âm lượng) trên trang web, thẻ HTML nào được sử dụng?",
+    "options": ["<video>", "<audio>", "<iframe>", "<media>"],
+    "a": "<video>"
+  },
+  {
+    "q": "(D1, B, NLb) Để thiết lập kích thước cho ảnh trong HTML, bạn nên sử dụng thuộc tính nào?",
+    "options": ["size", "dimension", "width và height", "scale"],
+    "a": "width và height"
+  },
+  {
+    "q": "(D1, B, NLb) Trong trường hợp có nhiều video hoặc nhiều tệp âm thanh tương ứng với các định dạng khác nhau, em có thể sử dụng thẻ HTML nào để chỉ định các loại định dạng khác nhau?",
+    "options": ["type.", "source.", "control.", "form."],
+    "a": "source."
+  },
+  {
+    "q": "(D1, B, NLb) Khi thiết lập kích thước cho ảnh bằng các thuộc tính width, height, kích thước hiển thị ảnh sẽ được tính bằng đơn vị gì?",
+    "options": ["in.", "mm", "rem.", "px."],
+    "a": "px."
+  },
+  {
+    "q": "(D1, B, NLb) Phương án nào sau đây là định dạng tệp ảnh đồ họa vector?",
+    "options": ["TIFF.", "GIF.", "EPS", "JPEG."],
+    "a": "EPS"
+  },
+  {
+    "q": "(D1, B, NLb) Phương án nào sau đây là một định dạng tệp video?",
+    "options": ["wav.", "webm.", "ogg.", "flac."],
+    "a": "webm."
+  },
+  {
+    "q": "(D1, B, NLb) Cho ảnh có kích thước gốc là 960 x 750 pixel. Chèn ảnh vào trang web bằng câu lệnh: <img src= 'images/daisy.png' alt= 'Daisy' width = '800'>:",
+    "options": ["800 x 750.", "800 x 590", "800 x 625.", "800 x 675."],
+    "a": "800 x 625."
+  },
+  {
+    "q": "(D1, B, NLb) Thẻ <img> là:",
+    "options": [
+      "thẻ đơn, dùng để thêm ảnh vào trang web.",
+      "thẻ đôi, dùng để thêm ảnh vào trang web.",
+      "thẻ đơn, dùng để thêm video vào trang web.",
+      "thẻ đôi, dùng để thêm video vào trang web ."
+    ],
+    "a": "thẻ đơn, dùng để thêm ảnh vào trang web."
+  }
+]

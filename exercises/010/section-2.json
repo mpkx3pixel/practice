@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Câu 1: Đặc điểm của các thuộc tính trong đoạn mã khi chèn tệp ảnh vào trang web",
+    "items": [
+      { "t": "a) Thuộc tính src trong thẻ <img> là bắt buộc phải có.", "a": true },
+      { "t": "b) png, jpg, gif, bmp đều là các định dạng ảnh được hỗ trợ bởi thẻ <img>", "a": true },
+      { "t": "c) Ý nghĩa của thuộc tính alt cung cấp văn bản thay thế khi ảnh không tải được", "a": true },
+      { "t": "d) Trong khai báo <img src=\"images/anh.png\" alt=\"Mô tả ảnh\"> dòng “Mô tả ảnh” là đoạn văn bản thay thế khi tệp anh.png hiển thị bị lỗi", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 2: Vai trò của các thuộc tính và đoạn mã khi tạo khung nội tuyến trong trang web",
+    "items": [
+      { "t": "a) Thuộc tính src là đường dẫn đến nội dung hiển thị trong khung nội tuyến", "a": true },
+      { "t": "b) Thuộc tính width và height dùng để chỉ định kích thước của khung iframe", "a": true },
+      { "t": "c) Nếu không khai báo thuộc tính width và height, iframe sẽ tự động co giãn.", "a": false },
+      { "t": "d) <iframe src=\"thong_tin.html\" width=”720” height=”450\"></iframe> là câu lệnh tạo khung nội tuyến có kích thước 450x720pixel", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 3: Phát biểu đúng hay sai về Chèn tệp ảnh vào trang web?",
+    "items": [
+      { "t": "a) Thẻ <img> là thẻ đơn và yêu cầu phải có thuộc tính src để chỉ đường dẫn tới tệp ảnh.", "a": true },
+      { "t": "b) Thuộc tính alt trong thẻ <img> là tùy chọn và không cần thiết nếu ảnh không hiển thị.", "a": false },
+      { "t": "c) Kích thước của ảnh trong thẻ <img> có thể được thiết lập bằng thuộc tính width và height, và nếu chỉ sử dụng một thuộc tính, chiều còn lại sẽ được tính toán tự động.", "a": true },
+      { "t": "d) Để tránh lỗi khi ảnh trên mạng bị thay đổi, nên sử dụng đường dẫn tuyệt đối khi chèn ảnh vào trang web.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 4: Đánh dấu đúng hay sai các ý sau đây khi chèn âm thanh và video vào trang web?",
+    "items": [
+      { "t": "a) Thẻ <video> và <audio> có các thuộc tính cơ bản như src, width, height, và có thể sử dụng thẻ <source> để chỉ định nhiều định dạng khác nhau.", "a": true },
+      { "t": "b) Thẻ <audio> hỗ trợ thuộc tính width và height để thiết lập kích thước của âm thanh khi hiển thị.", "a": false },
+      { "t": "c) Thuộc tính controls trong thẻ <video> và <audio> cho phép hiển thị các thành phần điều khiển như nút phát/tạm dừng và điều chỉnh âm lượng.", "a": true },
+      { "t": "d) Thẻ <iframe> có thể được sử dụng để nhúng video từ YouTube hoặc Google Maps vào trang Web", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 5: Nhận xét về đoạn mã HTML tuyển thành viên\n(Ghi chú: Các chữ gạch chân đều có màu xanh dương) ",
+    "img": "exercises/010/images/C5.png",
+    "code": "<!DOCTYPE html>\n<html lang=\"vi\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Tuyển thành viên</title>\n</head>\n<body>\n    <p>\n        <a href=\"https://fmusic.vn/detail.html\">\n            TUYỂN THÀNH VIÊN F-MUSIC\n        </a>\n    </p>\n\n    <p>  <em>Phòng 203, nhà c</em>  </p>\n    <p>\n        Số lượng: <b>2 người</b><br>\n        Năng khiếu: <b>đàn, hát</b><br>\n        Thời gian: <b>14h, 26/3/2024</b>\n    </p>\n\n    <p>\n        <a href=\"https://fit.edu.vn\">\n            Website: https://fit.edu.vn\n        </a>\n    </p>\n</body>\n</html>",
+    "codeLang": "html",
+    "items": [
+      { "t": "a) Mã lệnh này sẽ không hiển thị đúng tiêu đề theo yêu cầu.", "a": true },
+      { "t": "b) Thẻ <a> dòng 12 đang đặt sai vị trí.", "a": false },
+      { "t": "c) Cần bổ sung thêm thuộc tính font-color cho thẻ <b> trên dòng 10 và 11 để đặt màu cho chữ.", "a": false },
+      { "t": "d) Trang web sẽ không hiển thị chính xác tiếng Việt.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 6: Phát biểu đúng hay sai về Chèn tệp ảnh vào trang web?",
+    "items": [
+      { "t": "a) Thẻ <img> là thẻ đôi và yêu cầu phải có thuộc tính src để chỉ đường dẫn tới tệp ảnh", "a": false },
+      { "t": "b) Thuộc tính alt trong thẻ <img> là tùy chọn và không cần thiết nếu ảnh không hiển thị.", "a": false },
+      { "t": "c) Để tránh lỗi khi ảnh trên mạng bị thay đổi, nên sử dụng đường dẫn tuyệt đối khi chèn ảnh vào trang web.", "a": false },
+      { "t": "d) Kích thước của ảnh trong thẻ <img> có thể được thiết lập bằng thuộc tính width và height, và nếu chỉ sử dụng một thuộc tính, chiều còn lại sẽ được tính toán tự động.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 7: Phát biểu đúng hay sai về chèn âm thanh và video vào trang web?",
+    "items": [
+      { "t": "a) Thẻ <video> và <audio> có các thuộc tính cơ bản như src, width, height, và có thể sử dụng thẻ <source> để chỉ định nhiều định dạng khác nhau.", "a": true },
+      { "t": "b) Thẻ <audio> hỗ trợ thuộc tính width và height để thiết lập kích thước của âm thanh khi hiển thị.", "a": false },
+      { "t": "c) Thuộc tính controls trong thẻ <video> và <audio> cho phép hiển thị các thành phần điều khiển như nút phát/tạm dừng và điều chỉnh âm lượng.", "a": true },
+      { "t": "d) Thẻ <iframe> có thể được sử dụng để nhúng video từ YouTube hoặc Google Maps vào trang web.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 9: Nhận xét về đoạn mã HTML thông tin liên hệ",
+    "img": "exercises/010/images/C9.png",
+    "items": [
+      { "t": "a) Tiêu đề được in hoa, in đậm và gạch chân.", "a": true },
+      { "t": "b) Sử dụng thẻ <hr> để hiển thị dòng gạch dưới nội dung tiêu đề “THÔNG TIN LIÊN HỆ”.", "a": true },
+      { "t": "c) Đoạn mã sau cho phép căn giữa nội dung dòng tiêu đề “THÔNG TIN LIÊN HỆ”: <p style=\"text-align:center\">THÔNG TIN LIÊN HỆ</p>", "a": true },
+      { "t": "d) Để hiển thị nội dung dòng cuối cùng, sử dụng mã lệnh HTML sau: Fax: <b style=”color:#999999\">0123456789</b> Điện thoại: <b style=\"color:#999999\">0876.543.136</b>", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 10: Nhận xét về đoạn mã lệnh HTML tạo nội dung tuyển thành viên",
+    "code": "<div style=\"text-align: center;\"> \n <h1>       \n  <img src=\"tuyen.jpg\" alt=\"Ảnh minh họa tuyển thành viên\" style=\"height: 50px;\">        \n  TUYẾN THÀNH VIÊN F-MUSIC    \n </h1>     \n <p>       \n  <em>Phòng 203, nhà c</em>    \n </p>     \n <p>       \n  Số lượng: <b>2 người</b> &nbsp;&bull;&nbsp;        \n  Năng khiếu: <b>đàn, hát</b> &nbsp;&bull;&nbsp;        \n  Thời gian: <b>14h, 26/3/2024</b>    \n </p>     \n <p>       \n  <img src=\"web.jpg\" alt=\"Icon Website\" style=\"width: 16px;\">        \n  Website:         \n  <a href=\"https://fit.edu.vn\">https://fit.edu.vn</a>    \n </p>  \n</div> ",
+    "items": [
+      { "t": "a) Cú pháp HTML để hiển thị ảnh và tiêu đề trên dòng 1 là sai.", "a": true },
+      { "t": "b) Phải sử dụng thẻ <icon> thay cho thẻ <b> để hiển thị các biểu tượng ở dòng 5.", "a": false },
+      { "t": "c) Cần bổ sung thẻ đóng </img> cho thẻ hiển thị ảnh ở dòng 7.", "a": false },
+      { "t": "d) Không cần đặt nội dung \"https://fit.edu.vn\" ở giữa 2 thẻ <a> và </a> như dòng 8.", "a": false }
+    ]
+  }
+]

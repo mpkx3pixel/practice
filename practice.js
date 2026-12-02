@@ -178,7 +178,14 @@ const Practice = {
       const letter = el('span', 'opt-letter');
       letter.textContent = `${this.letters[li]}.`;
       const textEl = el('span', 'opt-text');
-      textEl.textContent = text;
+      if (text.startsWith('img:')) {
+        const img = el('img', 'opt-image');
+        img.src = text.slice(4);
+        img.loading = 'lazy';
+        textEl.appendChild(img);
+      } else {
+        textEl.textContent = text;
+      }
       opt.append(letter, textEl);
 
       if (graded) {
@@ -218,7 +225,14 @@ const Practice = {
     q.item.items.forEach((it, yi) => {
       const row = el('div', 'tf-row');
       const text = el('span', 'tf-text');
-      text.textContent = it.t;
+      if (it.t.startsWith('img:')) {
+        const img = el('img', 'tf-image');
+        img.src = it.t.slice(4);
+        img.loading = 'lazy';
+        text.appendChild(img);
+      } else {
+        text.textContent = it.t;
+      }
       row.appendChild(text);
 
       if (graded) {
@@ -557,15 +571,34 @@ function stripNumbering(text) {
 /**
  * Chèn ảnh câu hỏi nếu dữ liệu có trường `img` (URL tuyệt đối hoặc
  * đường dẫn tương đối, ví dụ "exercises/001/images/q5.png").
+ * Sau đó chèn đoạn mã nguồn (nếu có) kèm trường `codeLang`.
  * Cả outline.js và test.js đều dùng hàm này.
  */
 function appendQuestionImage(buffer, item) {
-  if (!item || !item.img) return;
-  const fig = el('figure', 'q-image');
-  const img = el('img');
-  img.src = item.img;
-  img.alt = item.q ? item.q.slice(0, 100) : 'Hình minh họa câu hỏi';
-  img.loading = 'lazy';
-  fig.appendChild(img);
-  buffer.appendChild(fig);
+  // 1) Render hình ảnh nếu có
+  if (item && item.img) {
+    const fig = el('figure', 'q-image');
+    const img = el('img');
+    img.src = item.img;
+    img.alt = item.q ? item.q.slice(0, 100) : 'Hình minh họa câu hỏi';
+    img.loading = 'lazy';
+    fig.appendChild(img);
+    buffer.appendChild(fig);
+  }
+
+  // 2) Render đoạn mã nguồn nếu có
+  if (item && item.code) {
+    const details = el('details', 'code-block-wrapper');
+    details.open = true;
+
+    const summary = el('summary', 'code-summary');
+    const lang = item.codeLang || 'html';
+    summary.textContent = `Mã nguồn (${lang.toUpperCase()})`;
+    details.appendChild(summary);
+
+    const codeEl = el('code', 'code-block');
+    codeEl.textContent = item.code;
+    details.appendChild(codeEl);
+    buffer.appendChild(details);
+  }
 }

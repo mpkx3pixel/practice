@@ -1,5 +1,5 @@
 {
-  "total_exercises": 9,
+  "total_exercises": 10,
   "exercises": [
     {
       "id": "001",
@@ -154,6 +154,24 @@
           "title  ": "Phần 2: Trắc nghiệm đúng sai",
           "number_of_questions": 10,
           "file_path": "exercises/009/section-2.json"
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "title": "Bài 8 tin học 12 (lớp tin) - chèn đa phương tiện",
+      "short_description": "đề cương ôn tập",
+      "total_questions": 30,
+      "sections": [
+        {
+          "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 20,
+          "file_path": "exercises/010/section-1.json"
+        },
+        {
+          "title": "Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 10,
+          "file_path": "exercises/010/section-2.json"
         }
       ]
     }
