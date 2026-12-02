@@ -95,7 +95,7 @@
     "q": "(D1, VD, NLb) Viết đoạn mã HTML để được kết quả như sau:",
     "img": "exercises/008/images/C16.png",
     "options": ["A <dl>\n<dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dd>Món ăn vặt, giá 25k/6 cái</dd>\n</dl>", "B <dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dd>Món ăn vặt, giá 25k/6 cái</dd>", "C <dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dl>Món ăn vặt, giá 25k/6 cái</dl>", "D <dt>\n<dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dd>Món ăn vặt, giá 25k/6 cái</dd>\n</dt>"],
-    "a": "A <dl><dt>Bánh khọt</dt> <dd>Món ăn vặt, giá 30k/6 cái</dd><dt>Bánh tằm bì</dt><dd>Món ăn vặt, giá 25k/6 cái</dd></dl>"
+    "a": "A <dl>\n<dt>Bánh khọt</dt> \n<dd>Món ăn vặt, giá 30k/6 cái</dd>\n<dt>Bánh tằm bì</dt>\n<dd>Món ăn vặt, giá 25k/6 cái</dd>\n</dl>"
   },
   {
     "q": "(D1, V, NLc) Việc tạo danh sách có hoặc không có thứ tự trong HTML có thể được tùy chỉnh thông qua các thẻ và thuộc tính. Xác định trong các phát biểu sau nào là phát biểu SAI:",
