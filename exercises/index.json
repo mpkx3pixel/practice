@@ -32,7 +32,7 @@
       "sections": [
         {
           "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
-          "number_of_questions": 70,
+          "number_of_questions": 66,
           "file_path": "exercises/002/section-1.json"
         },
         {
@@ -124,12 +124,12 @@
       "sections": [
         {
           "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
-          "number_of_questions": 20,
+          "number_of_questions": 316,
           "file_path": "exercises/007/section-1.json"
         },
         {
           "title  ": "Phần 2: Trắc nghiệm đúng sai",
-          "number_of_questions": 10,
+          "number_of_questions": 60,
           "file_path": "exercises/007/section-2.json"
         }
       ]
@@ -189,7 +189,7 @@
         },
         {
           "title": "Phần 2: Trắc nghiệm đúng sai",
-          "number_of_questions": 10,
+          "number_of_questions": 9,
           "file_path": "exercises/010/section-2.json"
         }
       ]
