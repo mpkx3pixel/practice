@@ -13,6 +13,7 @@
         <h1>Ôn tập (bản nội bộ 12TT)</h1>
         <p id="summary"></p>
       </header>
+      <div class="filters" id="subject-filters" role="group" aria-label="Lọc theo môn"></div>
       <main class="grid" id="grid"></main>
       <div class="empty" id="empty" hidden>
         Chưa có đề ôn tập nào.
@@ -83,19 +84,20 @@
 
     /** Route qua location.hash: '' | '#<exId>' | '#<exId>/<mode>' */
     let exercises = [];
+    let currentSubject = 'all';
 
     async function loadExercises() {
       try {
         const res = await fetch('exercises/index.json');
         if (!res.ok) throw new Error(res.statusText);
         const data = await res.json();
-        exercises = data.exercises || [];
-        document.getElementById('summary').textContent =
-          `${data.total_exercises ?? exercises.length} đề`;
+        exercises = (data.exercises || []).filter((ex) => !ex.hidden);
 
         if (exercises.length === 0) {
+          document.getElementById('summary').textContent = '0 đề';
           document.getElementById('empty').hidden = false;
         } else {
+          renderFilters();
           renderCards();
         }
       } catch (err) {
@@ -106,10 +108,38 @@
       route();
     }
 
+    function renderFilters() {
+      const container = document.getElementById('subject-filters');
+      container.innerHTML = '';
+
+      const subjects = [...new Set(exercises.map((ex) => ex.subject))];
+      const options = [{ value: 'all', label: 'Tất cả' }]
+        .concat(subjects.map((subject) => ({ value: subject, label: subject })));
+
+      for (const option of options) {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'filter-chip' + (currentSubject === option.value ? ' active' : '');
+        chip.textContent = option.label;
+        chip.addEventListener('click', () => {
+          currentSubject = option.value;
+          renderFilters();
+          renderCards();
+        });
+        container.appendChild(chip);
+      }
+    }
+
     function renderCards() {
       const grid = document.getElementById('grid');
+      grid.innerHTML = '';
 
-      for (const ex of exercises) {
+      const list = currentSubject === 'all'
+        ? exercises
+        : exercises.filter((ex) => ex.subject === currentSubject);
+      document.getElementById('summary').textContent = `${list.length} đề`;
+
+      for (const ex of list) {
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'card';

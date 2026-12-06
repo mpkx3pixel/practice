@@ -379,5 +379,890 @@
         "a": false
       }
     ]
+  },
+  {
+    "title": "Câu 19: Trong quá trình tìm hiểu về hệ thống điện quốc gia, học sinh nghiên cứu các thành phần cơ bản và chức năng của từng bộ phận trong hệ thống. Dựa vào nội dung tìm hiểu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Hệ thống điện quốc gia gồm ba thành phần chính nguồn điện, lưới điện và tải tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới điện có chức năng truyền tải và phân phối điện năng từ nguồn đến nơi tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "c) Nhà máy điện thuộc nhóm tải tiêu thụ điện năng.",
+        "a": false
+      },
+      {
+        "t": "d) Trạm biến áp có chức năng trực tiếp sản xuất điện năng.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 20: Khi quan sát sơ đồ lưới điện quốc gia, học sinh nhận thấy điện năng được truyền tải và phân phối qua nhiều cấp điện áp khác nhau trước khi đến các hộ tiêu thụ. Dựa vào kiến thức đã học, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Điện áp 0,4 kV thuộc lưới điện hạ áp.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới điện trung áp thường có cấp điện áp từ trên 1 kV đến 35 kV.",
+        "a": true
+      },
+      {
+        "t": "c) Lưới điện cao áp có cấp điện áp từ trên 35 kV đến 220 kV.",
+        "a": true
+      },
+      {
+        "t": "d) Siêu cao áp là các cấp điện áp nhỏ hơn 1 kV",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 21: Một trung tâm điều độ hệ thống điện quốc gia đang tối ưu hóa việc vận hành lưới điện nhằm giảm tổn thất điện năng và bảo đảm hệ thống hoạt động ổn định khi phụ tải tăng cao vào giờ cao điểm. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tăng điện áp truyền tải giúp giảm tổn thất công suất trên đường dây.",
+        "a": true
+      },
+      {
+        "t": "b) Trạm biến áp giúp điều chỉnh điện áp phù hợp giữa các cấp lưới điện.",
+        "a": true
+      },
+      {
+        "t": "c) Không cần cân bằng giữa công suất phát và phụ tải trong vận hành hệ thống điện.",
+        "a": false
+      },
+      {
+        "t": "d) Trung tâm điều độ có vai trò giám sát và điều khiển đảm bảo vận hành ổn định hệ thống điện.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 22: Trong buổi tham quan một trạm biến áp, kỹ sư ngành điện giới thiệu chức năng của từng thành phần trong hệ thống điện quốc gia, từ khâu sản xuất, truyền tải đến sử dụng điện năng. Dựa vào nội dung được giới thiệu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Nguồn điện có chức năng biến đổi các dạng năng lượng khác thành điện năng.",
+        "a": true
+      },
+      {
+        "t": "b) Tải tiêu thụ là nơi biến đổi điện năng thành các dạng năng lượng có ích.",
+        "a": true
+      },
+      {
+        "t": "c) Lưới điện chỉ có chức năng lưu trữ điện năng.",
+        "a": false
+      },
+      {
+        "t": "d) Trạm biến áp chỉ được sử dụng trong hộ gia đình.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 23: Để đáp ứng nhu cầu sử dụng điện ngày càng tăng, ngành điện triển khai lưới điện thông minh với các công nghệ số cho phép giám sát, điều khiển và tối ưu hóa việc truyền tải, phân phối điện năng theo thời gian thực. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Ứng dụng công nghệ số giúp tối ưu hóa vận hành hệ thống điện quốc gia.",
+        "a": true
+      },
+      {
+        "t": "b) Hệ thống điện quốc gia có thể tích hợp nhiều nguồn điện khác nhau như thủy điện, nhiệt điện, năng lượng tái tạo.",
+        "a": true
+      },
+      {
+        "t": "c) Việc vận hành hệ thống điện không cần đến trung tâm điều độ.",
+        "a": false
+      },
+      {
+        "t": "d) Dữ liệu vận hành giúp dự báo phụ tải và điều chỉnh cung cấp điện hiệu quả.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 24: Sau khi rời nhà máy điện, điện năng được truyền qua các đường dây điện áp cao, các trạm biến áp và mạng lưới phân phối trước khi đến các hộ gia đình và cơ sở sản xuất. Dựa vào quá trình cung cấp điện này, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Lưới truyền tải sử dụng điện áp cao để truyền điện đi xa.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới phân phối có nhiệm vụ đưa điện trực tiếp đến người tiêu dùng.",
+        "a": true
+      },
+      {
+        "t": "c) Lưới truyền tải sử dụng điện áp thấp để đảm bảo an toàn.",
+        "a": false
+      },
+      {
+        "t": "d) Lưới phân phối không cần trạm biến áp để hạ áp.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 25: Một kỹ sư tại nhà máy điện giới thiệu rằng điện năng được sản xuất bằng cách chuyển đổi nhiều dạng năng lượng khác nhau thông qua máy phát điện trước khi đưa lên hệ thống điện quốc gia. Theo em, các phát biểu dưới đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Sản xuất điện năng là quá trình biến đổi các dạng năng lượng khác thành điện năng.",
+        "a": true
+      },
+      {
+        "t": "b) Điện năng chỉ được tạo ra từ năng lượng hóa học của nhiên liệu hóa thạch.",
+        "a": false
+      },
+      {
+        "t": "c) Phần lớn điện năng hiện nay được sản xuất tại các nhà máy điện.",
+        "a": true
+      },
+      {
+        "t": "d) Máy phát điện có vai trò biến đổi cơ năng thành điện năng.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 26: Trong chuyến tham quan một nhà máy thủy điện, học sinh được giới thiệu về quá trình chuyển đổi thế năng của nước thành điện năng, đồng thời tìm hiểu những ưu điểm và hạn chế của loại hình phát điện này. Dựa vào nội dung tìm hiểu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Thủy điện sử dụng thế năng của nước để làm quay turbine.",
+        "a": true
+      },
+      {
+        "t": "b) Thủy điện luôn phát điện ổn định không phụ thuộc lưu lượng nước.",
+        "a": false
+      },
+      {
+        "t": "c) Thủy điện là nguồn năng lượng tái tạo.",
+        "a": true
+      },
+      {
+        "t": "d) Thủy điện không phát thải khí nhà kính trong quá trình vận hành.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 27: Trong quá trình tìm hiểu về nhà máy nhiệt điện, học sinh nghiên cứu nguyên lí phát điện và so sánh những đặc điểm của nhiệt điện với các nguồn sản xuất điện năng khác. Các phát biểu sau là đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Nhiệt điện sử dụng nhiên liệu hóa thạch để tạo hơi nước áp suất cao.",
+        "a": true
+      },
+      {
+        "t": "b) Nhiệt điện không gây ra bất kỳ khí thải nào ra môi trường.",
+        "a": false
+      },
+      {
+        "t": "c) Nhiệt điện có thể hoạt động liên tục không phụ thuộc thời tiết.",
+        "a": true
+      },
+      {
+        "t": "d) Chi phí vận hành nhiệt điện phụ thuộc giá nhiên liệu đầu vào.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 28: Trong một buổi tìm hiểu về các loại hình sản xuất điện năng, học sinh được giới thiệu quy trình phát điện tại nhà máy điện hạt nhân cùng những biện pháp bảo đảm an toàn và xử lí chất thải phóng xạ. Dựa vào nội dung tìm hiểu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Điện hạt nhân sử dụng phản ứng phân hạch để tạo năng lượng.",
+        "a": true
+      },
+      {
+        "t": "b) Điện hạt nhân hoàn toàn không có rủi ro môi trường.",
+        "a": false
+      },
+      {
+        "t": "c) Điện hạt nhân có công suất phát điện lớn và ổn định.",
+        "a": true
+      },
+      {
+        "t": "d) Chất thải hạt nhân cần được xử lý đặc biệt do nguy cơ phóng xạ.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 29: Để phát triển nguồn năng lượng sạch, một địa phương miền núi khảo sát điều kiện tự nhiên trước khi quyết định đầu tư xây dựng nhà máy điện gió. Trong quá trình đánh giá dự án, các yếu tố về nguồn gió, hiệu quả phát điện và tác động đến môi trường được xem xét. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Điện gió phụ thuộc vào điều kiện tốc độ gió tại địa phương.",
+        "a": true
+      },
+      {
+        "t": "b) Điện gió luôn có công suất ổn định như thủy điện.",
+        "a": false
+      },
+      {
+        "t": "c) Điện gió là nguồn năng lượng tái tạo và sạch.",
+        "a": true
+      },
+      {
+        "t": "d) Điện gió có thể gây tiếng ồn ảnh hưởng môi trường xung quanh",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 30: Một kỹ sư năng lượng tái tạo đang thiết kế hệ thống điện mặt trời cho một hộ gia đình, trong đó phải lựa chọn phương án lưu trữ điện và kết nối với lưới điện quốc gia nhằm bảo đảm cung cấp điện liên tục và sử dụng hiệu quả nguồn năng lượng mặt trời. Theo em, các phát biểu dưới đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Điện mặt trời phụ thuộc cường độ ánh sáng mặt trời.",
+        "a": true
+      },
+      {
+        "t": "b) Hệ thống điện mặt trời không cần thiết bị lưu trữ năng lượng.",
+        "a": false
+      },
+      {
+        "t": "c) Pin lưu trữ giúp cấp điện khi không có ánh sáng mặt trời.",
+        "a": true
+      },
+      {
+        "t": "d) Điện mặt trời có thể hòa vào lưới điện sau khi biến đổi AC.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 31: Trong quá trình tìm hiểu về mạng điện sản xuất quy mô nhỏ, học sinh nghiên cứu cấu trúc, nguồn cung cấp điện và các loại phụ tải thường gặp trong hệ thống. Các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Mạng điện sản xuất quy mô nhỏ thường lấy điện từ lưới điện phân phối qua trạm biến áp riêng hoặc lưới hạ áp 380/220 V.",
+        "a": true
+      },
+      {
+        "t": "b) Tải trong mạng điện sản xuất quy mô nhỏ chỉ gồm thiết bị chiếu sáng.",
+        "a": false
+      },
+      {
+        "t": "c) Mạng điện này có thể cung cấp điện cho động cơ, thiết bị sản xuất và chiếu sáng.",
+        "a": true
+      },
+      {
+        "t": "d) Mạng điện sản xuất quy mô nhỏ luôn sử dụng điện áp một chiều.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 32: Trong quá trình tìm hiểu cấu trúc mạng điện sản xuất quy mô nhỏ, học sinh quan sát sơ đồ cấp điện và nghiên cứu chức năng của các thành phần trong hệ thống. Các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Trạm biến áp có nhiệm vụ hạ áp từ trung áp xuống hạ áp để cấp cho mạng điện xưởng.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện phân phối tổng chỉ có nhiệm vụ lưu trữ điện năng.",
+        "a": false
+      },
+      {
+        "t": "c) Tủ điện phân phối nhánh cấp điện cho các tủ động lực và tủ chiếu sáng của từng phân xưởng sản xuất.",
+        "a": true
+      },
+      {
+        "t": "d) Dây cáp điện chỉ dùng để truyền tín hiệu điều khiển.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 33: Một kỹ sư điện được giao nhiệm vụ nghiệm thu hệ thống cấp điện của một xưởng sản xuất mới trước khi bàn giao đưa vào sử dụng. Trong quá trình đánh giá, kỹ sư kiểm tra chức năng của các tủ điện và hệ thống cáp điện để bảo đảm việc phân phối và bảo vệ nguồn điện đúng yêu cầu thiết kế. Theo em, các phát biểu dưới đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tủ điện động lực cung cấp điện trực tiếp cho máy móc sản xuất.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện chiếu sáng có thể hoạt động độc lập với tủ động lực.",
+        "a": true
+      },
+      {
+        "t": "c) Tủ điện phân phối tổng không có chức năng bảo vệ quá tải.",
+        "a": false
+      },
+      {
+        "t": "d) Dây cáp điện là thành phần kết nối các thiết bị trong toàn hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 34: Một xưởng may quy mô nhỏ thường xuyên xảy ra tình trạng quá tải điện khi nhiều máy được vận hành đồng thời. Kỹ thuật viên tiến hành đánh giá hệ thống và đề xuất các giải pháp nhằm bảo đảm mạng điện hoạt động an toàn, ổn định. Theo em, đâu là đề xuất đúng?",
+    "items": [
+      {
+        "t": "a) Lắp thêm tủ điện phân phối nhánh để chia tải hợp lý.",
+        "a": true
+      },
+      {
+        "t": "b) Loại bỏ hoàn toàn tủ điện phân phối tổng để giảm chi phí.",
+        "a": false
+      },
+      {
+        "t": "c) Sử dụng dây cáp điện có tiết diện phù hợp để đảm bảo an toàn.",
+        "a": true
+      },
+      {
+        "t": "d) Gộp toàn bộ tải về một tủ điện động lực duy nhất để đơn giản hệ thống.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 35: Trong tiết thực hành, giáo viên cho nhóm học sinh lập phương án thiết kế mạng điện cho một xưởng sản xuất quy mô nhỏ. Trước khi hoàn thiện bản vẽ, nhóm học sinh tiến hành đánh giá vị trí lắp đặt các tủ điện và phương án phân phối điện cho từng khu vực trong xưởng. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Tủ điện phân phối tổng thường đặt gần trạm biến áp.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện chiếu sáng chỉ dùng cho thiết bị công suất lớn.",
+        "a": false
+      },
+      {
+        "t": "c) Tủ điện động lực cần có thiết bị bảo vệ quá tải và ngắn mạch.",
+        "a": true
+      },
+      {
+        "t": "d) Mạng điện chiếu sáng và mạng điện sản xuất hoạt động độc lập.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 36: Sau khi khảo sát hiện trạng hệ thống cấp điện cho khu xưởng thực hành của nhà trường để chuẩn bị mở rộng quy mô, nhóm kỹ sư nhận thấy cần cải tạo mạng điện nhằm đáp ứng nhu cầu sử dụng điện ngày càng tăng và bảo đảm an toàn trong vận hành. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Tăng số lượng tủ điện phân phối nhánh để giảm tải từng khu vực.",
+        "a": true
+      },
+      {
+        "t": "b) Bỏ qua trạm biến áp và lấy trực tiếp điện cao áp vào xưởng.",
+        "a": false
+      },
+      {
+        "t": "c) Phân tách hệ thống chiếu sáng và hệ thống động lực.",
+        "a": true
+      },
+      {
+        "t": "d) Sử dụng dây cáp điện không có bảo vệ để tiết kiệm chi phí.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 37: Trong quá trình khảo sát hệ thống điện tại một khu dân cư mới, nhóm kỹ thuật nhận thấy mạng điện được lấy từ trạm biến áp 22 kV và phân phối đến các hộ gia đình qua các tủ điện khu vực. Đâu là nhận định đúng?",
+    "items": [
+      {
+        "t": "a) Mạng điện hạ áp sinh hoạt thuộc lưới điện phân phối.",
+        "a": true
+      },
+      {
+        "t": "b) Trạm biến áp có nhiệm vụ hạ áp từ trung áp xuống 380/220V.",
+        "a": null
+      },
+      {
+        "t": "c) Mạng điện sinh hoạt thường sử dụng điện áp 500 kV để giảm tổn thất.",
+        "a": false
+      },
+      {
+        "t": "d) Tải điện trong sinh hoạt có quy mô nhỏ và phân tán.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 38: Trong một hộ gia đình, điện năng được cấp từ tủ phân phối khu vực đến bảng điện và các thiết bị như điều hòa, tivi, tủ lạnh theo cấu trúc của mạng điện hạ áp sinh hoạt. Bằng kiến thức đã học, em hãy chỉ ra đâu là nhận định đúng?",
+    "items": [
+      {
+        "t": "a) Tủ khu vực có thể cấp điện cho nhiều hộ gia đình.",
+        "a": true
+      },
+      {
+        "t": "b) Các thiết bị gia dụng đều được cấp điện trực tiếp từ trạm biến áp.",
+        "a": false
+      },
+      {
+        "t": "c) Mạng điện sinh hoạt có cấu trúc phân cấp từ trạm biến áp đến hộ tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "d) Đường dây nhánh thường có điện áp 220 V.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 39: Trong quá trình tìm hiểu cấu trúc mạng điện hạ áp sinh hoạt, học sinh quan sát sơ đồ dưới đây và phân tích chức năng của các thành phần trong hệ thống cấp điện. Theo em, các phát biểu sau đúng hay sai?",
+    "img": "exercises/007/images/C39.png",
+    "items": [
+      {
+        "t": "a) Tủ phân phối tổng nhận điện trực tiếp từ lưới điện cao áp.",
+        "a": false
+      },
+      {
+        "t": "b) Tủ phân phối khu vực cấp điện trực tiếp đến các hộ gia đình.",
+        "a": true
+      },
+      {
+        "t": "c) Trạm biến áp là thiết bị trung gian giữa lưới điện và mạng hạ áp.",
+        "a": true
+      },
+      {
+        "t": "d) Đường dây điện có nhiệm vụ truyền tải điện năng giữa các thành phần hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 40: Mạng điện hạ áp dùng trong sinh hoạt là mạng điện ba pha bốn gồm 3 dây pha và một dây trung tính.",
+    "items": [
+      {
+        "t": "a) Điện áp pha định mức là 380 V.",
+        "a": false
+      },
+      {
+        "t": "b) Điện áp dây định mức là 220 V.",
+        "a": false
+      },
+      {
+        "t": "c) Điện áp dây định mức là 380 V.",
+        "a": true
+      },
+      {
+        "t": "d) Điện áp pha định mức là 220 V.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 41: Trong quá trình thiết kế hệ thống điện cho một khu đô thị thông minh, kỹ sư đề xuất các giải pháp phân phối điện và giám sát phụ tải nhằm nâng cao hiệu quả vận hành của mạng điện hạ áp sinh hoạt. Theo em, đâu là đề xuất đúng?",
+    "items": [
+      {
+        "t": "a) Việc phân chia tủ khu vực giúp giảm tải cho tủ phân phối tổng.",
+        "a": true
+      },
+      {
+        "t": "b) Hệ thống phân phối tập trung giúp giảm chi phí vận hành nhưng tăng rủi ro sự cố.",
+        "a": false
+      },
+      {
+        "t": "c) Mạng điện sinh hoạt không cần trạm biến áp nếu dùng điện 220V trực tiếp từ lưới cao áp.",
+        "a": false
+      },
+      {
+        "t": "d) Giám sát tải giúp tối ưu hóa vận hành và nâng cao độ tin cậy hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 42: Tại một khu chung cư cao tầng, hệ thống điện thường xuyên xảy ra tình trạng quá tải vào giờ cao điểm nên cần cải tạo mạng điện để bảo đảm cung cấp điện an toàn và ổn định. Ban quản lý đề xuất cải tạo hệ thống phân phối điện. Đâu là đề xuất đúng?",
+    "items": [
+      {
+        "t": "a) Cần bổ sung tủ phân phối khu vực để chia tải theo tầng.",
+        "a": true
+      },
+      {
+        "t": "b) Giảm số lượng tủ điện giúp hệ thống ổn định hơn.",
+        "a": false
+      },
+      {
+        "t": "c) Phân cấp hệ thống điện giúp dễ dàng cô lập sự cố.",
+        "a": true
+      },
+      {
+        "t": "d) Việc tăng tải không ảnh hưởng đến hệ thống nếu điện áp ổn định.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 43: Trong quá trình khảo sát hệ thống điện của một căn hộ, nhóm học sinh nhận thấy điện năng được cấp qua nhiều cấp phân phối từ trạm biến áp đến các tủ điện trong nhà. Theo em, các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Trạm biến áp có nhiệm vụ hạ điện áp từ lưới trung áp xuống điện áp sinh hoạt.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện tổng chỉ có chức năng đo điện năng tiêu thụ của hộ gia đình.",
+        "a": false
+      },
+      {
+        "t": "c) Mạng điện gia đình thuộc hệ thống điện hạ áp.",
+        "a": true
+      },
+      {
+        "t": "d) Đường dây dẫn có nhiệm vụ truyền tải điện giữa các thành phần trong hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 44: Trong quá trình tìm hiểu về cấu trúc mạng điện trong nhà, học sinh nghiên cứu chức năng của các thiết bị chính trong hệ thống cấp điện gia đình. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Công tơ điện được lắp trong tủ điện tổng để đo điện năng tiêu thụ.",
+        "a": false
+      },
+      {
+        "t": "b) Tủ điện nhánh cấp điện trực tiếp cho các thiết bị trong phòng.",
+        "a": true
+      },
+      {
+        "t": "c) Aptomat có chức năng bảo vệ quá tải hoặc ngắn mạch.",
+        "a": true
+      },
+      {
+        "t": "d) Thiết bị đóng cắt không có vai trò trong an toàn điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 45: Trong quá trình thiết kế hệ thống điện cho một ngôi nhà thông minh, đơn vị thi công lựa chọn phương án phân chia nhiều tủ điện nhánh kết hợp các thiết bị đóng cắt tự động để nâng cao độ an toàn và thuận tiện trong quản lý, vận hành. Dựa vào tình huống trên, theo em các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Việc phân chia nhiều tủ điện nhánh giúp cô lập sự cố nhanh hơn.",
+        "a": true
+      },
+      {
+        "t": "b) Nếu một nhánh gặp sự cố, toàn bộ hệ thống bắt buộc mất điện.",
+        "a": false
+      },
+      {
+        "t": "c) Tủ điện tổng có vai trò phân phối điện cho các nhánh phía sau.",
+        "a": true
+      },
+      {
+        "t": "d) Hệ thống không cần thiết bị bảo vệ vì đã có trạm biến áp.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 46: Trước khi lắp đặt hệ thống điện cho một ngôi nhà, kỹ thuật viên phân tích sơ đồ nguyên lí để xác định mối liên hệ giữa các thiết bị và kiểm tra tính hợp lí của phương án cấp điện. Theo em các phân tích sau đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Sơ đồ nguyên lí chỉ thể hiện mối liên hệ điện giữa các thiết bị.",
+        "a": true
+      },
+      {
+        "t": "b) Sơ đồ nguyên lí luôn thể hiện vị trí lắp đặt thực tế trong nhà.",
+        "a": false
+      },
+      {
+        "t": "c) Aptomat dùng để bảo vệ sự cố quá tải hoặc ngắn mạch trong mạch điện.",
+        "a": true
+      },
+      {
+        "t": "d) Công tơ điện nằm trong tủ điện tổng.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 47: Một kỹ sư điện được mời kiểm tra hệ thống điện của một ngôi nhà sau khi chủ nhà phản ánh aptomat thường xuyên ngắt vào giờ cao điểm. Sau khi đánh giá phụ tải, khả năng chịu tải của đường dây và thiết bị bảo vệ, kỹ sư đưa ra các giải pháp nhằm bảo đảm hệ thống điện vận hành an toàn và tin cậy. Theo em, các giải pháp sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Nguyên nhân có thể do quá tải trên một nhánh điện.",
+        "a": true
+      },
+      {
+        "t": "b) Aptomat hoạt động để bảo vệ mạch khi quá dòng.",
+        "a": true
+      },
+      {
+        "t": "c) Việc tăng tiết diện dây dẫn có thể cải thiện tình trạng này.",
+        "a": true
+      },
+      {
+        "t": "d) Đây là hiện tượng bình thường, không cần xử lý.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 48: Trong quá trình thiết kế hệ thống điện cho một ngôi nhà hai tầng, kỹ sư cần bố trí các thiết bị và đường dây điện nhằm bảo đảm hệ thống vận hành an toàn, thuận tiện và đáp ứng nhu cầu sử dụng. Theo em cách bố trí sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tủ điện nhánh thường đặt gần khu vực sử dụng để thuận tiện điều khiển.",
+        "a": true
+      },
+      {
+        "t": "b) Đường dây điện không cần đi theo sơ đồ thiết kế.",
+        "a": false
+      },
+      {
+        "t": "c) Thiết bị đóng cắt giúp đảm bảo an toàn khi vận hành.",
+        "a": true
+      },
+      {
+        "t": "d) Công tơ điện chỉ dùng để bảo vệ quá tải.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 49: Một gia đình lắp đặt bình nước nóng có công suất 2200 W, điện áp 220 V, hệ số công suất cosφ = 1. Người thợ điện cần tính toán dòng điện chạy qua dây dẫn để lựa chọn dây dẫn và aptomat phù hợp với hệ thống điện trong gia đình. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "img:exercises/007/images/Q1a.png",
+        "a": true
+      },
+      {
+        "t": "b) Với tải không có động cơ như bình nước nóng, có thể lấy cosφ = 1 khi tính dòng điện.",
+        "a": true
+      },
+      {
+        "t": "img:exercises/007/images/Q1c.png",
+        "a": true
+      },
+      {
+        "t": "d) Khi lựa chọn aptomat cho bình nước nóng, dòng điện định mức của aptomat nên lớn hơn dòng điện tính toán.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 50: Trong quá trình bảo trì hệ thống điện của một ngôi nhà, kỹ sư điện kiểm tra tình trạng hoạt động của các thiết bị đóng cắt và bảo vệ nhằm bảo đảm hệ thống có khả năng cô lập sự cố, bảo vệ đường dây và thiết bị khi xảy ra quá tải hoặc ngắn mạch. Kỹ sư đưa ra các phân tích cho chủ nhà, theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Cầu dao có chức năng tự động ngắt khi có sự cố quá tải.",
+        "a": false
+      },
+      {
+        "t": "b) Aptomat vừa có chức năng đóng cắt vừa có chức năng bảo vệ mạch điện.",
+        "a": true
+      },
+      {
+        "t": "c) Cầu dao thường dùng để đóng cắt thủ công nguồn điện.",
+        "a": true
+      },
+      {
+        "t": "d) Aptomat không có khả năng bảo vệ ngắn mạch.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 51: Trong quá trình thiết kế hệ thống điện cho một căn hộ mới, kỹ sư điện tính toán phụ tải và lựa chọn dây dẫn phù hợp nhằm bảo đảm hệ thống vận hành an toàn và đáp ứng nhu cầu sử dụng. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Dây dẫn điện có nhiệm vụ truyền tải điện năng từ nguồn đến các thiết bị tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "b) Tiết diện dây dẫn không ảnh hưởng đến khả năng tải dòng điện.",
+        "a": false
+      },
+      {
+        "t": "c) Dây dẫn có tiết diện lớn thì khả năng chịu dòng điện càng cao.",
+        "a": true
+      },
+      {
+        "t": "d) Trong thực tế, chọn dây dẫn phải phù hợp với công suất tải của thiết bị.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 52: Một mạch điện trong gia đình cấp điện cho máy lạnh có công suất 2640 W, điện áp 220V, hệ số công suất cosφ = 0,8. Dây dẫn bằng đồng có mật độ dòng điện cho phép J = 6 A/mm². Khi lựa chọn dây dẫn và aptomat cho mạch điện này, theo em các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Dòng điện tính toán của mạch điện xấp xỉ 15 A.",
+        "a": true
+      },
+      {
+        "t": "b) Tiết diện dây dẫn tính toán gần đúng là 2,5 mm².",
+        "a": true
+      },
+      {
+        "t": "c) Nếu chọn hệ số an toàn hₐₜ = 2, aptomat có dòng điện định mức 30 A là phù hợp.",
+        "a": true
+      },
+      {
+        "t": "d) Aptomat 20 A vẫn đáp ứng yêu cầu bảo vệ cho mạch điện này",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 53: Một khu nhà thông minh được trang bị nhiều thiết bị IoT và hệ thống chiếu sáng tự động. Khi thiết kế hệ thống điện, kỹ sư cần tính toán phụ tải và lựa chọn dây dẫn, thiết bị bảo vệ phù hợp để bảo đảm vận hành an toàn. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Khi số lượng thiết bị tăng, cần tính toán lại công suất tổng của hệ thống điện.",
+        "a": true
+      },
+      {
+        "t": "b) Không cần quan tâm đến aptomat nếu sử dụng thiết bị hiện đại.",
+        "a": false
+      },
+      {
+        "t": "c) Việc chia tải theo các nhánh điện giúp hệ thống vận hành ổn định hơn.",
+        "a": true
+      },
+      {
+        "t": "d) Trong thiết kế, dây dẫn luôn có thể dùng chung một tiết diện cho mọi nhánh.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 54: Một nhánh điện trong hộ gia đình cấp điện đồng thời cho các thiết bị, gồm: Bếp từ: 2200 W, cosφ = 1; Bình nước nóng: 2000 W, cosφ = 1. Nguồn điện 220 V, dây dẫn bằng đồng có J = 5 A/mm². Khi tính toán lựa chọn dây dẫn và aptomat, theo em các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tổng công suất của nhánh điện là 4200 W.",
+        "a": true
+      },
+      {
+        "t": "b) Dòng điện tính toán của nhánh điện xấp xỉ 19 A.",
+        "a": true
+      },
+      {
+        "t": "c) Tiết diện dây dẫn tính toán gần đúng là 3,8 mm².",
+        "a": true
+      },
+      {
+        "t": "d) Nếu chọn aptomat 16 A thì vẫn bảo đảm vận hành an toàn.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 55: Hình dưới đây là sơ đồ mạch điện phòng khách của một gia đình.",
+    "img": "exercises/007/images/C55.png",
+    "items": [
+      {
+        "t": "a) Đây là sơ đồ lắp đặt của mạch điện.",
+        "a": false
+      },
+      {
+        "t": "b) Aptomat Ap1 được dùng để đóng cắt và bảo vệ cho toàn mạch điện.",
+        "a": true
+      },
+      {
+        "t": "c) Khi máy máy lạnh hoạt động đồng thời với tivi và đèn, tổng công suất tiêu thụ của mạch là 1860 W.",
+        "a": false
+      },
+      {
+        "t": "d) Chọn dây dẫn cho mạch nhánh máy lạnh có tiết diện phù hợp là 2,0 mm².",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 56: Trong giờ thực hành môn Công nghệ, học sinh tìm hiểu mạch điện có sơ đồ như hình dưới đây.",
+    "img": "exercises/007/images/C56.png",
+    "items": [
+      {
+        "t": "a) Đây là sơ đồ lắp đặt mạch điện.",
+        "a": false
+      },
+      {
+        "t": "b) CT3 là công tắc bật, tắt đèn D2.",
+        "a": true
+      },
+      {
+        "t": "c) Khi đèn D1 sáng, dòng điện qua đèn là 0,09 A.",
+        "a": false
+      },
+      {
+        "t": "d) Chọn aptomat Ap có dòng điện định mức phù hợp là 6 A.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 57: Trong quá trình lắp đặt mạng điện trong nhà, thợ điện phát hiện công tắc được đấu nhầm dây pha và dây trung tính nhưng mạch điện vẫn hoạt động khi đóng điện thử. Hệ thống cần được kiểm tra lại để bảo đảm đúng yêu cầu kỹ thuật và an toàn. Theo em, nhận định nào đúng?",
+    "items": [
+      {
+        "t": "a) đấu sai dây có thể gây nguy cơ mất an toàn điện.",
+        "a": true
+      },
+      {
+        "t": "b) sơ đồ lắp đặt không cần tuân thủ sơ đồ nguyên lí nếu mạch vẫn chạy.",
+        "a": false
+      },
+      {
+        "t": "c) việc đấu nhầm có thể gây nguy hiểm khi sửa chữa hoặc chạm vào thiết bị.",
+        "a": true
+      },
+      {
+        "t": "d) công tắc vẫn hoạt động nên không cần kiểm tra lại hệ thống.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 58: Khi học sinh thực hành thiết kế mạch điện điều khiển đèn ngoài sân, nhóm sử dụng sơ đồ nguyên lí nhưng chưa xác định đúng vị trí thiết bị trong không gian thực tế. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Sơ đồ nguyên lí không phụ thuộc vị trí lắp đặt thực tế của thiết bị.",
+        "a": true
+      },
+      {
+        "t": "b) Sơ đồ lắp đặt thể hiện vị trí thực tế các thiết bị trong không gian.",
+        "a": true
+      },
+      {
+        "t": "c) Khi chuyển từ sơ đồ nguyên lí sang sơ đồ lắp đặt cần giữ nguyên logic mạch điện.",
+        "a": true
+      },
+      {
+        "t": "d) Sơ đồ lắp đặt có thể thay đổi nguyên lí hoạt động để phù hợp không gian.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 59: Bạn được giao kiểm tra một mạch điện điều khiển đèn cầu thang sử dụng hai công tắc ba cực. Mạch điện không hoạt động đúng như thiết kế nên cần xác định nguyên nhân từ việc đấu nối các công tắc. Bạn hãy xác định lại các phát biểu đúng dưới đây trước khi tiến hành kiểm tra mạch điện.",
+    "items": [
+      {
+        "t": "a) Đấu sai công tắc có thể làm mạch không hoạt động.",
+        "a": true
+      },
+      {
+        "t": "b) Công tắc ba cực có 3 tiếp điểm và 1 cần gạt chuyển mạch.",
+        "a": true
+      },
+      {
+        "t": "c) Việc đấu sai vẫn đảm bảo an toàn nhưng không ảnh hưởng đến hoạt động mạch.",
+        "a": false
+      },
+      {
+        "t": "d) Khi đấu đúng, hai công tắc có thể điều khiển bật/tắt đèn từ hai vị trí khác nhau.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 60: Với vai trò là kỹ sư thiết kế cho hệ thống chiếu sáng cho một khu biệt thự thông minh với điều kiện của chủ đầu tư yêu cầu có thể điều khiển cùng một đèn từ nhiều vị trí khác nhau để thuận tiện trong quá trình sử dụng. Bạn hãy xác định kỹ lại các kiến thức đúng dưới trước khi bắt tay thiết kế.",
+    "items": [
+      {
+        "t": "a) Có thể mở rộng điều khiển nhiều vị trí bằng cách bổ sung công tắc trung gian.",
+        "a": true
+      },
+      {
+        "t": "b) Công tắc ba cực chỉ dùng được tối đa hai vị trí điều khiển.",
+        "a": true
+      },
+      {
+        "t": "c) Khi thiết kế phải đảm bảo nguyên lí hoạt động thống nhất toàn mạch.",
+        "a": true
+      },
+      {
+        "t": "d) Việc thêm vị trí điều khiển không ảnh hưởng đến cấu trúc mạch điện",
+        "a": false
+      }
+    ]
   }
 ]

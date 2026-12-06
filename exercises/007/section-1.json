@@ -91,132 +91,262 @@
   },
   {
     "q": "Kĩ thuật điện có vai trò quan trọng nhất trong sản xuất là",
-    "options": ["giảm chi phí marketing.", "nâng cao năng suất và chất lượng sản phẩm.", "tăng dân số.", "thay đổi khí hậu."],
+    "options": [
+      "giảm chi phí marketing.",
+      "nâng cao năng suất và chất lượng sản phẩm.",
+      "tăng dân số.",
+      "thay đổi khí hậu."
+    ],
     "a": "nâng cao năng suất và chất lượng sản phẩm."
   },
   {
     "q": "Thiết bị điện trong sản xuất có vai trò",
-    "options": ["thay thế hoàn toàn con người trong mọi công việc.", "hỗ trợ cơ giới hóa và tự động hóa sản xuất.", "chỉ dùng để chiếu sáng.", "chỉ dùng để giải trí."],
+    "options": [
+      "thay thế hoàn toàn con người trong mọi công việc.",
+      "hỗ trợ cơ giới hóa và tự động hóa sản xuất.",
+      "chỉ dùng để chiếu sáng.",
+      "chỉ dùng để giải trí."
+    ],
     "a": "hỗ trợ cơ giới hóa và tự động hóa sản xuất."
   },
   {
     "q": "Trong đời sống, điện năng giúp",
-    "options": ["giảm chất lượng cuộc sống.", "tăng sự bất tiện.", "nâng cao chất lượng cuộc sống.", "làm giảm hiệu quả công việc."],
+    "options": [
+      "giảm chất lượng cuộc sống.",
+      "tăng sự bất tiện.",
+      "nâng cao chất lượng cuộc sống.",
+      "làm giảm hiệu quả công việc."
+    ],
     "a": "nâng cao chất lượng cuộc sống."
   },
   {
     "q": "Lưới điện thông minh có đặc điểm",
-    "options": ["không cần điều khiển.", "chỉ truyền điện một chiều.", "tích hợp đo lường và điều khiển tự động.", "không sử dụng công nghệ số."],
+    "options": [
+      "không cần điều khiển.",
+      "chỉ truyền điện một chiều.",
+      "tích hợp đo lường và điều khiển tự động.",
+      "không sử dụng công nghệ số."
+    ],
     "a": "tích hợp đo lường và điều khiển tự động."
   },
   {
     "q": "Năng lượng tái tạo là",
-    "options": ["năng lượng không thể tái sinh.", "năng lượng từ nhiên liệu hóa thạch.", "năng lượng có thể tái sinh tự nhiên.", "năng lượng hạt nhân."],
+    "options": [
+      "năng lượng không thể tái sinh.",
+      "năng lượng từ nhiên liệu hóa thạch.",
+      "năng lượng có thể tái sinh tự nhiên.",
+      "năng lượng hạt nhân."
+    ],
     "a": "năng lượng có thể tái sinh tự nhiên."
   },
   {
     "q": "Xe điện thuộc xu hướng phát triển nào?",
-    "options": ["giao thông sử dụng năng lượng hóa thạch.", "giao thông sử dụng năng lượng điện.", "giao thông truyền thống.", "giao thông đường thủy."],
+    "options": [
+      "giao thông sử dụng năng lượng hóa thạch.",
+      "giao thông sử dụng năng lượng điện.",
+      "giao thông truyền thống.",
+      "giao thông đường thủy."
+    ],
     "a": "giao thông sử dụng năng lượng điện."
   },
   {
     "q": "Hệ sinh thái thông minh được hiểu là",
-    "options": ["hệ thống không kết nối.", "các thiết bị không liên quan nhau.", "hệ thống thiết bị kết nối qua internet và chia sẻ dữ liệu.", "hệ thống thủ công."],
+    "options": [
+      "hệ thống không kết nối.",
+      "các thiết bị không liên quan nhau.",
+      "hệ thống thiết bị kết nối qua internet và chia sẻ dữ liệu.",
+      "hệ thống thủ công."
+    ],
     "a": "hệ thống thiết bị kết nối qua internet và chia sẻ dữ liệu."
   },
   {
     "q": "Vai trò của kĩ thuật điện trong đời sống là",
-    "options": ["giảm tiện nghi sinh hoạt.", "nâng cao chất lượng cuộc sống.", "làm giảm giao tiếp xã hội.", "hạn chế công nghệ."],
+    "options": [
+      "giảm tiện nghi sinh hoạt.",
+      "nâng cao chất lượng cuộc sống.",
+      "làm giảm giao tiếp xã hội.",
+      "hạn chế công nghệ."
+    ],
     "a": "nâng cao chất lượng cuộc sống."
   },
   {
     "q": "Thiết bị điện gia dụng thông minh giúp",
-    "options": ["giảm hiệu quả sử dụng năng lượng.", "tiết kiệm năng lượng và tăng tiện nghi.", "tăng tiêu hao điện năng.", "làm giảm chất lượng cuộc sống."],
+    "options": [
+      "giảm hiệu quả sử dụng năng lượng.",
+      "tiết kiệm năng lượng và tăng tiện nghi.",
+      "tăng tiêu hao điện năng.",
+      "làm giảm chất lượng cuộc sống."
+    ],
     "a": "tiết kiệm năng lượng và tăng tiện nghi."
   },
   {
     "q": "Xu hướng phát triển vật liệu mới trong kĩ thuật điện nhằm",
-    "options": ["tăng tiêu hao năng lượng.", "giảm hiệu suất thiết bị.", "tăng hiệu suất và tiết kiệm năng lượng.", "giảm độ bền thiết bị."],
+    "options": [
+      "tăng tiêu hao năng lượng.",
+      "giảm hiệu suất thiết bị.",
+      "tăng hiệu suất và tiết kiệm năng lượng.",
+      "giảm độ bền thiết bị."
+    ],
     "a": "tăng hiệu suất và tiết kiệm năng lượng."
   },
   {
     "q": "Khi nghiên cứu hệ thống nhà thông minh, học sinh nhận thấy khả năng điều khiển thiết bị điện từ xa giúp",
-    "options": ["tăng tiêu thụ điện không kiểm soát.", "giảm khả năng quản lý năng lượng.", "tối ưu hóa sử dụng điện năng.", "không có lợi ích gì."],
+    "options": [
+      "tăng tiêu thụ điện không kiểm soát.",
+      "giảm khả năng quản lý năng lượng.",
+      "tối ưu hóa sử dụng điện năng.",
+      "không có lợi ích gì."
+    ],
     "a": "tối ưu hóa sử dụng điện năng."
   },
   {
     "q": "Trong một gia đình sử dụng điện mặt trời, lợi ích chính là",
-    "options": ["tăng phụ thuộc vào lưới điện quốc gia.", "giảm sử dụng năng lượng tái tạo.", "giảm chi phí điện và bảo vệ môi trường.", "tăng phát thải khí nhà kính."],
+    "options": [
+      "tăng phụ thuộc vào lưới điện quốc gia.",
+      "giảm sử dụng năng lượng tái tạo.",
+      "giảm chi phí điện và bảo vệ môi trường.",
+      "tăng phát thải khí nhà kính."
+    ],
     "a": "giảm chi phí điện và bảo vệ môi trường."
   },
   {
     "q": "Lý do chính khiến xe điện được xem là xu hướng phát triển hiện nay là do",
-    "options": ["gây ô nhiễm nhiều hơn xe xăng.", "không cần năng lượng.", "giảm phát thải khí nhà kính.", "không thể sử dụng thực tế."],
+    "options": [
+      "gây ô nhiễm nhiều hơn xe xăng.",
+      "không cần năng lượng.",
+      "giảm phát thải khí nhà kính.",
+      "không thể sử dụng thực tế."
+    ],
     "a": "giảm phát thải khí nhà kính."
   },
   {
     "q": "Trong nhà máy thông minh, hệ thống điều khiển tự động giúp",
-    "options": ["giảm năng suất.", "tăng lỗi sản xuất.", "tối ưu hóa quy trình sản xuất.", "làm gián đoạn sản xuất."],
+    "options": [
+      "giảm năng suất.",
+      "tăng lỗi sản xuất.",
+      "tối ưu hóa quy trình sản xuất.",
+      "làm gián đoạn sản xuất."
+    ],
     "a": "tối ưu hóa quy trình sản xuất."
   },
   {
     "q": "Một thành phố muốn giảm tải điện giờ cao điểm bằng lưới điện thông minh. Giải pháp phù hợp là",
-    "options": ["tăng điện tiêu thụ không kiểm soát.", "điều khiển phân phối điện theo thời gian thực.", "ngắt toàn bộ hệ thống điện.", "giảm số hộ dùng điện."],
+    "options": [
+      "tăng điện tiêu thụ không kiểm soát.",
+      "điều khiển phân phối điện theo thời gian thực.",
+      "ngắt toàn bộ hệ thống điện.",
+      "giảm số hộ dùng điện."
+    ],
     "a": "điều khiển phân phối điện theo thời gian thực."
   },
   {
     "q": "Một khu công nghiệp muốn nâng cao hiệu suất năng lượng. Giải pháp phù hợp là",
-    "options": ["sử dụng thiết bị lạc hậu.", "không dùng tự động hóa.", "áp dụng hệ thống điều khiển và giám sát thông minh.", "giảm sản xuất."],
+    "options": [
+      "sử dụng thiết bị lạc hậu.",
+      "không dùng tự động hóa.",
+      "áp dụng hệ thống điều khiển và giám sát thông minh.",
+      "giảm sản xuất."
+    ],
     "a": "áp dụng hệ thống điều khiển và giám sát thông minh."
   },
   {
     "q": "Trong đời sống, việc sử dụng thiết bị tiết kiệm điện giúp",
-    "options": ["tăng chi phí điện.", "giảm hiệu quả sử dụng năng lượng.", "giảm chi phí và bảo vệ môi trường.", "tăng ô nhiễm."],
+    "options": [
+      "tăng chi phí điện.",
+      "giảm hiệu quả sử dụng năng lượng.",
+      "giảm chi phí và bảo vệ môi trường.",
+      "tăng ô nhiễm."
+    ],
     "a": "giảm chi phí và bảo vệ môi trường."
   },
   {
     "q": "Khi sử dụng hệ thống điện thông minh, người dùng có thể",
-    "options": ["không kiểm soát được điện năng.", "giám sát và điều chỉnh tiêu thụ điện.", "tăng lãng phí điện.", "giảm tiện ích sinh hoạt."],
+    "options": [
+      "không kiểm soát được điện năng.",
+      "giám sát và điều chỉnh tiêu thụ điện.",
+      "tăng lãng phí điện.",
+      "giảm tiện ích sinh hoạt."
+    ],
     "a": "giám sát và điều chỉnh tiêu thụ điện."
   },
   {
     "q": "Xu hướng phát triển kĩ thuật điện hiện nay là",
-    "options": ["giảm ứng dụng công nghệ số.", "quay lại hệ thống thủ công.", "phát triển lưới điện thông minh và năng lượng tái tạo.", "giảm tự động hóa."],
+    "options": [
+      "giảm ứng dụng công nghệ số.",
+      "quay lại hệ thống thủ công.",
+      "phát triển lưới điện thông minh và năng lượng tái tạo.",
+      "giảm tự động hóa."
+    ],
     "a": "phát triển lưới điện thông minh và năng lượng tái tạo."
   },
   {
     "q": "Việc kết nối thiết bị qua internet trong hệ sinh thái thông minh giúp",
-    "options": ["giảm khả năng quản lý.", "tăng sự bất tiện.", "tăng hiệu quả điều khiển và giám sát.", "không có giá trị thực tế."],
+    "options": [
+      "giảm khả năng quản lý.",
+      "tăng sự bất tiện.",
+      "tăng hiệu quả điều khiển và giám sát.",
+      "không có giá trị thực tế."
+    ],
     "a": "tăng hiệu quả điều khiển và giám sát."
   },
   {
     "q": "Nghề nghiệp trong lĩnh vực kĩ thuật điện gắn với các công việc chủ yếu là",
-    "options": ["thiết kế điện; kinh doanh điện năng; lắp đặt điện; kiểm toán năng lượng.", "thiết kế điện; lập trình phần mềm; lắp đặt điện; kinh doanh thiết bị điện.", "thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện.", "sản xuất, chế tạo thiết bị điện; lắp đặt điện; tiếp thị sản phẩm điện; kế toán điện lực."],
+    "options": [
+      "thiết kế điện; kinh doanh điện năng; lắp đặt điện; kiểm toán năng lượng.",
+      "thiết kế điện; lập trình phần mềm; lắp đặt điện; kinh doanh thiết bị điện.",
+      "thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện.",
+      "sản xuất, chế tạo thiết bị điện; lắp đặt điện; tiếp thị sản phẩm điện; kế toán điện lực."
+    ],
     "a": "thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện."
   },
   {
     "q": "Người làm nghề thiết kế điện ở vị trí kĩ sư phải có trình độ",
-    "options": ["sơ cấp nghề điện.", "trung cấp nghề kĩ thuật điện.", "đại học ngành kĩ thuật điện.", "cao đẳng nghề kĩ thuật điện."],
+    "options": [
+      "sơ cấp nghề điện.",
+      "trung cấp nghề kĩ thuật điện.",
+      "đại học ngành kĩ thuật điện.",
+      "cao đẳng nghề kĩ thuật điện."
+    ],
     "a": "đại học ngành kĩ thuật điện."
   },
   {
     "q": "Công việc sản xuất thiết bị điện chủ yếu diễn ra ở",
-    "options": ["văn phòng hành chính.", "nhà máy, xưởng sản xuất, chế tạo thiết bị điện.", "trường học.", "khu dân cư."],
+    "options": [
+      "văn phòng hành chính.",
+      "nhà máy, xưởng sản xuất, chế tạo thiết bị điện.",
+      "trường học.",
+      "khu dân cư."
+    ],
     "a": "nhà máy, xưởng sản xuất, chế tạo thiết bị điện."
   },
   {
     "q": "Lắp đặt điện là công việc",
-    "options": ["thiết kế mạch điện trên giấy.", "thi công, lắp đặt, đấu nối hệ thống điện.", "quản lí tài chính điện lực.", "Sản xuất thiết bị điện."],
+    "options": [
+      "thiết kế mạch điện trên giấy.",
+      "thi công, lắp đặt, đấu nối hệ thống điện.",
+      "quản lí tài chính điện lực.",
+      "Sản xuất thiết bị điện."
+    ],
     "a": "thi công, lắp đặt, đấu nối hệ thống điện."
   },
   {
     "q": "Vận hành điện nhằm",
-    "options": ["tạo ra thiết bị điện mới.", "duy trì hệ thống điện hoạt động ổn định.", "thiết kế nhà máy điện.", "chế tạo máy móc cơ khí."],
+    "options": [
+      "tạo ra thiết bị điện mới.",
+      "duy trì hệ thống điện hoạt động ổn định.",
+      "thiết kế nhà máy điện.",
+      "chế tạo máy móc cơ khí."
+    ],
     "a": "duy trì hệ thống điện hoạt động ổn định."
   },
   {
     "q": "Bảo dưỡng và sửa chữa điện là công việc nhằm",
-    "options": ["tạo ra điện năng.", "duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện.", "duy trì hệ thống điện và thiết bị điện hoạt động bình thường.", "khắc phục sự cố hệ thống điện, thiết bị điện."],
+    "options": [
+      "tạo ra điện năng.",
+      "duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện.",
+      "duy trì hệ thống điện và thiết bị điện hoạt động bình thường.",
+      "khắc phục sự cố hệ thống điện, thiết bị điện."
+    ],
     "a": "duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện."
   },
   {
@@ -226,107 +356,212 @@
   },
   {
     "q": "Việc lập bản vẽ và tính toán sơ bộ thiết bị cho hệ thống điện gia đình thuộc ngành nghề nào dưới đây?",
-    "options": ["Thiết kế điện.", "Vận hành điện.", "Sản xuất, chế tạo thiết bị điện.", "Bảo dưỡng, sửa chữa điện."],
+    "options": [
+      "Thiết kế điện.",
+      "Vận hành điện.",
+      "Sản xuất, chế tạo thiết bị điện.",
+      "Bảo dưỡng, sửa chữa điện."
+    ],
     "a": "Thiết kế điện."
   },
   {
     "q": "Công việc vận hành điện thường diễn ra ở",
-    "options": ["phòng điều hành và quản lí điện.", "xưởng may.", "phòng học.", "cửa hàng bán lẻ."],
+    "options": [
+      "phòng điều hành và quản lí điện.",
+      "xưởng may.",
+      "phòng học.",
+      "cửa hàng bán lẻ."
+    ],
     "a": "phòng điều hành và quản lí điện."
   },
   {
     "q": "Mục tiêu chính của ngành kĩ thuật điện là",
-    "options": ["tạo ra điện năng và thiết bị điện phục vụ sản xuất và đời sống.", "nghiên cứu văn học.", "thiết kế thời trang.", "sản xuất nông nghiệp."],
+    "options": [
+      "tạo ra điện năng và thiết bị điện phục vụ sản xuất và đời sống.",
+      "nghiên cứu văn học.",
+      "thiết kế thời trang.",
+      "sản xuất nông nghiệp."
+    ],
     "a": "tạo ra điện năng và thiết bị điện phục vụ sản xuất và đời sống."
   },
   {
     "q": "Nghề thiết kế điện yêu cầu người lao động",
-    "options": ["không cần kiến thức chuyên môn.", "chỉ cần kinh nghiệm thực tế.", "có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện.", "chỉ cần kỹ năng giao tiếp."],
+    "options": [
+      "không cần kiến thức chuyên môn.",
+      "chỉ cần kinh nghiệm thực tế.",
+      "có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện.",
+      "chỉ cần kỹ năng giao tiếp."
+    ],
     "a": "có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện."
   },
   {
     "q": "Trong sản xuất thiết bị điện, vai trò của thợ điện là người",
-    "options": ["quản lí chiến lược.", "thiết kế hệ thống điện.", "trực tiếp vận hành dây chuyền sản xuất.", "nghiên cứu khoa học cơ bản."],
+    "options": [
+      "quản lí chiến lược.",
+      "thiết kế hệ thống điện.",
+      "trực tiếp vận hành dây chuyền sản xuất.",
+      "nghiên cứu khoa học cơ bản."
+    ],
     "a": "trực tiếp vận hành dây chuyền sản xuất."
   },
   {
     "q": "Lắp đặt điện đòi hỏi người thực hiện phải",
-    "options": ["hiểu bản vẽ, kĩ năng lắp đặt và quy chuẩn kỹ thuật.", "có kĩ năng đọc hiểu sơ đồ thiết kế điện, kĩ năng lắp đặt điện, các quy chuẩn kỹ thuật và an toàn điện..", "không cần đào tạo.", "làm việc theo cảm tính."],
+    "options": [
+      "hiểu bản vẽ, kĩ năng lắp đặt và quy chuẩn kỹ thuật.",
+      "có kĩ năng đọc hiểu sơ đồ thiết kế điện, kĩ năng lắp đặt điện, các quy chuẩn kỹ thuật và an toàn điện..",
+      "không cần đào tạo.",
+      "làm việc theo cảm tính."
+    ],
     "a": "có kĩ năng đọc hiểu sơ đồ thiết kế điện, kĩ năng lắp đặt điện, các quy chuẩn kỹ thuật và an toàn điện.."
   },
   {
     "q": "Nhóm công việc vận hành điện gồm các vị trí việc làm nào sau đậy?",
-    "options": ["Kĩ sư và kĩ thuật viên.", "Kĩ sư, kĩ thuật viên và thợ điện.", "Kĩ thuật viên và thợ điện.", "Kĩ sư và thợ điện."],
+    "options": [
+      "Kĩ sư và kĩ thuật viên.",
+      "Kĩ sư, kĩ thuật viên và thợ điện.",
+      "Kĩ thuật viên và thợ điện.",
+      "Kĩ sư và thợ điện."
+    ],
     "a": "Kĩ sư và kĩ thuật viên."
   },
   {
     "q": "Điểm khác nhau cơ bản giữa bảo dưỡng và sửa chữa điện là",
-    "options": ["bảo dưỡng được thực hiện khi có sự cố, còn sửa chữa được thực hiện thường kì.", "bảo dưỡng chỉ do kĩ sư thực hiện, còn sửa chữa chỉ do thợ điện thực hiện.", "bảo dưỡng được thực hiện thường kì để tránh hỏng hóc, còn sửa chữa được thực hiện khi có sự cố để phục hồi trạng thái hoạt động bình thường.", "bảo dưỡng chỉ áp dụng cho thiết bị điện, còn sửa chữa chỉ áp dụng cho hệ thống điện."],
+    "options": [
+      "bảo dưỡng được thực hiện khi có sự cố, còn sửa chữa được thực hiện thường kì.",
+      "bảo dưỡng chỉ do kĩ sư thực hiện, còn sửa chữa chỉ do thợ điện thực hiện.",
+      "bảo dưỡng được thực hiện thường kì để tránh hỏng hóc, còn sửa chữa được thực hiện khi có sự cố để phục hồi trạng thái hoạt động bình thường.",
+      "bảo dưỡng chỉ áp dụng cho thiết bị điện, còn sửa chữa chỉ áp dụng cho hệ thống điện."
+    ],
     "a": "bảo dưỡng được thực hiện thường kì để tránh hỏng hóc, còn sửa chữa được thực hiện khi có sự cố để phục hồi trạng thái hoạt động bình thường."
   },
   {
     "q": "Có trình độ trung cấp hoặc cao đẳng nghề kĩ thuật điện đối với ngành sản xuất, chế tạo thiết bị điện với vị trí",
-    "options": ["kĩ thuật viên.", "thợ điện.", "kĩ sư điện.", "kĩ thuật viên, thợ điện."],
+    "options": [
+      "kĩ thuật viên.",
+      "thợ điện.",
+      "kĩ sư điện.",
+      "kĩ thuật viên, thợ điện."
+    ],
     "a": "thợ điện."
   },
   {
     "q": "Người làm nghề thiết kế điện thường làm việc tại",
-    "options": ["phòng kĩ thuật của các công ty cung cấp dịch vụ tư vấn, thiết kế điện.", "hiện trường thi công, lắp đặt đường dây điện.", "xưởng sản xuất mô tơ, máy phát điện.", "dây chuyền lắp ráp, hàn linh kiện đèn LED."],
+    "options": [
+      "phòng kĩ thuật của các công ty cung cấp dịch vụ tư vấn, thiết kế điện.",
+      "hiện trường thi công, lắp đặt đường dây điện.",
+      "xưởng sản xuất mô tơ, máy phát điện.",
+      "dây chuyền lắp ráp, hàn linh kiện đèn LED."
+    ],
     "a": "phòng kĩ thuật của các công ty cung cấp dịch vụ tư vấn, thiết kế điện."
   },
   {
     "q": "Trong nhóm công việc sản xuất, chế tạo thiết bị điện, vị trí việc làm chịu trách nhiệm kiểm soát chất lượng sản phẩm là",
-    "options": ["kĩ sư quản lí chất lượng.", "kĩ sư sản xuất.", "thợ sản xuất, chế tạo.", "kĩ thuật viên lắp đặt điện. VẬN DỤNG"],
+    "options": [
+      "kĩ sư quản lí chất lượng.",
+      "kĩ sư sản xuất.",
+      "thợ sản xuất, chế tạo.",
+      "kĩ thuật viên lắp đặt điện. VẬN DỤNG"
+    ],
     "a": "kĩ sư quản lí chất lượng."
   },
   {
     "q": "Một kỹ sư thiết kế hệ thống điện cho nhà máy, xí nghiệp cần ưu tiên",
-    "options": ["thẩm mỹ công trình.", "chi phí thấp nhất mà không cần an toàn.", "an toàn và hiệu quả vận hành.", "an toàn."],
+    "options": [
+      "thẩm mỹ công trình.",
+      "chi phí thấp nhất mà không cần an toàn.",
+      "an toàn và hiệu quả vận hành.",
+      "an toàn."
+    ],
     "a": "an toàn và hiệu quả vận hành."
   },
   {
     "q": "Trong thực tế, việc lắp đặt điện sai kỹ thuật có thể gây",
-    "options": ["tăng hiệu quả sản xuất.", "tiết kiệm điện năng.", "nguy cơ chập cháy điện.", "giảm chi phí bảo trì."],
+    "options": [
+      "tăng hiệu quả sản xuất.",
+      "tiết kiệm điện năng.",
+      "nguy cơ chập cháy điện.",
+      "giảm chi phí bảo trì."
+    ],
     "a": "nguy cơ chập cháy điện."
   },
   {
     "q": "Một nhà máy muốn tăng năng suất và chất lượng sản phẩm nên",
-    "options": ["giảm tự động hóa.", "sử dụng thiết bị điện hiện đại, và tự động hóa.", "dùng hoàn toàn thủ công.", "Sản xuất tự động hóa."],
+    "options": [
+      "giảm tự động hóa.",
+      "sử dụng thiết bị điện hiện đại, và tự động hóa.",
+      "dùng hoàn toàn thủ công.",
+      "Sản xuất tự động hóa."
+    ],
     "a": "sử dụng thiết bị điện hiện đại, và tự động hóa."
   },
   {
     "q": "Trong hệ thống điện thông minh, dữ liệu được dùng để",
-    "options": ["điều khiển và tối ưu vận hành.", "trang trí giao diện.", "in tài liệu.", "thay thế con người hoàn toàn."],
+    "options": [
+      "điều khiển và tối ưu vận hành.",
+      "trang trí giao diện.",
+      "in tài liệu.",
+      "thay thế con người hoàn toàn."
+    ],
     "a": "điều khiển và tối ưu vận hành."
   },
   {
     "q": "Một khu công nghiệp muốn giảm sự cố điện, giải pháp phù hợp nhất là",
-    "options": ["bỏ hệ thống giám sát.", "tăng số lượng công nhân thủ công.", "áp dụng hệ thống giám sát và bảo trì thông minh.", "giảm kiểm tra thiết bị."],
+    "options": [
+      "bỏ hệ thống giám sát.",
+      "tăng số lượng công nhân thủ công.",
+      "áp dụng hệ thống giám sát và bảo trì thông minh.",
+      "giảm kiểm tra thiết bị."
+    ],
     "a": "áp dụng hệ thống giám sát và bảo trì thông minh."
   },
   {
     "q": "Khi thiết kế hệ thống điện cho đô thị thông minh, yếu tố quan trọng nhất là",
-    "options": ["màu sắc thiết bị.", "độ an toàn và khả năng mở rộng hệ thống.", "giá trị thẩm mỹ.", "số lượng dây điện."],
+    "options": [
+      "màu sắc thiết bị.",
+      "độ an toàn và khả năng mở rộng hệ thống.",
+      "giá trị thẩm mỹ.",
+      "số lượng dây điện."
+    ],
     "a": "độ an toàn và khả năng mở rộng hệ thống."
   },
   {
     "q": "Trong sản xuất thiết bị điện, tự động hóa giúp",
-    "options": ["tăng chất lượng sản phẩm.", "tăng sai sót.", "tăng số lượng sản phẩm, hạ giá thành.", "tăng số lượng, chất lượng sản phẩm, hạ giá thành."],
+    "options": [
+      "tăng chất lượng sản phẩm.",
+      "tăng sai sót.",
+      "tăng số lượng sản phẩm, hạ giá thành.",
+      "tăng số lượng, chất lượng sản phẩm, hạ giá thành."
+    ],
     "a": "tăng số lượng, chất lượng sản phẩm, hạ giá thành."
   },
   {
     "q": "Bạn An đã hoàn thành khoá đào tạo trình độ sơ cấp nghề điện. Theo vị trí việc làm phù hợp với trình độ của An là",
-    "options": ["thợ điện lắp đặt điện hoặc bảo dưỡng, sửa chữa điện.", "kĩ sư thi công điện.", "kĩ thuật viên vận hành hệ thống điện.", "kĩ sư thiết kế điện."],
+    "options": [
+      "thợ điện lắp đặt điện hoặc bảo dưỡng, sửa chữa điện.",
+      "kĩ sư thi công điện.",
+      "kĩ thuật viên vận hành hệ thống điện.",
+      "kĩ sư thiết kế điện."
+    ],
     "a": "thợ điện lắp đặt điện hoặc bảo dưỡng, sửa chữa điện."
   },
   {
     "q": "Định kì 6 tháng, kĩ thuật viên của một toà nhà kiểm tra, vệ sinh và siết lại các đầu nối trong tủ điện dù hệ thống vẫn đang hoạt động bình thường. Hoạt động này thuộc công việc",
-    "options": ["sửa chữa điện, nhằm phục hồi hệ thống điện sau khi có sự cố.", "bảo dưỡng điện, nhằm duy trì hệ thống điện hoạt động bình thường, tránh hỏng hóc.", "lắp đặt điện, nhằm kết nối đường dây và thiết bị điện theo hồ sơ thiết kế.", "thiết kế điện, nhằm lựa chọn vật liệu, thiết bị điện cho hệ thống điện."],
+    "options": [
+      "sửa chữa điện, nhằm phục hồi hệ thống điện sau khi có sự cố.",
+      "bảo dưỡng điện, nhằm duy trì hệ thống điện hoạt động bình thường, tránh hỏng hóc.",
+      "lắp đặt điện, nhằm kết nối đường dây và thiết bị điện theo hồ sơ thiết kế.",
+      "thiết kế điện, nhằm lựa chọn vật liệu, thiết bị điện cho hệ thống điện."
+    ],
     "a": "bảo dưỡng điện, nhằm duy trì hệ thống điện hoạt động bình thường, tránh hỏng hóc."
   },
   {
     "q": "Xu hướng phát triển nghề điện hiện nay là",
-    "options": ["giảm ứng dụng công nghệ.", "quay lại thủ công.", "tăng tự động hóa và số hóa.", "giảm an toàn lao động."],
+    "options": [
+      "giảm ứng dụng công nghệ.",
+      "quay lại thủ công.",
+      "tăng tự động hóa và số hóa.",
+      "giảm an toàn lao động."
+    ],
     "a": "tăng tự động hóa và số hóa."
   },
   {
@@ -341,7 +576,12 @@
   },
   {
     "q": "Trong hệ thống ba pha đối xứng, các pha có đặc điểm nào?",
-    "options": ["Cùng biên độ, cùng pha.", "Khác biên độ, cùng pha.", "Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°.", "Khác tần số."],
+    "options": [
+      "Cùng biên độ, cùng pha.",
+      "Khác biên độ, cùng pha.",
+      "Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°.",
+      "Khác tần số."
+    ],
     "a": "Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°."
   },
   {
@@ -366,7 +606,12 @@
   },
   {
     "q": "Trong mạch điện xoay chiều ba pha, tải có thể đấu nối theo kiểu",
-    "options": ["hình tròn.", "hình vuông.", "hình sao hoặc tam giác.", "hình chữ nhật."],
+    "options": [
+      "hình tròn.",
+      "hình vuông.",
+      "hình sao hoặc tam giác.",
+      "hình chữ nhật."
+    ],
     "a": "hình sao hoặc tam giác."
   },
   {
@@ -381,12 +626,22 @@
   },
   {
     "q": "Vì sao hệ thống điện ba pha được sử dụng phổ biến trong truyền tải điện?",
-    "options": ["Vì rẻ tiền.", "Vì dễ chế tạo.", "Vì hiệu suất cao và tiết kiệm dây dẫn.", "Vì không cần biến áp."],
+    "options": [
+      "Vì rẻ tiền.",
+      "Vì dễ chế tạo.",
+      "Vì hiệu suất cao và tiết kiệm dây dẫn.",
+      "Vì không cần biến áp."
+    ],
     "a": "Vì hiệu suất cao và tiết kiệm dây dẫn."
   },
   {
     "q": "Trong máy phát điện ba pha, vì sao các cuộn dây đặt lệch nhau 120°?",
-    "options": ["Để giảm kích thước máy.", "Để tạo ra dòng điện một chiều.", "Để tạo ba sức điện động lệch pha nhau.", "Để tăng điện trở."],
+    "options": [
+      "Để giảm kích thước máy.",
+      "Để tạo ra dòng điện một chiều.",
+      "Để tạo ba sức điện động lệch pha nhau.",
+      "Để tăng điện trở."
+    ],
     "a": "Để tạo ba sức điện động lệch pha nhau."
   },
   {
@@ -396,12 +651,22 @@
   },
   {
     "q": "Trong thực tế, động cơ điện ba pha được sử dụng vì",
-    "options": ["giá rẻ.", "hoạt động không cần điện.", "công suất lớn, vận hành ổn định.", "không cần bảo trì."],
+    "options": [
+      "giá rẻ.",
+      "hoạt động không cần điện.",
+      "công suất lớn, vận hành ổn định.",
+      "không cần bảo trì."
+    ],
     "a": "công suất lớn, vận hành ổn định."
   },
   {
     "q": "Một tải ba pha đối xứng nối hình sao có điện áp pha Up = 127 V, dòng điện pha Ip = 5A. Xác định dòng điện dây và điện áp dây của tải.",
-    "options": ["Id = 5 A; Ud = 220 V.", "Id = 8,66 A; Ud = 220 V.", "Id = 5 A; Ud = 380 V.", "Id = 8,66 A; Ud = 127 V."],
+    "options": [
+      "Id = 5 A; Ud = 220 V.",
+      "Id = 8,66 A; Ud = 220 V.",
+      "Id = 5 A; Ud = 380 V.",
+      "Id = 8,66 A; Ud = 127 V."
+    ],
     "a": "Id = 5 A; Ud = 220 V."
   },
   {
@@ -417,7 +682,12 @@
   },
   {
     "q": "Một tải ba pha đối xứng gồm 3 điện trở R = 15 Ω , nối hình tam giác, đấu vào nguồn điện ba pha có điện áp dây Ud = 380V. Dòng điện pha và dòng điện dây của tải là:",
-    "options": ["Ip = 25,33 A; Id = 43,9A.", "Ip =10 A; Id = 17,3A.", "Ip =19 A; Id = 19A.", "Ip =43,9 A; Id = 25,33A."],
+    "options": [
+      "Ip = 25,33 A; Id = 43,9A.",
+      "Ip =10 A; Id = 17,3A.",
+      "Ip =19 A; Id = 19A.",
+      "Ip =43,9 A; Id = 25,33A."
+    ],
     "a": "Ip = 25,33 A; Id = 43,9A."
   },
   {
@@ -427,7 +697,12 @@
   },
   {
     "q": "Trong hệ thống ba pha, ưu điểm quan trọng của nối hình sao có dây trung tính là",
-    "options": ["tăng điện áp.", "cân bằng tải.", "cung cấp điện cho tải một pha.", "giảm tần số."],
+    "options": [
+      "tăng điện áp.",
+      "cân bằng tải.",
+      "cung cấp điện cho tải một pha.",
+      "giảm tần số."
+    ],
     "a": "cung cấp điện cho tải một pha."
   },
   {
@@ -437,12 +712,22 @@
   },
   {
     "q": "Một xưởng sản xuất sử dụng động cơ ba pha thay vì một pha vì",
-    "options": ["tiết kiệm diện tích.", "giảm tiếng ồn.", "công suất lớn và ổn định hơn.", "không cần điện áp."],
+    "options": [
+      "tiết kiệm diện tích.",
+      "giảm tiếng ồn.",
+      "công suất lớn và ổn định hơn.",
+      "không cần điện áp."
+    ],
     "a": "công suất lớn và ổn định hơn."
   },
   {
     "q": "Một nhà máy cần truyền tải công suất lớn đi xa. Giải pháp tối ưu là",
-    "options": ["dùng điện một chiều.", "dùng điện ba pha và tăng điện áp truyền tải.", "dùng pin dự phòng.", "giảm điện áp truyền tải."],
+    "options": [
+      "dùng điện một chiều.",
+      "dùng điện ba pha và tăng điện áp truyền tải.",
+      "dùng pin dự phòng.",
+      "giảm điện áp truyền tải."
+    ],
     "a": "dùng điện ba pha và tăng điện áp truyền tải."
   },
   {
@@ -463,7 +748,12 @@
   },
   {
     "q": "Một khu công nghiệp dùng hệ thống ba pha cân bằng để",
-    "options": ["tăng hao phí điện.", "giảm hiệu suất.", "tối ưu truyền tải điện năng.", "giảm công suất thiết bị."],
+    "options": [
+      "tăng hao phí điện.",
+      "giảm hiệu suất.",
+      "tối ưu truyền tải điện năng.",
+      "giảm công suất thiết bị."
+    ],
     "a": "tối ưu truyền tải điện năng."
   },
   {
@@ -474,18 +764,2125 @@
   },
   {
     "q": "Trong lưới điện thông minh, việc giám sát pha giúp",
-    "options": ["tăng chi phí.", "phát hiện mất cân bằng tải.", "giảm điện áp.", "tăng tần số."],
+    "options": [
+      "tăng chi phí.",
+      "phát hiện mất cân bằng tải.",
+      "giảm điện áp.",
+      "tăng tần số."
+    ],
     "a": "phát hiện mất cân bằng tải."
   },
   {
     "q": "Đây là cách đấu nối nguồn và tải kiểu",
     "img": "exercises/007/images/CNB3-29.png",
-    "options": ["nối 4 dây song song.", "nối sao - sao.", "nối hình sao có dây trung tính.", "nối tam giác và tam giác."],
+    "options": [
+      "nối 4 dây song song.",
+      "nối sao - sao.",
+      "nối hình sao có dây trung tính.",
+      "nối tam giác và tam giác."
+    ],
     "a": "nối hình sao có dây trung tính."
   },
   {
     "q": "Một hệ thống điện ba pha cung cấp cho tải gồm: Một tải thuần trở ba pha R=50 Ω, mạch nối tam giác, nguồn điện có điện áp dây Ud = 380V. Biết rằng dòng điện dây của tải thuần trở được tính theo công thức mạch ba pha đối xứng và hệ thống hoạt động ổn định. Hãy cho biết dòng điện dây của hệ thống gần bằng giá trị nào sau đây?",
     "options": ["8,8 A.", "13,1 A.", "22,0 A.", "15,2 A."],
     "a": "13,1 A."
+  },
+  {
+    "q": "Hệ thống điện quốc gia gồm các thành phần chính nào?",
+    "options": [
+      "Nguồn điện, lưới điện, tải tiêu thụ.",
+      "Nhà máy điện, trường học, hộ gia đình.",
+      "Trạm bơm, đường ống, mạng nước.",
+      "Thiết bị điện dân dụng."
+    ],
+    "a": "Nguồn điện, lưới điện, tải tiêu thụ."
+  },
+  {
+    "q": "Nguồn điện trong hệ thống điện quốc gia có chức năng gì?",
+    "options": [
+      "Tiêu thụ điện năng.",
+      "Truyền tải điện.",
+      "Sản xuất và cung cấp điện năng.",
+      "Phân phối điện cho hộ dân."
+    ],
+    "a": "Sản xuất và cung cấp điện năng."
+  },
+  {
+    "q": "Lưới điện có vai trò chính là",
+    "options": [
+      "sản xuất điện năng.",
+      "truyền tải và phân phối điện năng.",
+      "tiêu thụ điện năng.",
+      "lưu trữ điện năng. ĐỀ CƯƠNG ÔN THI CUỐI KÌ 1 – CÔNG NGH 12 Trang 11 / 32"
+    ],
+    "a": "truyền tải và phân phối điện năng."
+  },
+  {
+    "q": "Tải tiêu thụ điện gồm:",
+    "options": [
+      "nhà máy điện.",
+      "đường dây truyền tải.",
+      "hộ gia đình, công nghiệp, thương mại.",
+      "trạm biến áp."
+    ],
+    "a": "hộ gia đình, công nghiệp, thương mại."
+  },
+  {
+    "q": "Điện áp nào thuộc lưới điện trung áp?",
+    "options": ["0,4 kV.", "6 kV – 22 kV.", "220 kV.", "500 kV."],
+    "a": "6 kV – 22 kV."
+  },
+  {
+    "q": "Điện áp 110 kV thuộc loại lưới điện nào?",
+    "options": ["Hạ áp.", "Trung áp.", "Cao áp.", "Siêu cao áp."],
+    "a": "Cao áp."
+  },
+  {
+    "q": "Trạm biến áp có chức năng chính là",
+    "options": [
+      "sản xuất điện.",
+      "biến đổi điện áp.",
+      "tiêu thụ điện.",
+      "lưu trữ điện."
+    ],
+    "a": "biến đổi điện áp."
+  },
+  {
+    "q": "Tải tiêu thụ điện gia đình thường sử dụng điện áp",
+    "options": ["0,4 kV.", "22 kV.", "110 kV.", "220 kV."],
+    "a": "0,4 kV."
+  },
+  {
+    "q": "Nhà máy điện thuộc thành phần nào của hệ thống điện?",
+    "options": [
+      "Lưới điện.",
+      "Tải tiêu thụ.",
+      "Nguồn điện.",
+      "Phân phối điện."
+    ],
+    "a": "Nguồn điện."
+  },
+  {
+    "q": "Thiết bị dùng để kết nối và nâng/hạ điện áp trong hệ thống là",
+    "options": [
+      "máy phát điện.",
+      "trạm biến áp.",
+      "bóng đèn.",
+      "động cơ điện."
+    ],
+    "a": "trạm biến áp."
+  },
+  {
+    "q": "Trong sơ đồ hệ thống điện quốc gia, trình tự đúng là:",
+    "options": [
+      "nguồn điện → tải tiêu thụ → lưới điện.",
+      "nguồn điện → lưới điện → tải tiêu thụ.",
+      "lưới điện → nguồn điện → tải tiêu thụ.",
+      "tải tiêu thụ → lưới điện → nguồn điện."
+    ],
+    "a": "nguồn điện → lưới điện → tải tiêu thụ."
+  },
+  {
+    "q": "Vì sao điện phải truyền ở điện áp cao?",
+    "options": [
+      "Giảm tổn thất điện năng trên đường dây.",
+      "Tăng tiêu thụ điện.",
+      "Giảm công suất nhà máy.",
+      "Làm tăng điện trở."
+    ],
+    "a": "Giảm tổn thất điện năng trên đường dây."
+  },
+  {
+    "q": "Trong thực tế, điện từ nhà máy điện trước khi đến hộ dân phải qua",
+    "options": [
+      "máy phát → tivi → bóng đèn.",
+      "trạm biến áp và lưới điện.",
+      "pin mặt trời.",
+      "động cơ điện."
+    ],
+    "a": "trạm biến áp và lưới điện."
+  },
+  {
+    "q": "Lưới điện phân phối có nhiệm vụ",
+    "options": [
+      "truyền điện từ nhà máy ra quốc tế.",
+      "sản xuất điện.",
+      "lưu trữ điện năng.",
+      "đưa điện đến người tiêu dùng."
+    ],
+    "a": "đưa điện đến người tiêu dùng."
+  },
+  {
+    "q": "Sự khác nhau chính giữa truyền tải và phân phối điện là",
+    "options": [
+      "công suất nhà máy.",
+      "màu dây điện.",
+      "cấp điện áp và phạm vi cung cấp.",
+      "loại bóng đèn."
+    ],
+    "a": "cấp điện áp và phạm vi cung cấp."
+  },
+  {
+    "q": "Một khu công nghiệp sử dụng điện 22 kV. Điều này cho thấy khu vực thuộc",
+    "options": [
+      "lưới điện hạ áp.",
+      "lưới điện trung áp.",
+      "lưới điện dân dụng 0,4 kV.",
+      "thiết bị điện tử."
+    ],
+    "a": "lưới điện trung áp."
+  },
+  {
+    "q": "Trạm biến áp 110/22 kV có nhiệm vụ",
+    "options": [
+      "giảm điện áp từ 110 xuống 22 kV.",
+      "tăng điện áp từ 22 lên 110 kV.",
+      "tạo ra điện năng.",
+      "tiêu thụ điện năng."
+    ],
+    "a": "giảm điện áp từ 110 xuống 22 kV."
+  },
+  {
+    "q": "Trong hệ thống điện, nếu không có lưới điện thì",
+    "options": [
+      "điện vẫn truyền ổn định.",
+      "điện không thể truyền đến nơi tiêu thụ.",
+      "nhà máy điện dừng hoạt động.",
+      "điện tự lưu trữ."
+    ],
+    "a": "điện không thể truyền đến nơi tiêu thụ."
+  },
+  {
+    "q": "Việc sử dụng điện 0,4 kV trong gia đình nhằm",
+    "options": [
+      "tăng tổn thất điện.",
+      "tăng điện áp truyền tải.",
+      "đảm bảo an toàn cho người dùng.",
+      "thay thế trạm biến áp."
+    ],
+    "a": "đảm bảo an toàn cho người dùng."
+  },
+  {
+    "q": "Trong thực tế, trung tâm điều độ hệ thống điện có vai trò",
+    "options": [
+      "sản xuất điện.",
+      "tiêu thụ điện.",
+      "sửa bóng đèn.",
+      "điều phối, vận hành hệ thống điện quốc gia. VẬN DỤNG"
+    ],
+    "a": "điều phối, vận hành hệ thống điện quốc gia. VẬN DỤNG"
+  },
+  {
+    "q": "Một khu đô thị mới cần cấp điện ổn định, giải pháp phù hợp là",
+    "options": [
+      "chỉ dùng pin mặt trời cá nhân.",
+      "kết nối vào lưới điện phân phối.",
+      "ngắt hệ thống điện quốc gia.",
+      "dùng máy phát nhỏ lẻ."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Khi truyền tải điện đi xa, người ta tăng điện áp nhằm",
+    "options": [
+      "giảm dòng điện.",
+      "tăng tổn thất.",
+      "tăng nhiệt dây dẫn.",
+      "giảm hiệu suất."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Một nhà máy điệm muốn giảm chi phí truyền tải điện nên",
+    "options": [
+      "giảm điện áp truyền tải.",
+      "ngắt hệ thống.",
+      "tăng điện áp truyền tải.",
+      "dùng điện pin."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Trong gia đình, thiết bị nào thuộc tải tiêu thụ?",
+    "options": [
+      "Bóng đèn.",
+      "Trạm biến áp.",
+      "Đường dây 110 kV.",
+      "Nhà máy điện."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Một quốc gia muốn tối ưu hệ thống điện, giải pháp quan trọng nhất là",
+    "options": [
+      "tăng số bóng đèn.",
+      "phát triển đồng bộ nguồn – lưới – tải.",
+      "giảm nhà máy điện.",
+      "bỏ trạm biến áp."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Một khu vực miền núi xa trung tâm gặp tình trạng điện yếu do đường dây dài. Giải pháp kỹ thuật hợp lí là",
+    "options": [
+      "giảm điện áp truyền tải.",
+      "bỏ điện lưới.",
+      "chỉ dùng điện pin.",
+      "tăng điện áp truyền tải và dùng trạm biến áp trung gian."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Khi điện áp từ 220 kV giảm xuống 22 kV, thiết bị thực hiện là",
+    "options": [
+      "máy phát điện.",
+      "trạm biến áp hạ áp.",
+      "bóng đèn.",
+      "động cơ."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Việc phân bố điện năng hợp lí trong hệ thống điện giúp",
+    "options": [
+      "tăng mất mát điện.",
+      "giảm sản xuất.",
+      "ngắt điện.",
+      "đảm bảo ổn định hệ thống."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Nếu phụ tải tăng đột ngột, hệ thống điện cần",
+    "options": [
+      "điều độ và cân bằng nguồn điện.",
+      "tắt toàn bộ hệ thống.",
+      "giảm điện áp về 0.",
+      "bỏ lưới điện."
+    ],
+    "a": ""
+  },
+  {
+    "q": "Vai trò quan trọng nhất của hệ thống điện quốc gia là",
+    "options": [
+      "cung cấp điện ổn định cho sản xuất và đời sống.",
+      "chỉ phục vụ nhà máy điện.",
+      "lưu trữ điện năng.",
+      "tạo ra ánh sáng"
+    ],
+    "a": ""
+  },
+  {
+    "q": "Trong sơ đồ hệ thống điện quốc gia, trình tự đúng là:",
+    "img": "exercises/007/images/C118.png",
+    "options": [
+      "nguồn điện → tải tiêu thụ → lưới điện.",
+      "nguồn điện → lưới điện → tải tiêu thụ.",
+      "lưới điện → nguồn điện → tải tiêu thụ.",
+      "tải tiêu thụ → lưới điện → nguồn điện."
+    ],
+    "a": "nguồn điện → lưới điện → tải tiêu thụ."
+  },
+  {
+    "q": "Vì sao điện phải truyền ở điện áp cao?",
+    "options": [
+      "Giảm tổn thất điện năng trên đường dây.",
+      "Tăng tiêu thụ điện.",
+      "Giảm công suất nhà máy.",
+      "Làm tăng điện trở."
+    ],
+    "a": "Giảm tổn thất điện năng trên đường dây."
+  },
+  {
+    "q": "Trong thực tế, điện từ nhà máy điện trước khi đến hộ dân phải qua",
+    "options": [
+      "máy phát → tivi → bóng đèn.",
+      "trạm biến áp và lưới điện.",
+      "pin mặt trời.",
+      "động cơ điện."
+    ],
+    "a": "trạm biến áp và lưới điện."
+  },
+  {
+    "q": "Lưới điện phân phối có nhiệm vụ",
+    "options": [
+      "truyền điện từ nhà máy ra quốc tế.",
+      "sản xuất điện.",
+      "lưu trữ điện năng.",
+      "đưa điện đến người tiêu dùng."
+    ],
+    "a": "đưa điện đến người tiêu dùng."
+  },
+  {
+    "q": "Sự khác nhau chính giữa truyền tải và phân phối điện là",
+    "options": [
+      "công suất nhà máy.",
+      "màu dây điện.",
+      "cấp điện áp và phạm vi cung cấp.",
+      "loại bóng đèn."
+    ],
+    "a": "cấp điện áp và phạm vi cung cấp."
+  },
+  {
+    "q": "Một khu công nghiệp sử dụng điện 22 kV. Điều này cho thấy khu vực thuộc",
+    "options": [
+      "lưới điện hạ áp.",
+      "lưới điện trung áp.",
+      "lưới điện dân dụng 0,4 kV.",
+      "thiết bị điện tử."
+    ],
+    "a": "lưới điện trung áp."
+  },
+  {
+    "q": "Trạm biến áp 110/22 kV có nhiệm vụ",
+    "options": [
+      "giảm điện áp từ 110 xuống 22 kV.",
+      "tăng điện áp từ 22 lên 110 kV.",
+      "tạo ra điện năng.",
+      "tiêu thụ điện năng."
+    ],
+    "a": "giảm điện áp từ 110 xuống 22 kV."
+  },
+  {
+    "q": "Trong hệ thống điện, nếu không có lưới điện thì",
+    "options": [
+      "điện vẫn truyền ổn định.",
+      "điện không thể truyền đến nơi tiêu thụ.",
+      "nhà máy điện dừng hoạt động.",
+      "điện tự lưu trữ."
+    ],
+    "a": "điện không thể truyền đến nơi tiêu thụ."
+  },
+  {
+    "q": "Việc sử dụng điện 0,4 kV trong gia đình nhằm",
+    "options": [
+      "tăng tổn thất điện.",
+      "tăng điện áp truyền tải.",
+      "đảm bảo an toàn cho người dùng.",
+      "thay thế trạm biến áp."
+    ],
+    "a": "đảm bảo an toàn cho người dùng."
+  },
+  {
+    "q": "Trong thực tế, trung tâm điều độ hệ thống điện có vai trò",
+    "options": [
+      "sản xuất điện.",
+      "tiêu thụ điện.",
+      "sửa bóng đèn.",
+      "điều phối, vận hành hệ thống điện quốc gia. VẬN DỤNG"
+    ],
+    "a": "điều phối, vận hành hệ thống điện quốc gia. VẬN DỤNG"
+  },
+  {
+    "q": "Một khu đô thị mới cần cấp điện ổn định, giải pháp phù hợp là",
+    "options": [
+      "chỉ dùng pin mặt trời cá nhân.",
+      "kết nối vào lưới điện phân phối.",
+      "ngắt hệ thống điện quốc gia.",
+      "dùng máy phát nhỏ lẻ."
+    ],
+    "a": "kết nối vào lưới điện phân phối."
+  },
+  {
+    "q": "Khi truyền tải điện đi xa, người ta tăng điện áp nhằm",
+    "options": [
+      "giảm dòng điện.",
+      "tăng tổn thất.",
+      "tăng nhiệt dây dẫn.",
+      "giảm hiệu suất."
+    ],
+    "a": "giảm dòng điện."
+  },
+  {
+    "q": "Một nhà máy điệm muốn giảm chi phí truyền tải điện nên",
+    "options": [
+      "giảm điện áp truyền tải.",
+      "ngắt hệ thống.",
+      "tăng điện áp truyền tải.",
+      "dùng điện pin."
+    ],
+    "a": "tăng điện áp truyền tải."
+  },
+  {
+    "q": "Trong gia đình, thiết bị nào thuộc tải tiêu thụ?",
+    "options": [
+      "Bóng đèn.",
+      "Trạm biến áp.",
+      "Đường dây 110 kV.",
+      "Nhà máy điện."
+    ],
+    "a": "Bóng đèn."
+  },
+  {
+    "q": "Một quốc gia muốn tối ưu hệ thống điện, giải pháp quan trọng nhất là",
+    "options": [
+      "tăng số bóng đèn.",
+      "phát triển đồng bộ nguồn – lưới – tải.",
+      "giảm nhà máy điện.",
+      "bỏ trạm biến áp."
+    ],
+    "a": "phát triển đồng bộ nguồn – lưới – tải."
+  },
+  {
+    "q": "Một khu vực miền núi xa trung tâm gặp tình trạng điện yếu do đường dây dài. Giải pháp kỹ thuật hợp lí là",
+    "options": [
+      "giảm điện áp truyền tải.",
+      "bỏ điện lưới.",
+      "chỉ dùng điện pin.",
+      "tăng điện áp truyền tải và dùng trạm biến áp trung gian."
+    ],
+    "a": "tăng điện áp truyền tải và dùng trạm biến áp trung gian."
+  },
+  {
+    "q": "Khi điện áp từ 220 kV giảm xuống 22 kV, thiết bị thực hiện là",
+    "options": [
+      "máy phát điện.",
+      "trạm biến áp hạ áp.",
+      "bóng đèn.",
+      "động cơ."
+    ],
+    "a": "trạm biến áp hạ áp."
+  },
+  {
+    "q": "Việc phân bố điện năng hợp lí trong hệ thống điện giúp",
+    "options": [
+      "tăng mất mát điện.",
+      "giảm sản xuất.",
+      "ngắt điện.",
+      "đảm bảo ổn định hệ thống."
+    ],
+    "a": "đảm bảo ổn định hệ thống."
+  },
+  {
+    "q": "Nếu phụ tải tăng đột ngột, hệ thống điện cần",
+    "options": [
+      "điều độ và cân bằng nguồn điện.",
+      "tắt toàn bộ hệ thống.",
+      "giảm điện áp về 0.",
+      "bỏ lưới điện."
+    ],
+    "a": "điều độ và cân bằng nguồn điện."
+  },
+  {
+    "q": "Vai trò quan trọng nhất của hệ thống điện quốc gia là",
+    "options": [
+      "cung cấp điện ổn định cho sản xuất và đời sống.",
+      "chỉ phục vụ nhà máy điện.",
+      "lưu trữ điện năng.",
+      "tạo ra ánh sáng"
+    ],
+    "a": "cung cấp điện ổn định cho sản xuất và đời sống."
+  },
+  {
+    "q": "Sản xuất điện năng là quá trình",
+    "options": [
+      "biến đổi điện năng thành cơ năng.",
+      "biến đổi các dạng năng lượng khác thành điện năng.",
+      "truyền tải điện năng đi xa.",
+      "lưu trữ điện năng trong pin."
+    ],
+    "a": "biến đổi điện năng thành cơ năng."
+  },
+  {
+    "q": "Thiết bị chính tạo ra điện năng trong nhà máy điện là",
+    "options": ["máy biến áp.", "động cơ điện.", "máy phát điện.", "tụ điện."],
+    "a": "máy phát điện."
+  },
+  {
+    "q": "Nguồn năng lượng nào sau đây là tái tạo?",
+    "options": ["Than đá.", "Dầu mỏ.", "Khí tự nhiên.", "Năng lượng gió."],
+    "a": "Năng lượng gió."
+  },
+  {
+    "q": "Nhà máy thủy điện sử dụng năng lượng của",
+    "options": [
+      "nhiệt độ nước.",
+      "áp suất không khí.",
+      "thế năng của nước.",
+      "hóa năng của nước."
+    ],
+    "a": "thế năng của nước."
+  },
+  {
+    "q": "Nhà máy nhiệt điện chủ yếu sử dụng",
+    "options": [
+      "gió.",
+      "nhiên liệu hóa thạch.",
+      "ánh sáng mặt trời.",
+      "nước biển."
+    ],
+    "a": "nhiên liệu hóa thạch."
+  },
+  {
+    "q": "Điện hạt nhân được tạo ra từ",
+    "options": [
+      "phản ứng hóa học.",
+      "phản ứng phân hạch.",
+      "phản ứng cháy.",
+      "phản ứng bay hơi."
+    ],
+    "a": "phản ứng phân hạch."
+  },
+  {
+    "q": "Điện gió hoạt động dựa trên việc",
+    "options": [
+      "gió làm quay turbine.",
+      "nước làm quay rotor.",
+      "nhiệt làm quay trục.",
+      "áp suất khí nén."
+    ],
+    "a": "gió làm quay turbine."
+  },
+  {
+    "q": "Điện mặt trời được tạo ra nhờ",
+    "options": [
+      "hiệu ứng nhiệt.",
+      "hiệu ứng từ trường.",
+      "hiệu ứng quang điện.",
+      "hiệu ứng cơ học."
+    ],
+    "a": "hiệu ứng quang điện."
+  },
+  {
+    "q": "Trong hệ thống điện, máy biến áp có chức năng",
+    "options": [
+      "tạo điện năng.",
+      "tăng giảm điện áp.",
+      "lưu trữ điện năng.",
+      "phát điện."
+    ],
+    "a": "tăng giảm điện áp."
+  },
+  {
+    "q": "Điện năng được truyền tải chủ yếu dưới dạng",
+    "options": ["cơ năng.", "nhiệt năng.", "điện xoay chiều.", "hóa năng."],
+    "a": "điện xoay chiều."
+  },
+  {
+    "q": "Trong thủy điện, vai trò của turbine là",
+    "options": [
+      "tạo nước áp lực cao.",
+      "biến cơ năng nước thành cơ năng quay.",
+      "biến điện năng thành cơ năng.",
+      "tăng điện áp."
+    ],
+    "a": "biến cơ năng nước thành cơ năng quay."
+  },
+  {
+    "q": "Ưu điểm lớn nhất của điện gió là",
+    "options": [
+      "công suất ổn định.",
+      "không phụ thuộc môi trường.",
+      "không phát thải khí nhà kính.",
+      "chi phí đầu tư thấp."
+    ],
+    "a": "không phát thải khí nhà kính."
+  },
+  {
+    "q": "Điện mặt trời thường không ổn định vì",
+    "options": [
+      "Thiếu thiết bị.",
+      "Phụ thuộc ánh sáng mặt trời.",
+      "Thiếu nước làm mát.",
+      "Thiếu nhiên liệu."
+    ],
+    "a": "Phụ thuộc ánh sáng mặt trời."
+  },
+  {
+    "q": "Nhiệt điện gây ô nhiễm chủ yếu do",
+    "options": [
+      "dùng nước.",
+      "phát thải khí đốt nhiên liệu hóa thạch.",
+      "không có turbine.",
+      "không có máy phát điện."
+    ],
+    "a": "phát thải khí đốt nhiên liệu hóa thạch."
+  },
+  {
+    "q": "Trong điện hạt nhân, năng lượng được sinh ra từ",
+    "options": ["phân hạch hạt nhân.", "đốt than.", "gió.", "ánh sáng."],
+    "a": "phân hạch hạt nhân."
+  },
+  {
+    "q": "Nhà máy thủy điện chuyển hóa năng lượng theo chuỗi đúng là",
+    "img": "exercises/007/images/C154.png",
+    "options": [
+      "điện năng → cơ năng → thế năng.",
+      "thế năng nước → cơ năng → điện năng.",
+      "hóa năng → điện năng → cơ năng.",
+      "nhiệt năng → điện năng → cơ năng."
+    ],
+    "a": "thế năng nước → cơ năng → điện năng."
+  },
+  {
+    "q": "Điện gió thường không ổn định vì",
+    "options": [
+      "gió thay đổi theo thời gian.",
+      "thiếu pin.",
+      "thiếu nước.",
+      "thiếu nhiên liệu."
+    ],
+    "a": "gió thay đổi theo thời gian."
+  },
+  {
+    "q": "Để giảm lượng khí thải gây ô nhiễm môi trường và đa dạng hóa nguồn cung điện năng, hệ thống điện quốc gia ngày càng tăng cường sử dụng các nguồn năng lượng tái tạo. Trong các loại nhà máy điện dưới đây, loại nào không sử dụng nhiên liệu hóa thạch để phát điện?",
+    "options": [
+      "Nhà máy nhiệt điện than.",
+      "Nhà máy nhiệt điện khí.",
+      "Nhà máy điện gió.",
+      "Nhà máy nhiệt điện dầu."
+    ],
+    "a": "Nhà máy điện gió."
+  },
+  {
+    "q": "Điện mặt trời cần biến đổi DC sang AC vì",
+    "options": [
+      "để tăng công suất.",
+      "để hòa lưới điện.",
+      "để giảm nhiệt.",
+      "để tạo pin."
+    ],
+    "a": "để hòa lưới điện."
+  },
+  {
+    "q": "Điện hạt nhân có ưu điểm là",
+    "options": [
+      "không cần nhiên liệu.",
+      "công suất lớn, ổn định.",
+      "không cần nhà máy.",
+      "không cần turbine."
+    ],
+    "a": "công suất lớn, ổn định."
+  },
+  {
+    "q": "Một khu vực ven biển có gió mạnh quanh năm, giải pháp phù hợp nhất là",
+    "options": ["nhiệt điện.", "thủy điện.", "điện gió.", "điện hạt nhân."],
+    "a": "điện gió."
+  },
+  {
+    "q": "Gia đình muốn tiết kiệm điện và tận dụng mái nhà, nên dùng",
+    "options": ["điện gió.", "điện mặt trời.", "nhiệt điện.", "thủy điện"],
+    "a": "điện mặt trời."
+  },
+  {
+    "q": "Nhà máy cần hoạt động ổn định 24/24 nên ưu tiên",
+    "options": ["điện mặt trời.", "điện gió.", "nhiệt điện.", "pin mặt trời."],
+    "a": "nhiệt điện."
+  },
+  {
+    "q": "Một khu vực miền núi có sông lớn, giải pháp phù hợp là",
+    "options": ["điện gió.", "thủy điện.", "điện mặt trời.", "nhiệt điện dầu."],
+    "a": "thủy điện."
+  },
+  {
+    "q": "Một quốc gia muốn giảm phát thải CO₂ nhưng vẫn đảm bảo điện nền ổn định, giải pháp tối ưu là",
+    "options": [
+      "chỉ dùng điện gió.",
+      "chỉ dùng điện mặt trời.",
+      "kết hợp điện hạt nhân và năng lượng tái tạo.",
+      "chỉ dùng pin lưu trữ."
+    ],
+    "a": "kết hợp điện hạt nhân và năng lượng tái tạo."
+  },
+  {
+    "q": "Một hệ thống điện mặt trời ở vùng núi thường xuyên mất nắng cần giải pháp phù hợp nhất là",
+    "options": [
+      "tăng số lượng pin mặt trời.",
+      "bỏ hệ thống lưu trữ.",
+      "kết hợp pin lưu trữ năng lượng.",
+      "giảm công suất inverter."
+    ],
+    "a": "kết hợp pin lưu trữ năng lượng."
+  },
+  {
+    "q": "Một nhà máy muốn giảm chi phí nhiên liệu lâu dài nên chọn",
+    "options": [
+      "nhiệt điện than.",
+      "điện mặt trời.",
+      "diesel.",
+      "khí hóa lỏng."
+    ],
+    "a": "điện mặt trời."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện gió, yếu tố quan trọng nhất là",
+    "options": [
+      "màu turbine.",
+      "tốc độ gió trung bình.",
+      "chiều cao nhà dân.",
+      "độ ẩm đất."
+    ],
+    "a": "tốc độ gió trung bình."
+  },
+  {
+    "q": "Điện hạt nhân ít được triển khai rộng vì",
+    "options": [
+      "không tạo điện.",
+      "nguy cơ phóng xạ cao.",
+      "không cần công nghệ.",
+      "công suất thấp."
+    ],
+    "a": "nguy cơ phóng xạ cao."
+  },
+  {
+    "q": "Một hệ thống điện tái tạo muốn ổn định cung cấp điện cần",
+    "options": [
+      "giảm thiết bị.",
+      "không dùng pin.",
+      "hệ thống lưu trữ năng lượng.",
+      "giảm công suất phát."
+    ],
+    "a": "hệ thống lưu trữ năng lượng."
+  },
+  {
+    "q": "Mạng điện sản xuất quy mô nhỏ lấy điện từ",
+    "options": [
+      "lưới điện phân phối để cung cấp cho tải.",
+      "lưới điện truyền tải để cung cấp cho tải.",
+      "lưới điện tăng áp để cung cấp cho tải.",
+      "lưới điện hạ áp để cung cấp cho tải."
+    ],
+    "a": "lưới điện phân phối để cung cấp cho tải."
+  },
+  {
+    "q": "Điện áp sử dụng phổ biến trong mạng điện sản xuất quy mô nhỏ là",
+    "options": ["110V.", "220V một pha.", "380/220V ba pha.", "500kV."],
+    "a": "380/220V ba pha."
+  },
+  {
+    "q": "Thiết bị có nhiệm vụ phân phối điện đến các tủ nhánh là",
+    "options": [
+      "tủ điện động lực.",
+      "tủ điện phân phối tổng.",
+      "máy biến áp.",
+      "đèn chiếu sáng."
+    ],
+    "a": "tủ điện phân phối tổng."
+  },
+  {
+    "q": "Thành phần không thuộc mạng điện sản xuất quy mô nhỏ là",
+    "options": [
+      "tủ phân phối nhánh.",
+      "tủ động lực.",
+      "ắc quy xe điện.",
+      "tủ chiếu sáng."
+    ],
+    "a": "ắc quy xe điện."
+  },
+  {
+    "q": "Dây cáp điện trong mạng điện có chức năng",
+    "options": [
+      "tăng điện áp.",
+      "đo công suất.",
+      "truyền tải điện năng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "truyền tải điện năng."
+  },
+  {
+    "q": "Tủ điện chiếu sáng dùng để",
+    "options": [
+      "cấp điện cho hệ thống chiếu sáng.",
+      "cấp điện cho máy CNC.",
+      "biến đổi cơ năng.",
+      "tăng công suất máy phát."
+    ],
+    "a": "cấp điện cho hệ thống chiếu sáng."
+  },
+  {
+    "q": "Tủ điện động lực cấp điện trực tiếp cho",
+    "options": [
+      "hệ thống chiếu sáng.",
+      "máy móc sản xuất.",
+      "đường dây cao thế.",
+      "trạm biến áp."
+    ],
+    "a": "máy móc sản xuất."
+  },
+  {
+    "q": "Trạm biến áp trong mạng điện có nhiệm vụ",
+    "options": [
+      "tăng áp lên 110 kV.",
+      "hạ áp xuống 380/220 V.",
+      "tạo điện từ ánh sáng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "hạ áp xuống 380/220 V."
+  },
+  {
+    "q": "Mạng điện sản xuất quy mô nhỏ thường có đặc điểm",
+    "options": [
+      "tải phân bố tập trung.",
+      "không có thiết bị bảo vệ.",
+      "dùng điện cao áp trực tiếp.",
+      "không cần dây dẫn."
+    ],
+    "a": "tải phân bố tập trung."
+  },
+  {
+    "q": "Tủ điện phân phối nhánh cấp điện cho",
+    "options": [
+      "máy biến áp.",
+      "khu vực sản xuất.",
+      "đường dây truyền tải.",
+      "nhà máy điện."
+    ],
+    "a": "khu vực sản xuất."
+  },
+  {
+    "q": "Trong xưởng sản xuất, việc dùng tủ phân phối tổng giúp",
+    "options": [
+      "lưu trữ điện năng.",
+      "tăng điện áp hệ thống.",
+      "phân phối điện an toàn đến các nhánh.",
+      "biến đổi cơ năng."
+    ],
+    "a": "phân phối điện an toàn đến các nhánh."
+  },
+  {
+    "q": "Cho các thiết bị sau trong xưởng sản xuất: máy hạ áp, máy CNC, tủ điện phân phối nhánh, máy khoan bàn, tủ điện động lực, máy hàn, đèn LED. Nhóm thiết bị nào sau đây đều là tải tiêu thụ điện của mạng điện sản xuất quy mô nhỏ?",
+    "options": [
+      "Máy hạ áp, máy CNC, máy khoan bàn, đèn LED.",
+      "Máy CNC, máy khoan bàn, máy hàn, đèn LED.",
+      "Tủ điện phân phối nhánh, máy hàn, tủ điện động lực, đèn LED.",
+      "Máy hạ áp, tủ điện động lực, máy CNC, máy hàn."
+    ],
+    "a": "Máy CNC, máy khoan bàn, máy hàn, đèn LED."
+  },
+  {
+    "q": "Một cơ sở sản xuất có 3 phân xưởng được cấp điện theo sơ đồ cấu trúc chung của mạng điện sản xuất quy mô nhỏ. Khi cần bảo trì hệ thống máy sản xuất tại phân xưởng 2 nhưng vẫn giữ nguyên chiếu sáng cho phân xưởng 2 và hoạt động của các phân xưởng còn lại, người vận hành cần ngắt thiết bị đóng - cắt tại",
+    "options": [
+      "tủ điện phân phối tổng.",
+      "tủ điện phân phối nhánh 2.",
+      "tủ điện động lực phân xưởng 2.",
+      "tủ điện chiếu sáng phân xưởng 2"
+    ],
+    "a": "tủ điện động lực phân xưởng 2."
+  },
+  {
+    "q": "Hệ thống dây cáp điện được bố trí nhằm",
+    "options": [
+      "điều khiển tự động.",
+      "kết nối các thiết bị điện.",
+      "tăng điện áp.",
+      "tạo điện năng."
+    ],
+    "a": "kết nối các thiết bị điện."
+  },
+  {
+    "q": "Trong nhà xưởng, nếu tủ động lực quá tải, hiện tượng có thể xảy ra là",
+    "options": [
+      "tăng hiệu suất.",
+      "cháy thiết bị.",
+      "giảm điện áp cục bộ.",
+      "tăng ánh sáng."
+    ],
+    "a": "cháy thiết bị."
+  },
+  {
+    "q": "Thông qua quan sát sơ đồ mạng điện sản xuất quy mô nhỏ, đã cho ta thấy được",
+    "img": "exercises/007/images/C184.png",
+    "options": [
+      "cấu trúc phân cấp từ trạm biến áp đến tải.",
+      "các thiết bị nối song song ngẫu nhiên.",
+      "không có tủ phân phối.",
+      "không cần dây dẫn."
+    ],
+    "a": "cấu trúc phân cấp từ trạm biến áp đến tải."
+  },
+  {
+    "q": "Tại sao cần tủ phân phối nhánh?",
+    "options": [
+      "tăng điện áp.",
+      "phân phối điện đến từng khu vực.",
+      "lưu trữ điện.",
+      "phát điện."
+    ],
+    "a": "phân phối điện đến từng khu vực."
+  },
+  {
+    "q": "Trong thực tế vận hành mạng điện sản xuất quy mô nhỏ, quy trình đóng điện cho xưởng sản xuất được thực hiện lần lượt theo thứ tự đúng nào sau đây?",
+    "options": [
+      "Tủ điện phân phối tổng → Tủ điện phân phối nhánh → Tủ điện động lực và tủ điện chiếu sáng.",
+      "Tủ điện động lực và tủ điện chiếu sáng → Tủ điện phân phối nhánh → Tủ điện phân phối tổng.",
+      "Tủ điện phân phối nhánh → Tủ điện phân phối tổng → Tủ điện động lực và tủ điện chiếu sáng.",
+      "Tủ điện phân phối tổng → Tủ điện động lực và tủ điện chiếu sáng → Tủ điện phân phối nhánh."
+    ],
+    "a": "Tủ điện phân phối tổng → Tủ điện phân phối nhánh → Tủ điện động lực và tủ điện chiếu sáng."
+  },
+  {
+    "q": "Việc phân chia tủ điện giúp",
+    "options": [
+      "giảm độ an toàn.",
+      "tăng nguy cơ sự cố.",
+      "quản lý tải hiệu quả hơn.",
+      "loại bỏ dây dẫn."
+    ],
+    "a": "quản lý tải hiệu quả hơn."
+  },
+  {
+    "q": "Nếu xưởng chỉ có một tủ điện duy nhất, điều gì dễ xảy ra?",
+    "options": [
+      "phân tải tốt hơn.",
+      "dễ quá tải toàn hệ thống.",
+      "tiết kiệm điện năng.",
+      "tăng độ ổn định."
+    ],
+    "a": "dễ quá tải toàn hệ thống."
+  },
+  {
+    "q": "Một xưởng may thường xuyên quá tải cục bộ. Giải pháp hợp lý là",
+    "options": [
+      "bỏ tủ phân phối.",
+      "gộp toàn bộ tải vào một nhánh.",
+      "phân chia thêm tủ phân phối nhánh.",
+      "giảm dây dẫn."
+    ],
+    "a": "phân chia thêm tủ phân phối nhánh."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện cho xưởng mới, ưu tiên đầu tiên là",
+    "options": [
+      "trang trí thiết bị.",
+      "bố trí cấp điện hợp lý theo phân cấp.",
+      "giảm số lượng dây dẫn.",
+      "tăng ánh sáng."
+    ],
+    "a": "bố trí cấp điện hợp lý theo phân cấp."
+  },
+  {
+    "q": "Nếu dây cáp điện quá nhỏ so với tải, hiện tượng xảy ra",
+    "options": [
+      "giảm nhiệt độ.",
+      "an toàn hơn.",
+      "quá nhiệt, dễ cháy.",
+      "tăng điện áp."
+    ],
+    "a": "quá nhiệt, dễ cháy."
+  },
+  {
+    "q": "Một nhà xưởng muốn mở rộng thêm máy CNC công suất lớn. Giải pháp tối ưu là",
+    "options": [
+      "không thay đổi hệ thống.",
+      "dùng chung tủ chiếu sáng.",
+      "nâng cấp tủ động lực và phân nhánh riêng.",
+      "bỏ tủ phân phối tổng."
+    ],
+    "a": "nâng cấp tủ động lực và phân nhánh riêng."
+  },
+  {
+    "q": "Trong thực tế, việc tách hệ thống chiếu sáng và động lực giúp",
+    "options": [
+      "tăng rủi ro.",
+      "giảm độ ổn định.",
+      "dễ quản lý và an toàn hơn.",
+      "loại bỏ bảo vệ."
+    ],
+    "a": "dễ quản lý và an toàn hơn."
+  },
+  {
+    "q": "Một xưởng có nhiều khu vực sản xuất nên",
+    "options": [
+      "dùng một tủ duy nhất.",
+      "bố trí nhiều tủ phân phối nhánh.",
+      "bỏ dây cáp.",
+      "giảm tải máy móc."
+    ],
+    "a": "bố trí nhiều tủ phân phối nhánh."
+  },
+  {
+    "q": "Nếu tủ động lực đặt quá xa máy móc, hậu quả là",
+    "options": [
+      "giảm tổn thất.",
+      "tăng sụt áp.",
+      "tăng hiệu suất.",
+      "không ảnh hưởng."
+    ],
+    "a": "tăng sụt áp."
+  },
+  {
+    "q": "Một kỹ sư thiết kế hệ thống điện cho xưởng thông minh, yêu cầu ưu tiên",
+    "options": [
+      "bố trí phân cấp tủ điện hợp lý.",
+      "dùng một đường dây duy nhất.",
+      "không cần bảo vệ.",
+      "loại bỏ tủ phân phối nhánh."
+    ],
+    "a": "bố trí phân cấp tủ điện hợp lý."
+  },
+  {
+    "q": "Trong thực tế, việc bảo vệ ngắn mạch chủ yếu nằm ở",
+    "options": [
+      "tủ phân phối tổng.",
+      "đèn chiếu sáng.",
+      "máy CNC.",
+      "quạt công nghiệp."
+    ],
+    "a": "tủ phân phối tổng."
+  },
+  {
+    "q": "Xu hướng hiện đại trong mạng điện xưởng là",
+    "options": [
+      "tăng tự động hóa và phân phối thông minh.",
+      "giảm tủ điện.",
+      "không dùng dây dẫn.",
+      "dùng điện trực tiếp cao áp"
+    ],
+    "a": "tăng tự động hóa và phân phối thông minh."
+  },
+  {
+    "q": "Mạng điện hạ áp trong sinh hoạt ở Việt Nam thường có điện áp định mức là",
+    "options": ["110 V.", "220 V.", "3800 V.", "35 kV."],
+    "a": "220 V."
+  },
+  {
+    "q": "Tần số điện lưới sinh hoạt tại Việt Nam là",
+    "options": ["60 Hz.", "25 Hz.", "50 Hz.", "100 Hz."],
+    "a": "50 Hz."
+  },
+  {
+    "q": "Mạng điện hạ áp sinh hoạt thuộc",
+    "options": [
+      "lưới điện truyền tải.",
+      "lưới điện cao áp.",
+      "lưới điện siêu cao áp.",
+      "lưới điện phân phối."
+    ],
+    "a": "lưới điện phân phối."
+  },
+  {
+    "q": "Trạm biến áp trong mạng điện sinh hoạt có chức năng chính là",
+    "options": [
+      "tăng điện áp lên siêu cao áp.",
+      "phát điện trực tiếp cho hộ gia đình.",
+      "hạ điện áp xuống mức sử dụng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "hạ điện áp xuống mức sử dụng."
+  },
+  {
+    "q": "Công suất tiêu thụ của tải điện trong mạng điện hạ áp dùng trong sinh hoạt của cụm dân cư từ",
+    "options": [
+      "50 kW đến 1000 kW.",
+      "50 kW đến 2500 kW.",
+      "200 kW đến 3500 kW.",
+      "200 kW đến 2500 kW."
+    ],
+    "a": "50 kW đến 2500 kW."
+  },
+  {
+    "q": "Tủ phân phối tổng có nhiệm vụ",
+    "options": [
+      "cấp điện trực tiếp cho từng thiết bị gia dụng.",
+      "nhận điện từ trạm biến áp và phân phối đi các khu vực.",
+      "tăng điện áp cho hệ thống.",
+      "phát điện cho mạng lưới."
+    ],
+    "a": "nhận điện từ trạm biến áp và phân phối đi các khu vực."
+  },
+  {
+    "q": "Thiết bị bảo vệ thường dùng trong tủ điện khu vực là",
+    "options": ["động cơ điện.", "máy phát điện.", "MCB/MCCB.", "máy biến áp."],
+    "a": "MCB/MCCB."
+  },
+  {
+    "q": "Trong sơ đồ mạng điện sinh hoạt, thiết bị nằm ngay sau lưới điện phân phối là",
+    "img": "exercises/007/images/C206.png",
+    "options": [
+      "trạm biến áp.",
+      "công tơ điện.",
+      "tủ phân phối khu vực.",
+      "thiết bị gia dụng."
+    ],
+    "a": "trạm biến áp."
+  },
+  {
+    "q": "Mạng điện hạ áp dùng trong sinh hoạt thông thường được cấp bằng một máy biến áp từ lưới điện phân phối có điện áp",
+    "options": [
+      "22 kV hoặc 33 kV.",
+      "0,4 kV hoặc 22 kV.",
+      "22 kV hoặc 35 kV.",
+      "0,4 kV hoặc 35 kV."
+    ],
+    "a": "22 kV hoặc 35 kV."
+  },
+  {
+    "q": "Hình dưới đây là thiết bị có khả năng bảo vệ quá tải và ngắn mạch trong mạng điện. Đó là thiết bị nào?",
+    "img": "exercises/007/images/C208.png",
+    "options": [
+      "Công tơ điện.",
+      "Aptomat (MCB/MCCB/ACB).",
+      "Máy phát điện.",
+      "Biến áp đo lường"
+    ],
+    "a": "Aptomat (MCB/MCCB/ACB)."
+  },
+  {
+    "q": "Mạng điện hạ áp sinh hoạt có đặc điểm chính là",
+    "options": [
+      "công suất tiêu thụ lớn, tập trung.",
+      "tải điện nhỏ và phân tán.",
+      "điện áp siêu cao.",
+      "không cần trạm biến áp."
+    ],
+    "a": "tải điện nhỏ và phân tán."
+  },
+  {
+    "q": "Vị trí số (1) trong sơ đồ mạng điện hạ áp dùng trong sinh hoạt là",
+    "img": "exercises/007/images/C210.png",
+    "options": [
+      "các hộ gia đình sử dụng điện.",
+      "trạm biến điện.",
+      "lưới điện phân phối.",
+      "tủ điện phân phối khu vực."
+    ],
+    "a": "lưới điện phân phối."
+  },
+  {
+    "q": "Từ sơ đồ mạng điện hạ áp dùng trong sinh hoạt, thì điện năng từ trạm biến áp được cấp cho hộ gia đình sẽ thông qua",
+    "img": "exercises/007/images/C211.png",
+    "options": [
+      "tủ phân phối khu vực.",
+      "máy phát điện.",
+      "pin mặt trời.",
+      "lưới truyền tải cao áp."
+    ],
+    "a": "tủ phân phối khu vực."
+  },
+  {
+    "q": "Vai trò của tủ phân phối khu vực là",
+    "options": [
+      "cấp điện trực tiếp từ nhà máy điện.",
+      "tăng điện áp hệ thống.",
+      "tạo điện năng.",
+      "phân phối điện đến từng hộ gia đình."
+    ],
+    "a": "phân phối điện đến từng hộ gia đình."
+  },
+  {
+    "q": "Trong thực tế, mạng điện sinh hoạt cần phân cấp vì",
+    "options": [
+      "để tăng điện áp.",
+      "để giảm tổn thất và dễ quản lý.",
+      "để phát điện nhiều hơn.",
+      "để loại bỏ trạm biến áp."
+    ],
+    "a": "để giảm tổn thất và dễ quản lý."
+  },
+  {
+    "q": "Tủ phân phối tổng thường được đặt ở",
+    "options": [
+      "nhà máy điện.",
+      "trạm biến áp.",
+      "hộ gia đình.",
+      "thiết bị tiêu thụ."
+    ],
+    "a": "trạm biến áp."
+  },
+  {
+    "q": "Trong thực tế, khi một khu dân cư mất điện cục bộ, khả năng cao sự cố nằm ở",
+    "options": [
+      "tủ phân phối khu vực.",
+      "nhà máy điện.",
+      "trạm truyền tải quốc gia.",
+      "lưới điện siêu cao áp."
+    ],
+    "a": "tủ phân phối khu vực."
+  },
+  {
+    "q": "Việc dùng MCB trong tủ điện giúp",
+    "options": [
+      "tăng điện áp.",
+      "lưu trữ điện.",
+      "bảo vệ quá tải, ngắn mạch.",
+      "phát điện."
+    ],
+    "a": "bảo vệ quá tải, ngắn mạch."
+  },
+  {
+    "q": "Trong hệ thống điện sinh hoạt, điện áp giữa pha và trung tính thường là",
+    "options": ["110 V.", "220 V.", "35 kV.", "500 kV."],
+    "a": "220 V."
+  },
+  {
+    "q": "Mạng điện sinh hoạt có cấu trúc phân cấp nhằm",
+    "options": [
+      "làm tăng công suất phát điện.",
+      "loại bỏ thiết bị bảo vệ.",
+      "giảm số hộ sử dụng điện.",
+      "đảm bảo an toàn và hiệu quả cung cấp điện."
+    ],
+    "a": "đảm bảo an toàn và hiệu quả cung cấp điện."
+  },
+  {
+    "q": "Trong một khu chung cư, điện bị mất toàn bộ một tầng nhưng các tầng khác vẫn hoạt động. Nguyên nhân hợp lý nhất là",
+    "options": [
+      "lưới truyền tải quốc gia sự cố.",
+      "tủ phân phối khu vực tầng đó bị lỗi.",
+      "nhà máy điện ngừng hoạt động.",
+      "trạm phát điện bị hỏng."
+    ],
+    "a": "tủ phân phối khu vực tầng đó bị lỗi."
+  },
+  {
+    "q": "Một gia đình sử dụng nhiều thiết bị công suất lớn cùng lúc gây nhảy aptomat. Biện pháp hợp lý là",
+    "options": [
+      "tăng điện áp nguồn.",
+      "thay aptomat bằng dây đồng.",
+      "phân chia tải hoặc nâng cấp thiết bị bảo vệ.",
+      "bỏ qua hệ thống bảo vệ."
+    ],
+    "a": "phân chia tải hoặc nâng cấp thiết bị bảo vệ."
+  },
+  {
+    "q": "Một kỹ sư thiết kế hệ thống điện cho khu đô thị thông minh đề xuất dùng nhiều tủ phân phối khu vực thay vì một tủ tổng duy nhất. Mục tiêu chính là",
+    "options": [
+      "tăng điện áp sử dụng.",
+      "giảm chi phí phát điện.",
+      "loại bỏ trạm biến áp.",
+      "tăng độ tin cậy và dễ cô lập sự cố."
+    ],
+    "a": "tăng độ tin cậy và dễ cô lập sự cố."
+  },
+  {
+    "q": "Khi thiết kế mạng điện cho khu dân cư nhỏ, lựa chọn hợp lý nhất là",
+    "options": [
+      "không cần tủ phân phối.",
+      "dùng trực tiếp từ trạm biến áp.",
+      "có tủ phân phối tổng và tủ khu vực.",
+      "chỉ dùng pin mặt trời."
+    ],
+    "a": "có tủ phân phối tổng và tủ khu vực."
+  },
+  {
+    "q": "Trong trường hợp quá tải, thiết bị nào sẽ tự động ngắt mạch?",
+    "options": ["Aptomat.", "Công tơ điện.", "Máy biến áp.", "Dây dẫn."],
+    "a": "Aptomat."
+  },
+  {
+    "q": "Một khu dân cư mới thường xuyên bị sụt áp khi dùng nhiều thiết bị cùng lúc. Giải pháp hợp lý là",
+    "options": [
+      "giảm số hộ dân.",
+      "tăng tiết diện dây dẫn hoặc phân tải hợp lý.",
+      "bỏ trạm biến áp.",
+      "giảm điện áp định mức."
+    ],
+    "a": "tăng tiết diện dây dẫn hoặc phân tải hợp lý."
+  },
+  {
+    "q": "Một kỹ sư đề xuất giám sát tải điện theo thời gian thực trong tủ phân phối khu vực. Lợi ích lớn nhất là",
+    "options": [
+      "tăng điện áp hệ thống.",
+      "giảm số thiết bị điện.",
+      "loại bỏ aptomat.",
+      "tối ưu vận hành và phòng ngừa quá tải."
+    ],
+    "a": "tối ưu vận hành và phòng ngừa quá tải."
+  },
+  {
+    "q": "Khi một thiết bị trong gia đình bị chập điện, thiết bị bảo vệ ngắt đầu tiên là",
+    "options": ["máy biến áp.", "công tơ điện.", "aptomat (MCB).", "dây dẫn."],
+    "a": "aptomat (MCB)."
+  },
+  {
+    "q": "Trong hệ thống điện sinh hoạt, nếu không có phân cấp tủ điện sẽ gây",
+    "options": [
+      "giảm an toàn và khó xử lý sự cố.",
+      "tăng độ ổn định.",
+      "tăng hiệu suất phát điện.",
+      "giảm điện áp tiêu thụ."
+    ],
+    "a": "giảm an toàn và khó xử lý sự cố."
+  },
+  {
+    "q": "Khi thiết kế mạng điện cho khu dân cư lớn, yếu tố quan trọng nhất là",
+    "options": [
+      "giảm số lượng hộ gia đình.",
+      "đảm bảo phân phối hợp lý và an toàn điện.",
+      "tăng điện áp lên 500 kV.",
+      "loại bỏ tủ phân phối."
+    ],
+    "a": "đảm bảo phân phối hợp lý và an toàn điện."
+  },
+  {
+    "q": "Hệ thống điện trong gia đình thuộc loại mạng điện nào?",
+    "options": ["Cao áp.", "Siêu cao áp.", "Trung áp.", "Hạ áp."],
+    "a": "Hạ áp."
+  },
+  {
+    "q": "Thiết bị dùng để đo điện năng tiêu thụ trong gia đình là",
+    "options": ["aptomat.", "công tơ điện.", "tụ điện.", "biến áp."],
+    "a": "công tơ điện."
+  },
+  {
+    "q": "Aptomat trong hệ thống điện có chức năng chính là",
+    "options": [
+      "đo điện năng.",
+      "phát điện.",
+      "bảo vệ mạch điện.",
+      "tăng điện áp."
+    ],
+    "a": "bảo vệ mạch điện."
+  },
+  {
+    "q": "Thành phần nào không thuộc hệ thống điện gia đình?",
+    "options": [
+      "tủ điện.",
+      "công tơ điện.",
+      "máy biến áp điện lực.",
+      "dây dẫn điện."
+    ],
+    "a": "máy biến áp điện lực."
+  },
+  {
+    "q": "Tủ điện tổng trong gia đình có nhiệm vụ chính là",
+    "options": [
+      "phân phối điện cho các tủ điện nhánh.",
+      "phát điện cho hộ gia đình.",
+      "tạo điện áp cao.",
+      "lưu trữ điện năng."
+    ],
+    "a": "phân phối điện cho các tủ điện nhánh."
+  },
+  {
+    "q": "Trong sơ đồ hệ thống điện, vai trò của dây dẫn điện dùng để",
+    "options": [
+      "truyền tải điện năng từ nguồn đến tải tiêu thụ.",
+      "tăng công suất.",
+      "đo dòng điện.",
+      "điều khiển điện áp."
+    ],
+    "a": "truyền tải điện năng từ nguồn đến tải tiêu thụ."
+  },
+  {
+    "q": "Thông số dòng điện được ghi trên một công tơ điện là 5 (20) A có nghĩa là gì?",
+    "options": [
+      "Dòng điện định mức của công tơ là 5 A, dòng điện cho phép quá tải tối đa của công tơ là 20 A.",
+      "Điện áp định mức của công tơ điện là 5 A, điện áp cho phép quá tải tối đa của công tơ là 20 A.",
+      "Dòng điện định mức của công tơ là 20 A, dòng điện tối thiểu của công tơ là 5 A.",
+      "Điện áp định mức của công tơ điện là 20 A, dòng điện cho phép quá tải tối đa của công tơ là 5 A. điện áp tối thiểu của công tơ là 5 A."
+    ],
+    "a": "Dòng điện định mức của công tơ là 5 A, dòng điện cho phép quá tải tối đa của công tơ là 20 A."
+  },
+  {
+    "q": "Aptomat còn được gọi là",
+    "options": ["cầu dao tự động.", "biến trở.", "máy phát.", "điện trở."],
+    "a": "cầu dao tự động."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, điện áp có giá trị là",
+    "options": ["110 V.", "220 V.", "500 V.", "1000 V."],
+    "a": "220 V."
+  },
+  {
+    "q": "Aptomat được sử dụng trong gia đình nhằm mục đích",
+    "options": [
+      "tăng công suất thiết bị.",
+      "bảo vệ khi quá tải hoặc ngắn mạch.",
+      "tích điện.",
+      "đo điện năng tiêu thụ."
+    ],
+    "a": "bảo vệ khi quá tải hoặc ngắn mạch."
+  },
+  {
+    "q": "Trong thực tế, khi nhiều thiết bị hoạt động cùng lúc gây nhảy aptomat, nguyên nhân thường là",
+    "options": [
+      "Điện áp quá thấp.",
+      "Mạch bị quá tải.",
+      "Dây dẫn quá dài.",
+      "Công tơ bị hỏng."
+    ],
+    "a": "Mạch bị quá tải."
+  },
+  {
+    "q": "Sơ đồ nguyên lí khác sơ đồ lắp đặt ở điểm",
+    "options": [
+      "có vị trí thiết bị thực tế.",
+      "không thể hiện mối liên hệ điện.",
+      "chỉ thể hiện quan hệ điện giữa các phần tử.",
+      "không dùng trong kỹ thuật."
+    ],
+    "a": "chỉ thể hiện quan hệ điện giữa các phần tử."
+  },
+  {
+    "q": "Công tơ điện được lắp ở vị trí",
+    "options": [
+      "sau tủ điện nhánh.",
+      "trước tủ điện tổng.",
+      "trước hệ thống điện gia đình.",
+      "trong từng phòng."
+    ],
+    "a": "trước hệ thống điện gia đình."
+  },
+  {
+    "q": "Quan sát sơ đồ hệ thống điện gia đình cho thấy vai trò của tủ điện tổng là",
+    "img": "exercises/007/images/C242.png",
+    "options": [
+      "điều khiển thiết bị.",
+      "phân phối điện cho các nhánh.",
+      "đo điện năng.",
+      "phát điện."
+    ],
+    "a": "phân phối điện cho các nhánh."
+  },
+  {
+    "q": "Trên cầu dao ở hình bên dưới có ghi “30A - 600V). Ý nghĩa của các thông số kĩ thuật này là",
+    "img": "exercises/007/images/C243.png",
+    "options": [
+      "Điện áp định mức của cầu dao là 30 A, dòng điện định mức của cầu dao là 600 V.",
+      "Điện áp định mức của cầu dao là 600 V, dòng điện định mức của cầu dao là 30 A.",
+      "Công suất định mức của cầu dao là 30 A, điện áp định mức của cầu dao là 600 V.",
+      "Công suất định mức của cầu dao là 600 V, dòng điện định mức của cầu dao là 30 A."
+    ],
+    "a": "Điện áp định mức của cầu dao là 600 V, dòng điện định mức của cầu dao là 30 A."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện gia đình, việc phân tách tủ điện nhánh giúp",
+    "options": [
+      "giảm chi phí điện.",
+      "dễ quản lí và an toàn hơn.",
+      "tăng điện áp.",
+      "không cần bảo vệ."
+    ],
+    "a": "dễ quản lí và an toàn hơn."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, thiết bị đóng vai trò bảo vệ chính là",
+    "options": ["công tơ điện.", "aptomat.", "dây dẫn.", "ổ cắm."],
+    "a": "aptomat."
+  },
+  {
+    "q": "Trong sơ đồ nguyên lí hệ thống điện dưới đây, thì aptomat aptomat tổng (trong tủ điện tổng) có chức năng",
+    "img": "exercises/007/images/C246.png",
+    "options": [
+      "lấy điện trực tiếp từ lưới hạ áp và cấp điện cho công tơ điện.",
+      "lấy điện từ công tơ điện, cấp cho 2 aptomat nhánh tương ứng với 2 phòng.",
+      "lấy điện từ tủ điện nhánh 1 và cấp cho điều hoà.",
+      "chỉ cấp điện trực tiếp cho đèn và ổ cắm của phòng."
+    ],
+    "a": "lấy điện từ công tơ điện, cấp cho 2 aptomat nhánh tương ứng với 2 phòng."
+  },
+  {
+    "q": "Khi sử dụng nhiều thiết bị công suất lớn cùng lúc, hiện tượng dễ xảy ra là",
+    "options": [
+      "điện áp tăng.",
+      "aptomat nhảy.",
+      "công tơ quay ngược.",
+      "không thay đổi gì."
+    ],
+    "a": "aptomat nhảy."
+  },
+  {
+    "q": "Trong một gia đình mới xây, kỹ sư khuyến nghị chia tủ điện nhánh vì",
+    "options": [
+      "tăng điện áp sử dụng.",
+      "giảm số thiết bị điện.",
+      "dễ bảo trì và an toàn.",
+      "giảm công suất điện."
+    ],
+    "a": "dễ bảo trì và an toàn."
+  },
+  {
+    "q": "Một hộ gia đình muốn mở rộng phòng và thêm thiết bị điện, giải pháp hợp lí nhất được đề nghị là",
+    "options": [
+      "giữ nguyên hệ thống cũ.",
+      "thêm nhánh điện mới có bảo vệ riêng.",
+      "bỏ aptomat tổng.",
+      "dùng dây nhỏ hơn."
+    ],
+    "a": "thêm nhánh điện mới có bảo vệ riêng."
+  },
+  {
+    "q": "Nếu aptomat nhánh liên tục ngắt, nguyên nhân hợp lí nhất là",
+    "img": "exercises/007/images/C250.png",
+    "options": [
+      "thiếu điện áp nguồn.",
+      "quá tải hoặc ngắn mạch nhánh đó.",
+      "công tơ sai số.",
+      "dây trung tính hỏng toàn hệ thống."
+    ],
+    "a": "quá tải hoặc ngắn mạch nhánh đó."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện, việc đặt công tơ điện trước tủ điện nhằm mục đích",
+    "options": [
+      "bảo vệ mạch.",
+      "xác định lượng điện năng tiêu thụ.",
+      "tăng công suất.",
+      "giảm hao phí."
+    ],
+    "a": "xác định lượng điện năng tiêu thụ."
+  },
+  {
+    "q": "Một gia đình thường xuyên mất điện cục bộ một phòng, sau khi tìm hiểu thì nguyên nhân hợp lí nhất là",
+    "options": [
+      "lỗi công tơ điện.",
+      "aptomat nhánh bị ngắt.",
+      "máy phát điện hỏng.",
+      "trạm biến áp quá tải."
+    ],
+    "a": "aptomat nhánh bị ngắt."
+  },
+  {
+    "q": "Một nhà thông minh sử dụng nhiều thiết bị IoT gây quá tải cục bộ. Giải pháp kỹ thuật phù hợp là",
+    "options": [
+      "bỏ toàn bộ aptomat.",
+      "tăng tiết diện dây và phân tải nhánh.",
+      "giảm điện áp nguồn.",
+      "ngắt công tơ."
+    ],
+    "a": "tăng tiết diện dây và phân tải nhánh."
+  },
+  {
+    "q": "Trong quá trình thiết kế lại hệ thống điện cho chung cư, yêu cầu quan trọng nhất cần phải chú ý là",
+    "options": [
+      "giảm số ổ cắm.",
+      "đảm bảo phân cấp bảo vệ và phân nhánh hợp lí.",
+      "dùng dây nhỏ để tiết kiệm.",
+      "bỏ tủ điện nhánh."
+    ],
+    "a": "đảm bảo phân cấp bảo vệ và phân nhánh hợp lí."
+  },
+  {
+    "q": "Khi nâng cấp hệ thống điện, việc thay aptomat cũ bằng loại có dòng định mức phù hợp nhằm",
+    "options": [
+      "tăng điện áp.",
+      "bảo vệ an toàn cho mạng điện.",
+      "giảm công suất.",
+      "tăng điện trở."
+    ],
+    "a": "bảo vệ an toàn cho mạng điện."
+  },
+  {
+    "q": "Trong thực tế, việc lắp đặt tủ điện nhánh tại từng tầng giúp",
+    "options": [
+      "giảm độ an toàn.",
+      "dễ cô lập sự cố về điện.",
+      "tăng điện áp.",
+      "không ảnh hưởng gì"
+    ],
+    "a": "dễ cô lập sự cố về điện."
+  },
+  {
+    "q": "Công tơ điện trong hệ thống điện gia đình có chức năng chính là gì?",
+    "options": [
+      "Đóng cắt mạch điện.",
+      "Đo điện năng tiêu thụ.",
+      "Bảo vệ quá tải.",
+      "Điều chỉnh điện áp."
+    ],
+    "a": "Đo điện năng tiêu thụ."
+  },
+  {
+    "q": "Thiết bị nào có chức năng tự động ngắt mạch khi quá tải hoặc ngắn mạch?",
+    "options": ["Công tơ điện.", "Cầu dao.", "Aptomat.", "Ổ cắm điện."],
+    "a": "Aptomat."
+  },
+  {
+    "q": "Cầu dao trong hệ thống điện có chức năng chính là gì?",
+    "options": [
+      "Đo dòng điện.",
+      "Tự động bảo vệ mạch.",
+      "Đóng cắt thủ công nguồn điện.",
+      "Tăng công suất tải."
+    ],
+    "a": "Đóng cắt thủ công nguồn điện."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, thiết bị nào dưới đây có nhiệm vụ lấy điện từ hệ thống cấp cho tải?",
+    "options": ["Vôn kế.", "Ổ cắm.", "Công tơ điện.", "Cầu chì."],
+    "a": "Ổ cắm."
+  },
+  {
+    "q": "Ổ cắm điện dùng để làm gì?",
+    "options": [
+      "đo điện năng.",
+      "kết nối thiết bị điện với nguồn.",
+      "bảo vệ quá tải.",
+      "tăng điện áp."
+    ],
+    "a": "kết nối thiết bị điện với nguồn."
+  },
+  {
+    "q": "Công tắc điện có chức năng gì?",
+    "options": [
+      "Đóng cắt mạch điện.",
+      "Đo điện năng.",
+      "Bảo vệ ngắn mạch.",
+      "Tăng dòng điện."
+    ],
+    "a": "Đóng cắt mạch điện."
+  },
+  {
+    "q": "Đơn vị tính của điện năng tiêu thụ trên công tơ điện là gì?",
+    "options": ["W.", "V.", "A.", "kWh."],
+    "a": "kWh."
+  },
+  {
+    "q": "Thiết bị nào thường được lắp đặt trong tủ điện gia đình để bảo vệ mạch?",
+    "options": ["Ổ cắm.", "Đèn LED.", "Công tơ điện.", "Aptomat."],
+    "a": "Aptomat."
+  },
+  {
+    "q": "Công tơ điện dùng trong hệ thống điện gia đình có cấp chính xác là cấp 2. Sai số của công tơ là",
+    "options": ["0,5 %.", "1 %.", "1,5 %.", "2 %."],
+    "a": "2 %."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, thiết bị nào không có chức năng đóng - cắt điện?",
+    "options": ["Aptomat.", "Cầu dao.", "Công tắc.", "Công tơ điện."],
+    "a": "Công tơ điện."
+  },
+  {
+    "q": "Trong gia đình, khi sử dụng nhiều thiết bị cùng lúc gây quá tải, hiện tượng nào xảy ra?",
+    "options": [
+      "Công tơ quay chậm lại.",
+      "Aptomat tự động ngắt.",
+      "Điện áp tăng đột ngột.",
+      "Dây dẫn tự tăng tiết diện."
+    ],
+    "a": "Aptomat tự động ngắt."
+  },
+  {
+    "q": "Vì sao dây dẫn có tiết diện lớn lại chịu được dòng điện lớn hơn?",
+    "options": [
+      "Do điện trở nhỏ hơn.",
+      "Do chiều dài tăng.",
+      "Do điện áp tăng.",
+      "Do vật liệu khác biệt."
+    ],
+    "a": "Do điện trở nhỏ hơn."
+  },
+  {
+    "q": "Một máy bơm nước gia đình có công suất 1320 W, điện áp 220 V, hệ số công suất cosφ = 0,8. Dây dẫn sử dụng bằng đồng với mật độ dòng điện cho phép J = 6 A/mm². Chọn dây dẫn có tiết diện là",
+    "options": ["0,5 mm².", "0,75 mm².", "1,5 mm².", "2,5 mm²."],
+    "a": "2,5 mm²."
+  },
+  {
+    "q": "Khi chọn dây dẫn cho bếp điện công suất lớn, cần ưu tiên yếu tố nào?",
+    "options": [
+      "Màu sắc dây.",
+      "Tiết diện dây dẫn.",
+      "Chiều dài dây.",
+      "Kiểu dáng dây."
+    ],
+    "a": "Tiết diện dây dẫn."
+  },
+  {
+    "q": "Ổ cắm điện có dòng định mức 10 A nghĩa là gì?",
+    "options": [
+      "Dòng điện tối đa mà ổ cắm có thể chịu đựng là 10 A.",
+      "Ổ cắm tạo ra dòng điện 10 A.",
+      "Dòng điện qua ổ cắm luôn bằng 10 A.",
+      "Điện áp tối đa của ổ cắm là 10 V."
+    ],
+    "a": "Dòng điện tối đa mà ổ cắm có thể chịu đựng là 10 A."
+  },
+  {
+    "q": "Trên một công tơ điện một pha có ghi thông số 220 V – 10(40) A. Ý nghĩa của thông số 10(40) A là",
+    "options": [
+      "dòng điện định mức của công tơ là 40 A, dòng điện quá tải cho phép là 10 A.",
+      "công tơ chỉ hoạt động khi dòng điện nằm trong khoảng từ 10 A đến 40 A.",
+      "dòng điện định mức của công tơ là 10 A, dòng điện quá tải cho phép tối đa là 40 A.",
+      "điện áp định mức của công tơ là 10 V, dòng điện định mức là 40 A."
+    ],
+    "a": "dòng điện định mức của công tơ là 10 A, dòng điện quá tải cho phép tối đa là 40 A."
+  },
+  {
+    "q": "Một gia đình lắp đặt bình nước nóng 2200 W, sử dụng điện áp 220 V, hệ số công suất cosφ = 1. Để lựa chọn dây dẫn phù hợp, người thợ điện cần xác định dòng điện chạy qua dây dẫn. Giá trị dòng điện là",
+    "options": ["8 A.", "10 A.", "12 A.", "15 A."],
+    "a": "10 A."
+  },
+  {
+    "q": "Dây dẫn bị quá tải lâu ngày có thể gây hiện tượng gì?",
+    "options": [
+      "Tăng điện áp.",
+      "Giảm công suất.",
+      "Nóng chảy cách điện.",
+      "Tăng điện năng."
+    ],
+    "a": "Nóng chảy cách điện."
+  },
+  {
+    "q": "Ổ cắm kéo dài thường được sử dụng khi",
+    "options": [
+      "cần di chuyển ổ lấy điện tới vị trí thuận lợi cho tải tiêu thụ điện.",
+      "tăng điện áp.",
+      "đo điện năng.",
+      "bảo vệ quá tải."
+    ],
+    "a": "cần di chuyển ổ lấy điện tới vị trí thuận lợi cho tải tiêu thụ điện."
+  },
+  {
+    "q": "Một máy bơm nước có công suất 880 W, điện áp 220 V, hệ số công suất cosφ = 0,8. Theo hướng dẫn trong SGK, hệ số an toàn đối với tải có động cơ là hₐₜ = 2. Chọn aptomat có dòng điện định mức là",
+    "options": ["4 A.", "8 A.", "10 A.", "16 A."],
+    "a": "10 A."
+  },
+  {
+    "q": "Gia đình sử dụng máy lạnh và bếp từ cùng lúc, aptomat tự ngắt. Nguyên nhân hợp lý nhất là",
+    "options": [
+      "điện áp quá thấp.",
+      "quá tải hệ thống.",
+      "công tơ hỏng.",
+      "dây dẫn quá dài."
+    ],
+    "a": "quá tải hệ thống."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện cho phòng học, để đảm bảo an toàn cần",
+    "options": [
+      "dùng dây nhỏ để tiết kiệm.",
+      "bỏ aptomat để đơn giản.",
+      "dùng một ổ cắm cho tất cả thiết bị.",
+      "phân chia mạch điện hợp lý."
+    ],
+    "a": "phân chia mạch điện hợp lý."
+  },
+  {
+    "q": "Một thiết bị 220 V – 2000 W cần dây dẫn phù hợp. Yếu tố quan trọng nhất là",
+    "options": [
+      "tiết diện dây dẫn.",
+      "màu dây.",
+      "chiều dài dây.",
+      "kiểu ổ cắm."
+    ],
+    "a": "tiết diện dây dẫn."
+  },
+  {
+    "q": "Một hộ gia đình lắp đặt đồng thời các thiết bị trên cùng một nhánh điện gồm: Điều hòa: 1800 W; cosφ = 0,8; Tủ lạnh: 400 W, cosφ = 0,8 ; Tivi: 200 W, cosφ = 1. Điện áp nguồn 220 V. Chọn dây đồng có mật độ dòng điện cho phép J = 5 A/mm². Chọn tiết diện dây dẫn là",
+    "options": ["1,5 mm².", "2,5 mm².", "4,0 mm².", "6,0 mm²."],
+    "a": "4,0 mm²."
+  },
+  {
+    "q": "Một gia đình lắp thêm điều hòa và bình nước nóng trên cùng một nhánh điện, từ đó thường xuyên nhảy aptomat. Giải pháp phù hợp nhất là",
+    "options": [
+      "bỏ aptomat.",
+      "tính toán lại công suất tiêu thụ, chọn lại tiết diện dây dẫn và aptomat phù hợp.",
+      "giảm số ổ cắm.",
+      "giảm điện áp hệ thống."
+    ],
+    "a": "tính toán lại công suất tiêu thụ, chọn lại tiết diện dây dẫn và aptomat phù hợp."
+  },
+  {
+    "q": "Khi thiết kế nhà thông minh, hệ thống điện cần ưu tiên yếu tố nào?",
+    "options": [
+      "Thẩm mỹ thiết bị.",
+      "An toàn và phân tải hợp lý.",
+      "Chi phí thấp nhất.",
+      "Dây ngắn nhất."
+    ],
+    "a": "An toàn và phân tải hợp lý."
+  },
+  {
+    "q": "Một căn hộ sử dụng bếp từ công suất 2400 W, điện áp 220 V, cosφ = 1. Chủ nhà yêu cầu lựa chọn aptomat phù hợp. Biết hệ số an toàn hₐₜ = 1,2. Aptomat nào sau đây phù hợp nhất?",
+    "options": ["10 A.", "16 A.", "20 A.", "32 A."],
+    "a": "16 A."
+  },
+  {
+    "q": "Để tăng độ an toàn điện trong gia đình, biện pháp tốt nhất là",
+    "options": [
+      "dùng dây nhỏ hơn.",
+      "lắp aptomat bảo vệ.",
+      "bỏ cầu dao.",
+      "dùng ổ cắm đơn giản."
+    ],
+    "a": "lắp aptomat bảo vệ."
+  },
+  {
+    "q": "Khi chọn công tắc điện cho phòng ngủ, cần quan tâm nhất đến",
+    "options": ["màu sắc.", "dòng điện định mức.", "giá thành.", "kích thước."],
+    "a": "dòng điện định mức."
+  },
+  {
+    "q": "Một hộ gia đình sử dụng chung một nhánh điện cho các thiết bị sau:",
+    "img": "exercises/007/images/C286.png",
+    "options": [
+      "Dây 2,5 mm²; aptomat 20 A.",
+      "Dây 4,0 mm²; aptomat 32 A.",
+      "Dây 6,0 mm²; aptomat 20 A.",
+      "Dây 4,0 mm²; aptomat 25 A"
+    ],
+    "a": "Dây 4,0 mm²; aptomat 25 A"
+  },
+  {
+    "q": "Công tắc thường dùng trong mạch điều khiển đèn hai vị trí trong gia đình là loại",
+    "options": [
+      "công tắc ba cực.",
+      "công tắc hai cực.",
+      "công tắc hành trình.",
+      "cầu dao tự động."
+    ],
+    "a": "công tắc ba cực."
+  },
+  {
+    "q": "Mạch điện điều khiển đèn hai vị trí được dùng phổ biến cho mục đích nào?",
+    "options": [
+      "Điều khiển động cơ.",
+      "Điều khiển từ nhiều nguồn điện.",
+      "Điều khiển bật tắt đèn từ hai vị trí.",
+      "Điều chỉnh điện áp."
+    ],
+    "a": "Điều khiển bật tắt đèn từ hai vị trí."
+  },
+  {
+    "q": "Trong sơ đồ nguyên lí, công tắc ba cực có bao nhiêu cực chính?",
+    "options": ["1 cực.", "2 cực.", "3 cực.", "4 cực."],
+    "a": "3 cực."
+  },
+  {
+    "q": "Trong mạch điện điều khiển đèn từ hai vị trí, phần tử dùng để chuyển mạch là loại nào?",
+    "options": [
+      "Dây dẫn.",
+      "Công tắc ba cực.",
+      "Bảng mạch in.",
+      "Pin dự phòng."
+    ],
+    "a": "Công tắc ba cực."
+  },
+  {
+    "q": "Sơ đồ nào thể hiện vị trí lắp đặt thực tế của thiết bị?",
+    "options": [
+      "Sơ đồ nguyên lí.",
+      "Sơ đồ khối.",
+      "Sơ đồ tư duy.",
+      "Sơ đồ lắp đặt."
+    ],
+    "a": "Sơ đồ lắp đặt."
+  },
+  {
+    "q": "Thiết bị nào dùng để đóng/cắt mạch điện bằng tay?",
+    "options": ["Công tắc.", "Biến áp.", "Điện trở.", "Tụ điện."],
+    "a": "Công tắc."
+  },
+  {
+    "q": "Mục tiêu của sơ đồ nguyên lí là gì?",
+    "options": [
+      "Trang trí mạch điện.",
+      "Thể hiện vị trí thực tế thiết bị.",
+      "Thể hiện mối liên hệ giữa các phần tử.",
+      "Tăng công suất điện."
+    ],
+    "a": "Thể hiện mối liên hệ giữa các phần tử."
+  },
+  {
+    "q": "Khi lắp đặt mạch điện, yếu tố quan trọng nhất là gì?",
+    "options": ["Màu dây.", "An toàn điện.", "Giá thành.", "Kích thước phòng."],
+    "a": "An toàn điện."
+  },
+  {
+    "q": "Công tắc ba cực thường dùng trong mạch nào?",
+    "options": [
+      "Mạch điều khiển từ hai vị trí.",
+      "Mạch sạc điện thoại.",
+      "Mạch chỉnh lưu.",
+      "Mạch khuếch đại."
+    ],
+    "a": "Mạch điều khiển từ hai vị trí."
+  },
+  {
+    "q": "Thiết bị nào thường được điều khiển trong mạch bài học?",
+    "options": ["Máy bơm.", "Đèn chiếu sáng.", "Máy phát điện.", "Máy nén khí"],
+    "a": "Đèn chiếu sáng."
+  },
+  {
+    "q": "Vì sao cần sử dụng hai công tắc trong mạch điều khiển đèn hai vị trí?",
+    "options": [
+      "Để tăng điện áp.",
+      "Để điều khiển từ hai vị trí khác nhau.",
+      "Để giảm dòng điện.",
+      "Để tiết kiệm dây dẫn."
+    ],
+    "a": "Để điều khiển từ hai vị trí khác nhau."
+  },
+  {
+    "q": "Trong thực tế, sơ đồ lắp đặt khác sơ đồ nguyên lí ở điểm nào?",
+    "options": [
+      "Không có dây dẫn.",
+      "Có màu sắc khác nhau.",
+      "Thể hiện vị trí thực tế thiết bị.",
+      "Không có công tắc."
+    ],
+    "a": "Thể hiện vị trí thực tế thiết bị."
+  },
+  {
+    "q": "Nếu đấu sai cực công tắc ba cực thì điều gì xảy ra?",
+    "options": [
+      "Mạch hoạt động tốt hơn.",
+      "Không ảnh hưởng gì.",
+      "Mạch không hoạt động đúng chức năng.",
+      "Tăng công suất."
+    ],
+    "a": "Mạch không hoạt động đúng chức năng."
+  },
+  {
+    "q": "Trong gia đình, mạch điều khiển đèn hai vị trí thường lắp ở đâu?",
+    "options": [
+      "Trong động cơ.",
+      "Sân, cầu thang.",
+      "Máy phát điện.",
+      "Tủ lạnh."
+    ],
+    "a": "Sân, cầu thang."
+  },
+  {
+    "q": "Mục đích của việc thiết kế sơ đồ nguyên lí là gì?",
+    "options": [
+      "Xác định vị trí lắp đặt.",
+      "Thể hiện mối quan hệ điện giữa các thiết bị.",
+      "Trang trí bản vẽ.",
+      "Tăng độ sáng đèn."
+    ],
+    "a": "Thể hiện mối quan hệ điện giữa các thiết bị."
+  },
+  {
+    "q": "Khi chuyển từ sơ đồ nguyên lí sang sơ đồ lắp đặt cần đảm bảo điều gì?",
+    "options": [
+      "Thay đổi chức năng mạch.",
+      "Giữ nguyên quan hệ điện.",
+      "Bỏ công tắc.",
+      "Thay đổi điện áp."
+    ],
+    "a": "Giữ nguyên quan hệ điện."
+  },
+  {
+    "q": "Tại sao cần tuân thủ sơ đồ khi lắp đặt?",
+    "options": [
+      "Để đẹp hơn.",
+      "Để tiết kiệm điện.",
+      "Để đảm bảo mạch hoạt động đúng và an toàn.",
+      "Để tăng công suất."
+    ],
+    "a": "Để đảm bảo mạch hoạt động đúng và an toàn."
+  },
+  {
+    "q": "Công tắc ba cực hoạt động theo nguyên lí nào?",
+    "options": [
+      "Tăng áp.",
+      "Chuyển mạch giữa hai trạng thái.",
+      "Phát điện.",
+      "Biến đổi dòng xoay chiều."
+    ],
+    "a": "Chuyển mạch giữa hai trạng thái."
+  },
+  {
+    "q": "Dây dẫn trong mạch điện có vai trò gì?",
+    "options": [
+      "Cách điện.",
+      "Dẫn điện giữa các thiết bị.",
+      "Tạo ánh sáng.",
+      "Giảm điện áp."
+    ],
+    "a": "Dẫn điện giữa các thiết bị."
+  },
+  {
+    "q": "Trong thực tế, lỗi thường gặp khi lắp mạch là gì?",
+    "options": [
+      "Dùng bóng LED.",
+      "Đấu sai dây công tắc.",
+      "Dùng sơ đồ.",
+      "Có nhiều đèn."
+    ],
+    "a": "Đấu sai dây công tắc."
+  },
+  {
+    "q": "Một gia đình muốn điều khiển đèn sân từ phòng khách và cổng. Giải pháp phù hợp là",
+    "options": [
+      "Dùng công tắc đơn.",
+      "Dùng cầu chì.",
+      "Dùng công tắc ba cực.",
+      "Dùng biến áp."
+    ],
+    "a": "Dùng công tắc ba cực."
+  },
+  {
+    "q": "Khi lắp mạch, đèn không sáng do đấu sai công tắc. Cách xử lí đúng là",
+    "options": [
+      "thay đèn mới.",
+      "kiểm tra lại sơ đồ đấu dây.",
+      "tăng điện áp.",
+      "bỏ công tắc."
+    ],
+    "a": "kiểm tra lại sơ đồ đấu dây."
+  },
+  {
+    "q": "Một học sinh muốn làm mạch điện để điều khiển đèn chiếu sáng sân nhà từ 3 vị trí khác nhau. Giải pháp hợp lí là",
+    "options": [
+      "dùng một công tắc đơn.",
+      "dùng công tắc ba cực kết hợp công tắc trung gian.",
+      "dùng cầu dao cơ.",
+      "dùng pin độc lập."
+    ],
+    "a": "dùng công tắc ba cực kết hợp công tắc trung gian."
+  },
+  {
+    "q": "Trong quá trình thi công, để đảm bảo an toàn cần",
+    "options": [
+      "lắp khi có điện.",
+      "ngắt nguồn điện trước khi lắp đặt.",
+      "dùng dây bất kì.",
+      "bỏ sơ đồ."
+    ],
+    "a": "ngắt nguồn điện trước khi lắp đặt."
+  },
+  {
+    "q": "Khi muốn mở rộng thêm vị trí điều khiển đèn, cần",
+    "options": [
+      "thay bóng đèn.",
+      "thêm công tắc theo đúng sơ đồ nguyên lí.",
+      "giảm dây dẫn.",
+      "giảm điện áp."
+    ],
+    "a": "thêm công tắc theo đúng sơ đồ nguyên lí."
+  },
+  {
+    "q": "Một hệ thống chiếu sáng hành lang khách sạn cần điều khiển từ nhiều vị trí và đảm bảo an toàn cao. Giải pháp tối ưu là",
+    "options": [
+      "dùng công tắc đơn toàn bộ.",
+      "thiết kế hệ thống nhiều công tắc ba cực + công tắc trung gian theo sơ đồ chuẩn.",
+      "dùng pin rời.",
+      "dùng một công tắc tổng."
+    ],
+    "a": "thiết kế hệ thống nhiều công tắc ba cực + công tắc trung gian theo sơ đồ chuẩn."
+  },
+  {
+    "q": "Nếu mạch hoạt động không ổn định, bước đầu tiên cần làm là",
+    "options": [
+      "thay toàn bộ thiết bị.",
+      "kiểm tra sơ đồ và đấu nối.",
+      "tăng điện áp.",
+      "thêm bóng đèn."
+    ],
+    "a": "kiểm tra sơ đồ và đấu nối."
+  },
+  {
+    "q": "Trong thực tế, việc lắp đặt sai sơ đồ có thể gây",
+    "options": [
+      "tiết kiệm điện hơn.",
+      "mạch hoạt động tốt hơn.",
+      "mạch không hoạt động hoặc mất an toàn.",
+      "tăng độ sáng."
+    ],
+    "a": "mạch không hoạt động hoặc mất an toàn."
+  },
+  {
+    "q": "Khi thiết kế mạch điều khiển đèn cầu thang, yêu cầu quan trọng nhất là",
+    "options": [
+      "tính thẩm mỹ.",
+      "điều khiển từ hai vị trí và an toàn điện.",
+      "giá thành thấp.",
+      "màu dây đẹp."
+    ],
+    "a": "điều khiển từ hai vị trí và an toàn điện."
+  },
+  {
+    "q": "Trong thực tế, ưu điểm lớn nhất của mạch điều khiển hai vị trí là",
+    "options": [
+      "tăng điện áp.",
+      "tiết kiệm dây.",
+      "thuận tiện khi sử dụng.",
+      "giảm công suất."
+    ],
+    "a": "thuận tiện khi sử dụng."
   }
 ]

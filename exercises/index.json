@@ -1,8 +1,9 @@
 {
-  "total_exercises": 10,
   "exercises": [
     {
       "id": "001",
+      "hidden": true,
+      "subject": "Lịch sử",
       "title": "Ôn tập giữa kì I môn lịch sử 12",
       "short_description": "đề cương ôn tập",
       "note": "Các câu hỏi từ 50 đến 60 và câu 5 đúng sai đã dược sửa lại",
@@ -22,6 +23,8 @@
     },
     {
       "id": "002",
+      "hidden": true,
+      "subject": "Công nghệ",
       "title": "Ôn tập giữa kì I môn Công Nghệ 12",
       "short_description": "đề cương ôn tập",
       "note": "Đâu là cấp điện áp cao áp trong hệ thống điện quốc gia? sửa thành trên 35kV",
@@ -41,6 +44,8 @@
     },
     {
       "id": "003",
+      "hidden": true,
+      "subject": "Tin học",
       "title": "Ôn tập giữa kì I môn Tin học 12(lớp tin)",
       "short_description": "đề cương ôn tập",
       "note": "Câu giao thức mạng nào hỗ trợ lấy địa chỉ MAC theo địa chỉ IP đã được sửa lại thành ARP\n Câu Chia sẻ thông tin chính xác và đáng tin cậy, tránh lan truyền thông tin sai lệch hoặc tin đồn thể hiện khía cạnh nào trong việc ứng xử nhân văn trong không gian mạng? sửa lại thành tôn trọng \n Câu Em cần ứng xử như thế nào để thể hiện sự tôn trọng khi giao tiếp trong không gian mạng? sửa lại thành Không sử dụng ngôn từ nhạy cảm, lăng mạ, châm chọc, phỉ bảng hoặc phân biệt chủng tộc, giới tính, tôn giáo,…\n (đã xác nhận thông tin)",
@@ -60,6 +65,8 @@
     },
     {
       "id": "004",
+      "hidden": true,
+      "subject": "Tin học",
       "title": "Ôn tập giữa kì I môn Tin học 12(lớp tin) - SQL",
       "short_description": "đề cương ôn tập",
       "note": "Có thể chạy lệnh SQL trực tiếp, lệnh đáp án chỉ là mẫu tham khảo, tính đáp án theo kết quả thực khi in ra màn hình\n Đã fix một số lỗi câu hỏi =)))",
@@ -74,6 +81,8 @@
     },
     {
       "id": "005",
+      "hidden": true,
+      "subject": "Tin học",
       "title": "Ôn tập giữa kì I môn Tin học 12(lớp toán)",
       "short_description": "đề cương ôn tập",
       "total_questions": 40,
@@ -87,6 +96,8 @@
     },
     {
       "id": "006",
+      "hidden": false,
+      "subject": "Tin học",
       "title": "BÀI 4. HTML VÀ CẤU TRÚC TRANG WEB(lớp tin)",
       "short_description": "đề cương ôn tập",
       "total_questions": 30,
@@ -105,6 +116,8 @@
     },
     {
       "id": "007",
+      "hidden": false,
+      "subject": "Công nghệ",
       "title": "Ôn tập CN cuối HKI (đề chỉ mang tính chất tham khảo, không có sự chắc chắn)",
       "short_description": "Đề cương dựa theo Ngân hàng câu hỏi",
       "total_questions": 30,
@@ -123,6 +136,8 @@
     },
     {
       "id": "008",
+      "hidden": false,
+      "subject": "Tin học",
       "title": "Bài 6 tin học 12 (lớp tin) - tạo bảng",
       "short_description": "đề cương ôn tập, không chắc chắn đúng 100%",
       "total_questions": 32,
@@ -141,6 +156,8 @@
     },
     {
       "id": "009",
+      "hidden": false,
+      "subject": "Tin học",
       "title": "Bài 7 tin học 12 (lớp tin) - tạo liên kết bảng",
       "short_description": "đề cương ôn tập, không chắc chắn đúng 100%",
       "total_questions": 30,
@@ -159,6 +176,8 @@
     },
     {
       "id": "010",
+      "hidden": false,
+      "subject": "Tin học",
       "title": "Bài 8 tin học 12 (lớp tin) - chèn đa phương tiện",
       "short_description": "đề cương ôn tập",
       "total_questions": 30,
