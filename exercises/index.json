@@ -193,6 +193,27 @@
           "file_path": "exercises/010/section-2.json"
         }
       ]
+    },
+    {
+      "id": "011",
+      "hidden": false,
+      "subject": "Lịch sử",
+      "title": "Bài test 1",
+      "short_description": "đề cương ôn tập",
+      "note": "Các câu trả lời chỉ mang tính chất tham khảo dựa trên sự chủ quan của admin, vui lòng không coi đó là đáp án chuẩn",
+      "total_questions": 28,
+      "sections": [
+        {
+          "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 24,
+          "file_path": "exercises/011/section-1.json"
+        },
+        {
+          "title": "Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 4,
+          "file_path": "exercises/011/section-2.json"
+        }
+      ]
     }
   ]
 }
