@@ -120,11 +120,11 @@
       "subject": "Công nghệ",
       "title": "Ôn tập CN cuối HKI (đề chỉ mang tính chất tham khảo, không có sự chắc chắn)",
       "short_description": "Đề cương dựa theo Ngân hàng câu hỏi",
-      "total_questions": 376,
+      "total_questions": 356,
       "sections": [
         {
           "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
-          "number_of_questions": 316,
+          "number_of_questions": 296,
           "file_path": "exercises/007/section-1.json"
         },
         {
