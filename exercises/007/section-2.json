@@ -767,7 +767,7 @@
       },
       {
         "t": "b) Trạm biến áp có nhiệm vụ hạ áp từ trung áp xuống 380/220V.",
-        "a": null
+        "a": true
       },
       {
         "t": "c) Mạng điện sinh hoạt thường sử dụng điện áp 500 kV để giảm tổn thất.",
@@ -852,7 +852,7 @@
       },
       {
         "t": "b) Hệ thống phân phối tập trung giúp giảm chi phí vận hành nhưng tăng rủi ro sự cố.",
-        "a": false
+        "a": true
       },
       {
         "t": "c) Mạng điện sinh hoạt không cần trạm biến áp nếu dùng điện 220V trực tiếp từ lưới cao áp.",
@@ -1024,7 +1024,7 @@
       },
       {
         "t": "img:exercises/007/images/Q1c.png",
-        "a": true
+        "a": false
       },
       {
         "t": "d) Khi lựa chọn aptomat cho bình nước nóng, dòng điện định mức của aptomat nên lớn hơn dòng điện tính toán.",
@@ -1155,7 +1155,7 @@
       },
       {
         "t": "d) Chọn dây dẫn cho mạch nhánh máy lạnh có tiết diện phù hợp là 2,0 mm².",
-        "a": false
+        "a": true 
       }
     ]
   },

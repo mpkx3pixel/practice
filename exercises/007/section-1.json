@@ -875,206 +875,6 @@
   },
   {
     "q": "Trong sơ đồ hệ thống điện quốc gia, trình tự đúng là:",
-    "options": [
-      "nguồn điện → tải tiêu thụ → lưới điện.",
-      "nguồn điện → lưới điện → tải tiêu thụ.",
-      "lưới điện → nguồn điện → tải tiêu thụ.",
-      "tải tiêu thụ → lưới điện → nguồn điện."
-    ],
-    "a": "nguồn điện → lưới điện → tải tiêu thụ."
-  },
-  {
-    "q": "Vì sao điện phải truyền ở điện áp cao?",
-    "options": [
-      "Giảm tổn thất điện năng trên đường dây.",
-      "Tăng tiêu thụ điện.",
-      "Giảm công suất nhà máy.",
-      "Làm tăng điện trở."
-    ],
-    "a": "Giảm tổn thất điện năng trên đường dây."
-  },
-  {
-    "q": "Trong thực tế, điện từ nhà máy điện trước khi đến hộ dân phải qua",
-    "options": [
-      "máy phát → tivi → bóng đèn.",
-      "trạm biến áp và lưới điện.",
-      "pin mặt trời.",
-      "động cơ điện."
-    ],
-    "a": "trạm biến áp và lưới điện."
-  },
-  {
-    "q": "Lưới điện phân phối có nhiệm vụ",
-    "options": [
-      "truyền điện từ nhà máy ra quốc tế.",
-      "sản xuất điện.",
-      "lưu trữ điện năng.",
-      "đưa điện đến người tiêu dùng."
-    ],
-    "a": "đưa điện đến người tiêu dùng."
-  },
-  {
-    "q": "Sự khác nhau chính giữa truyền tải và phân phối điện là",
-    "options": [
-      "công suất nhà máy.",
-      "màu dây điện.",
-      "cấp điện áp và phạm vi cung cấp.",
-      "loại bóng đèn."
-    ],
-    "a": "cấp điện áp và phạm vi cung cấp."
-  },
-  {
-    "q": "Một khu công nghiệp sử dụng điện 22 kV. Điều này cho thấy khu vực thuộc",
-    "options": [
-      "lưới điện hạ áp.",
-      "lưới điện trung áp.",
-      "lưới điện dân dụng 0,4 kV.",
-      "thiết bị điện tử."
-    ],
-    "a": "lưới điện trung áp."
-  },
-  {
-    "q": "Trạm biến áp 110/22 kV có nhiệm vụ",
-    "options": [
-      "giảm điện áp từ 110 xuống 22 kV.",
-      "tăng điện áp từ 22 lên 110 kV.",
-      "tạo ra điện năng.",
-      "tiêu thụ điện năng."
-    ],
-    "a": "giảm điện áp từ 110 xuống 22 kV."
-  },
-  {
-    "q": "Trong hệ thống điện, nếu không có lưới điện thì",
-    "options": [
-      "điện vẫn truyền ổn định.",
-      "điện không thể truyền đến nơi tiêu thụ.",
-      "nhà máy điện dừng hoạt động.",
-      "điện tự lưu trữ."
-    ],
-    "a": "điện không thể truyền đến nơi tiêu thụ."
-  },
-  {
-    "q": "Việc sử dụng điện 0,4 kV trong gia đình nhằm",
-    "options": [
-      "tăng tổn thất điện.",
-      "tăng điện áp truyền tải.",
-      "đảm bảo an toàn cho người dùng.",
-      "thay thế trạm biến áp."
-    ],
-    "a": "đảm bảo an toàn cho người dùng."
-  },
-  {
-    "q": "Trong thực tế, trung tâm điều độ hệ thống điện có vai trò",
-    "options": [
-      "sản xuất điện.",
-      "tiêu thụ điện.",
-      "sửa bóng đèn.",
-      "điều phối, vận hành hệ thống điện quốc gia. VẬN DỤNG"
-    ],
-    "a": "điều phối, vận hành hệ thống điện quốc gia. VẬN DỤNG"
-  },
-  {
-    "q": "Một khu đô thị mới cần cấp điện ổn định, giải pháp phù hợp là",
-    "options": [
-      "chỉ dùng pin mặt trời cá nhân.",
-      "kết nối vào lưới điện phân phối.",
-      "ngắt hệ thống điện quốc gia.",
-      "dùng máy phát nhỏ lẻ."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Khi truyền tải điện đi xa, người ta tăng điện áp nhằm",
-    "options": [
-      "giảm dòng điện.",
-      "tăng tổn thất.",
-      "tăng nhiệt dây dẫn.",
-      "giảm hiệu suất."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Một nhà máy điệm muốn giảm chi phí truyền tải điện nên",
-    "options": [
-      "giảm điện áp truyền tải.",
-      "ngắt hệ thống.",
-      "tăng điện áp truyền tải.",
-      "dùng điện pin."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Trong gia đình, thiết bị nào thuộc tải tiêu thụ?",
-    "options": [
-      "Bóng đèn.",
-      "Trạm biến áp.",
-      "Đường dây 110 kV.",
-      "Nhà máy điện."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Một quốc gia muốn tối ưu hệ thống điện, giải pháp quan trọng nhất là",
-    "options": [
-      "tăng số bóng đèn.",
-      "phát triển đồng bộ nguồn – lưới – tải.",
-      "giảm nhà máy điện.",
-      "bỏ trạm biến áp."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Một khu vực miền núi xa trung tâm gặp tình trạng điện yếu do đường dây dài. Giải pháp kỹ thuật hợp lí là",
-    "options": [
-      "giảm điện áp truyền tải.",
-      "bỏ điện lưới.",
-      "chỉ dùng điện pin.",
-      "tăng điện áp truyền tải và dùng trạm biến áp trung gian."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Khi điện áp từ 220 kV giảm xuống 22 kV, thiết bị thực hiện là",
-    "options": [
-      "máy phát điện.",
-      "trạm biến áp hạ áp.",
-      "bóng đèn.",
-      "động cơ."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Việc phân bố điện năng hợp lí trong hệ thống điện giúp",
-    "options": [
-      "tăng mất mát điện.",
-      "giảm sản xuất.",
-      "ngắt điện.",
-      "đảm bảo ổn định hệ thống."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Nếu phụ tải tăng đột ngột, hệ thống điện cần",
-    "options": [
-      "điều độ và cân bằng nguồn điện.",
-      "tắt toàn bộ hệ thống.",
-      "giảm điện áp về 0.",
-      "bỏ lưới điện."
-    ],
-    "a": ""
-  },
-  {
-    "q": "Vai trò quan trọng nhất của hệ thống điện quốc gia là",
-    "options": [
-      "cung cấp điện ổn định cho sản xuất và đời sống.",
-      "chỉ phục vụ nhà máy điện.",
-      "lưu trữ điện năng.",
-      "tạo ra ánh sáng"
-    ],
-    "a": ""
-  },
-  {
-    "q": "Trong sơ đồ hệ thống điện quốc gia, trình tự đúng là:",
     "img": "exercises/007/images/C118.png",
     "options": [
       "nguồn điện → tải tiêu thụ → lưới điện.",
@@ -1282,7 +1082,7 @@
       "truyền tải điện năng đi xa.",
       "lưu trữ điện năng trong pin."
     ],
-    "a": "biến đổi điện năng thành cơ năng."
+    "a": "biến đổi các dạng năng lượng khác thành điện năng."
   },
   {
     "q": "Thiết bị chính tạo ra điện năng trong nhà máy điện là",
@@ -2457,7 +2257,7 @@
   {
     "q": "Một máy bơm nước gia đình có công suất 1320 W, điện áp 220 V, hệ số công suất cosφ = 0,8. Dây dẫn sử dụng bằng đồng với mật độ dòng điện cho phép J = 6 A/mm². Chọn dây dẫn có tiết diện là",
     "options": ["0,5 mm².", "0,75 mm².", "1,5 mm².", "2,5 mm²."],
-    "a": "2,5 mm²."
+    "a": "1,5 mm²."
   },
   {
     "q": "Khi chọn dây dẫn cho bếp điện công suất lớn, cần ưu tiên yếu tố nào?",
@@ -2603,7 +2403,7 @@
       "Dây 6,0 mm²; aptomat 20 A.",
       "Dây 4,0 mm²; aptomat 25 A"
     ],
-    "a": "Dây 4,0 mm²; aptomat 25 A"
+    "a": "Dây 4,0 mm²; aptomat 32 A."
   },
   {
     "q": "Công tắc thường dùng trong mạch điều khiển đèn hai vị trí trong gia đình là loại",
