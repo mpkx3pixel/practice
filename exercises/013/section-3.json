@@ -1,0 +1,34 @@
+[
+  {
+    "q": "Thực hiện các thí nghiệm sau:\nThí nghiệm 1: Cho vài giọt nước bromine vào ống nghiệm đựng dung dịch aniline.\nThí nghiệm 2: Cho dung dịch ethylamine vào ống nghiệm đựng dung dịch nitrous acid.\nThí nghiệm 3: Cho dung dịch methylamine vào ống nghiệm đựng dung dịch iron(III) chloride.\nThí nghiệm 4: Cho lượng dư dung dịch methylamine vào ống nghiệm đựng dung dịch copper(II) sulfate.\nHãy gán số thứ tự thí nghiệm và sắp xếp thành một dãy số (ví dụ: 1234, 4231,...) theo hiện tượng quan sát được: xuất hiện khí không màu, xuất hiện kết tủa màu nâu đỏ, xuất hiện kết tủa màu trắng, tạo thành dung dịch màu xanh lam.",
+    "a": "2314"
+  },
+  {
+    "q": "Cho các polymer sau: polyethylene, poly(methyl methacrylate), nylon-6, polyisoprene, poly(phenol formaldehyde), cellulose triacetate. Có bao nhiêu polymer thuộc loại chất dẻo?",
+    "a": "3"
+  },
+  {
+    "q": "Cho biết sức điện động chuẩn của các pin sau:\nPin điện hoá | X-Y | T-Z | Y-Z\nSức điện động chuẩn (V) | 0,32 | 0,59 | 0,78\nTính sức điện động chuẩn của pin X-T, lấy đơn vị là Volt (V). (Kết quả làm tròn đến hàng phần trăm)",
+    "a": "0,51"
+  },
+  {
+    "q": "Thể tích dung dịch HNO3 67,5% (khối lượng riêng là 1,5 g/mL) cần dùng để tác dụng với cellulose tạo thành 89,1 kg cellulose trinitrate là bao nhiêu lít? (Biết lượng HNO3 bị hao hụt là 20%.)",
+    "a": "70"
+  },
+  {
+    "q": "Cho các phát biểu sau về protein:\n(1) Protein bị đông tụ khi đun nóng hoặc khi cho thêm các acid, kiềm mạnh.\n(2) Thủy phân hoàn toàn protein đơn giản thu được các α-amino acid.\n(3) Khi nhỏ dung dịch HNO3 đặc vào lòng trắng trứng sẽ xuất hiện kết tủa màu vàng.\n(4) Protein hoà tan kết tủa Cu(OH)2 trong môi trường kiềm tạo dung dịch có màu tím đặc trưng.\nSố phát biểu đúng là bao nhiêu?",
+    "a": "4"
+  },
+  {
+    "q": "Cho các chất: (1) propyl alcohol, (2) methyl formate, (3) propylamine, (4) acetic acid. Sắp xếp các chất trên theo thứ tự tăng dần nhiệt độ sôi. (Viết số thứ tự các chất thành dãy 4 số, ví dụ: 1234, 1243…)",
+    "a": "2314"
+  },
+  {
+    "q": "Cho dãy các polymer: amylopectin, polypropylene, polybutadiene, cellulose triacetate, poly(phenol formaldehyde), protein. Số polymer tổng hợp trong dãy trên là bao nhiêu?",
+    "a": "3"
+  },
+  {
+    "q": "Thực hiện các thí nghiệm hóa học được đánh số thứ tự từ 1 đến 4 như sau:\n(1) Cho 2 mL dung dịch glucose vào ống nghiệm chứa Cu(OH)2. Lắc đều ống nghiệm.\n(2) Cho vào ống nghiệm 1 mL dung dịch hồ tinh bột, thêm vài giọt dung dịch I2 trong KI. Lắc đều ống nghiệm.\n(3) Cho vào ống nghiệm 1 mL dung dịch aniline. Thêm tiếp từ từ 0,5 mL nước bromine, vừa thêm vừa lắc.\n(4) Cho vài giọt dung dịch HNO3 đặc vào ống nghiệm chứa 2 mL dung dịch lòng trắng trứng.\nGán số thứ tự thí nghiệm theo hiện tượng quan sát được sau thí nghiệm: xuất hiện kết tủa vàng, xuất hiện kết tủa trắng, xuất hiện dung dịch màu xanh lam, xuất hiện dung dịch màu xanh tím và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 3124, 1234, ...).",
+    "a": "4312"
+  }
+]

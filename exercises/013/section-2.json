@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Câu 1. Giá trị pH mà khi đó amino acid có nồng độ ion lưỡng cực là cực đại được gọi là điểm đẳng điện (kí hiệu là pI). Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, còn khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion. Khi đặt trong một điện trường, dạng anion sẽ di chuyển về cực dương còn dạng cation sẽ di chuyển về cực âm. Tính chất này được gọi là tính điện di và được dùng để tách, tinh chế amino acid ra khỏi hỗn hợp của chúng.\nCho các giá trị pI của các chất sau:\nChất | glycine | glutamic acid | lysine\npI | 6,0 | 3,2 | 9,7",
+    "items": [
+      {
+        "t": "a) Phân tử glycine có chứa một nhóm carboxyl (-COOH) và một nhóm amino (-NH2).",
+        "a": true
+      },
+      {
+        "t": "b) Hiện tượng điện di phụ thuộc vào bản chất của amino acid và pH của môi trường.",
+        "a": true
+      },
+      {
+        "t": "c) Tại pH = 6 không thể tách ba chất trên ra khỏi hỗn hợp.",
+        "a": false
+      },
+      {
+        "t": "d) Ở pH = 9,7 glycine và glutamic acid đều di chuyển về cực dương, trong khi lysine đứng yên.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 2. Poly(ethylene terephthalate) (viết tắt là PET) là một polymer được điều chế từ terephthalic acid và ethylene glycol. PET được sử dụng để sản xuất tơ, chai đựng nước uống, hộp đựng thực phẩm. Để thuận lợi cho việc nhận biết, sử dụng và tái chế thì các đồ nhựa làm từ vật liệu chứa PET thường được in kí hiệu như hình bên.",
+    "img": "exercises/013/images/pet_logo.png",
+    "items": [
+      {
+        "t": "a) PET thuộc loại polyamide.",
+        "a": false
+      },
+      {
+        "t": "b) Tơ được chế tạo từ PET thuộc loại tơ nhân tạo.",
+        "a": false
+      },
+      {
+        "t": "c) Trong một mắt xích PET, phần trăm khối lượng carbon là 57,14%.",
+        "a": false
+      },
+      {
+        "t": "d) Phản ứng tổng hợp PET từ terephthalic acid và ethylene glycol thuộc loại phản ứng trùng ngưng.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 3. Cho cấu tạo của pin Galvani Zn-Cu như hình dưới:\nCho thế điện cực chuẩn E0 của các cặp oxy hóa – khử:\nZn2+/Zn = –0,76 V; Cu2+/Cu = +0,34 V",
+    "img": "exercises/013/images/pin_zn_cu.png",
+    "items": [
+      {
+        "t": "a) Thanh Zn là cực dương (cathode) và thanh Cu là cực âm (anode).",
+        "a": false
+      },
+      {
+        "t": "b) Phản ứng xảy ra trong pin là: Zn(s) + Cu2+(aq) → Zn2+(aq) + Cu(s).",
+        "a": true
+      },
+      {
+        "t": "c) Khi Zn(s) hoặc Cu2+(aq) hết thì phản ứng trong pin sẽ ngừng lại.",
+        "a": true
+      },
+      {
+        "t": "d) Sức điện động của pin ở điều kiện chuẩn là 0,32 V.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 4. Polymer là những hợp chất hữu cơ được ứng dụng rộng rãi để tạo nên các vật liệu thiết yếu như chất dẻo, tơ, cao su và keo dán.",
+    "items": [
+      {
+        "t": "a) Tơ là những vật liệu polymer dạng sợi dài, mảnh với độ bền nhất định và có tính đàn hồi.",
+        "a": true
+      },
+      {
+        "t": "b) Tơ được phân loại gồm: tơ tự nhiên (tơ tằm, bông,…), tơ tổng hợp (tơ capron, tơ nitron,…) và tơ bán tổng hợp (tơ cellulose acetate, tơ visco,…).",
+        "a": true
+      },
+      {
+        "t": "c) Keo dán urea-formaldehyde kém bền với dầu mỡ và thường dùng để dán các vật liệu bằng gỗ, chất dẻo.",
+        "a": false
+      },
+      {
+        "t": "d) Cao su buna được điều chế bằng phản ứng trùng ngưng buta-1,3-diene.",
+        "a": false
+      }
+    ]
+  }
+]

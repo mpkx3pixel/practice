@@ -295,6 +295,32 @@
           "file_path": "exercises/012/section-14.json"
         }
       ]
+    },
+    {
+      "id": "013",
+      "hidden": false,
+      "subject": "Hóa học",
+      "title": "Đề thử CK1-6 - 2026",
+      "short_description": "Hóa học 12 – Ôn tập CK1 (TN1)",
+      "note": "Đề gốc không có đáp án, đáp án được tự giải. Đã lược bỏ 1 dòng sót lại của đề bài bị thiếu trong file gốc: “nhiên methane chiếm 95% và hiệu suất phản ứng cả quá trình là 80%, (kết quả làm tròn đến phần nguyên).” và sửa “032(V)” thành “0,32 V”.",
+      "total_questions": 30,
+      "sections": [
+        {
+          "title": "Phần I: Trắc nghiệm nhiều phương án lựa chọn",
+          "number_of_questions": 18,
+          "file_path": "exercises/013/section-1.json"
+        },
+        {
+          "title": "Phần II: Trắc nghiệm đúng sai",
+          "number_of_questions": 4,
+          "file_path": "exercises/013/section-2.json"
+        },
+        {
+          "title": "Phần III: Câu trắc nghiệm yêu cầu trả lời ngắn",
+          "number_of_questions": 8,
+          "file_path": "exercises/013/section-3.json"
+        }
+      ]
     }
   ]
 }
