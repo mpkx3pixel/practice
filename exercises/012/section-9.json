@@ -1,0 +1,352 @@
+[
+  {
+    "q": "Một trong những địa phương giành được chính quyền sớm nhất trong Tổng khởi nghĩa tháng Tám năm 1945 là",
+    "options": [
+      "Hà Tiên.",
+      "Quảng Nam.",
+      "Sài Gòn.",
+      "Đồng Nai Thượng."
+    ],
+    "a": "Quảng Nam."
+  },
+  {
+    "q": "Một trong những địa phương giành chính quyền sau cùng trong Tổng khởi nghĩa tháng Tám năm 1945 là",
+    "options": [
+      "Bắc Giang.",
+      "Hải Dương.",
+      "Hà Tĩnh.",
+      "Hà Tiên."
+    ],
+    "a": "Hà Tiên."
+  },
+  {
+    "q": "Ngày 13 - 8 - 1945, Trung ương Đảng và Tổng bộ Việt Minh đã thông qua quyết định nào dưới đây?",
+    "options": [
+      "Phát lệnh Tổng khởi nghĩa trong cả nước.",
+      "Chỉ khởi nghĩa giành chính quyền ở Hà Nội.",
+      "Phát động cao trào kháng Nhật cứu nước.",
+      "Thống nhất các lực lượng vũ trang cả nước."
+    ],
+    "a": "Phát lệnh Tổng khởi nghĩa trong cả nước."
+  },
+  {
+    "q": "Hội nghị toàn quốc của Đảng Cộng sản Đông Dương họp ở Tân Trào (14 - 15/8/1945) đã thông qua kế hoạch nào sau đây?",
+    "options": [
+      "Kế hoạch thống nhất các lực lượng vũ trang.",
+      "Kế hoạch chỉ khởi nghĩa ở Hà Nội.",
+      "Kế hoạch lãnh đạo toàn dân Tổng khởi nghĩa.",
+      "Kế hoạch kéo dài đấu tranh đến năm 1946."
+    ],
+    "a": "Kế hoạch lãnh đạo toàn dân Tổng khởi nghĩa."
+  },
+  {
+    "q": "Nội dung nào sau đây là điều kiện khách quan thuận lợi cho Cách mạng tháng Tám nổ ra?",
+    "options": [
+      "Chiến tranh thế giới thứ hai mới bùng nổ.",
+      "Phát xít Nhật mạnh lên, chiếm thêm lãnh thổ.",
+      "Phe Đồng minh giành thắng lợi, phát xít Nhật bị đánh bại.",
+      "Quân Đồng minh đã vào giải giáp Nhật ở Đông Dương."
+    ],
+    "a": "Phe Đồng minh giành thắng lợi, phát xít Nhật bị đánh bại."
+  },
+  {
+    "q": "Thời cơ khách quan thuận lợi trực tiếp của Cách mạng tháng Tám là sự kiện nào sau đây?",
+    "options": [
+      "Phát xít Nhật đầu hàng Đồng minh vô điều kiện (15-8-1945).",
+      "Nhật đảo chính lật đổ Pháp ở Đông Dương (9-3-1945).",
+      "Mỹ ném hai quả bom nguyên tử xuống Nhật (6, 9-8-1945).",
+      "Đức đầu hàng quân Đồng minh vô điều kiện (5-1945)."
+    ],
+    "a": "Phát xít Nhật đầu hàng Đồng minh vô điều kiện (15-8-1945)."
+  },
+  {
+    "q": "Sự kiện nào sau đây đánh dấu nước Việt Nam Dân chủ Cộng hòa được thành lập?",
+    "options": [
+      "Đại hội Quốc dân họp ở Tân Trào (8-1945).",
+      "Hội nghị toàn quốc của Đảng họp (8-1945).",
+      "Tổng tuyển cử bầu Quốc hội đầu tiên (1-1946).",
+      "Hồ Chí Minh đọc Tuyên ngôn Độc lập (2-9-1945)."
+    ],
+    "a": "Hồ Chí Minh đọc Tuyên ngôn Độc lập (2-9-1945)."
+  },
+  {
+    "q": "Theo quy định của Hội nghị Pốt-đam (1945), quân đội nước nào vào giải giáp quân Nhật ở Đông Dương từ phía nam vĩ tuyến 16 trở vào?",
+    "options": [
+      "Pháp.",
+      "Anh.",
+      "Đức.",
+      "Mỹ."
+    ],
+    "a": "Anh."
+  },
+  {
+    "q": "Ngày 9-8-1945, quân đội Liên Xô tham chiến chống Nhật ở châu Á khi tấn công",
+    "options": [
+      "quân Đức ở Béc-lin.",
+      "quân Nhật ở Đông Dương.",
+      "tàn dư phát xít Đức.",
+      "đạo quân Quan Đông của Nhật."
+    ],
+    "a": "đạo quân Quan Đông của Nhật."
+  },
+  {
+    "q": "Trước khi Cách mạng tháng Tám nổ ra, lực lượng thân Nhật nào sau đây tồn tại ở Việt Nam?",
+    "options": [
+      "Chính phủ kháng chiến Phun-rô.",
+      "Chính phủ Trần Trọng Kim.",
+      "Nhà nước Tin Lành Đề-ga.",
+      "Chính phủ Ngô Đình Diệm."
+    ],
+    "a": "Chính phủ Trần Trọng Kim."
+  },
+  {
+    "q": "Tổ chức cách mạng nào sau đây đã lãnh đạo nhân dân ta tiến hành Cách mạng tháng Tám năm 1945 giành thắng lợi?",
+    "options": [
+      "Đảng Lao động Việt Nam.",
+      "Việt Nam Quốc dân đảng.",
+      "Đảng Cộng sản Đông Dương.",
+      "Đại Việt Quốc dân đảng."
+    ],
+    "a": "Đảng Cộng sản Đông Dương."
+  },
+  {
+    "q": "Hình thức đấu tranh nào sau đây KHÔNG được tiến hành trong Tổng khởi nghĩa tháng Tám (1945)?",
+    "options": [
+      "Đấu tranh nghị trường.",
+      "Đấu tranh vũ trang.",
+      "Đấu tranh chính trị.",
+      "Đấu tranh binh vận."
+    ],
+    "a": "Đấu tranh nghị trường."
+  },
+  {
+    "q": "Trước khi Tổng khởi nghĩa tháng Tám (1945) nổ ra, Đảng Cộng sản Đông Dương đã xây dựng được căn cứ địa cách mạng nào sau đây?",
+    "options": [
+      "Việt Bắc.",
+      "Tây Bắc.",
+      "Nam Bộ.",
+      "Tây Nguyên."
+    ],
+    "a": "Việt Bắc."
+  },
+  {
+    "q": "Cuộc tập dượt đầu tiên chuẩn bị cho Cách mạng tháng Tám (1945) là",
+    "options": [
+      "phong trào Đông Du.",
+      "phong trào Cần Vương.",
+      "phong trào cách mạng 1930 - 1931.",
+      "phong trào dân chủ 1936 - 1939."
+    ],
+    "a": "phong trào cách mạng 1930 - 1931."
+  },
+  {
+    "q": "Một trong những nguyên nhân khách quan dẫn tới thắng lợi của Cách mạng tháng Tám (1945) là",
+    "options": [
+      "sự chuẩn bị của Đảng trong 15 năm.",
+      "những thắng lợi của phe Đồng minh.",
+      "tinh thần đoàn kết của nhân dân.",
+      "sự giúp đỡ trực tiếp của Liên Xô."
+    ],
+    "a": "những thắng lợi của phe Đồng minh."
+  },
+  {
+    "q": "Hành động thể hiện sự nhạy bén, kịp thời của Đảng Cộng sản Đông Dương trước chuyển biến của tình hình thế giới giữa tháng 8-1945 là",
+    "options": [
+      "thành lập Việt Nam Giải phóng quân.",
+      "phát động cao trào kháng Nhật cứu nước.",
+      "thành lập Khu giải phóng Việt Bắc.",
+      "lập Ủy ban Khởi nghĩa toàn quốc, ra Quân lệnh số 1."
+    ],
+    "a": "lập Ủy ban Khởi nghĩa toàn quốc, ra Quân lệnh số 1."
+  },
+  {
+    "q": "Đại hội Quốc dân họp ở Tân Trào (16 - 17/8/1945) đã thể hiện",
+    "options": [
+      "cuộc Tổng khởi nghĩa đã thắng lợi trong cả nước.",
+      "ý chí thống nhất, đoàn kết và nguyện vọng của toàn dân.",
+      "quyết tâm phối hợp quân Đồng minh đánh phát xít.",
+      "sự thỏa hiệp giữa các lực lượng chính trị."
+    ],
+    "a": "ý chí thống nhất, đoàn kết và nguyện vọng của toàn dân."
+  },
+  {
+    "q": "Trong Tổng khởi nghĩa tháng Tám năm 1945, thắng lợi ở Hà Nội, Huế, Sài Gòn có ý nghĩa",
+    "options": [
+      "Tổng khởi nghĩa đã giành thắng lợi hoàn toàn.",
+      "Cách mạng tháng Tám đã kết thúc thắng lợi.",
+      "đây là các cuộc khởi nghĩa duy nhất thành công.",
+      "ảnh hưởng lớn và quyết định đến các địa phương trong cả nước."
+    ],
+    "a": "ảnh hưởng lớn và quyết định đến các địa phương trong cả nước."
+  },
+  {
+    "q": "Thời cơ Tổng khởi nghĩa tháng Tám được xác định trong khoảng thời gian từ khi",
+    "options": [
+      "Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương.",
+      "Nhật đảo chính Pháp đến khi Nhật đầu hàng Đồng minh.",
+      "Mỹ tuyên chiến với Nhật đến khi Đức đầu hàng.",
+      "Đức đầu hàng đến trước khi Mỹ ném bom nguyên tử."
+    ],
+    "a": "Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương."
+  },
+  {
+    "q": "Sự kiện nào dưới đây đánh dấu chế độ phong kiến ở Việt Nam sụp đổ hoàn toàn?",
+    "options": [
+      "Giành được chính quyền ở Hà Nội (19-8-1945).",
+      "Khởi nghĩa thắng lợi ở Huế (23-8-1945).",
+      "Vua Bảo Đại tuyên bố thoái vị (30-8-1945).",
+      "Tuyên ngôn Độc lập được đọc (2-9-1945)."
+    ],
+    "a": "Vua Bảo Đại tuyên bố thoái vị (30-8-1945)."
+  },
+  {
+    "q": "Thắng lợi nào của nhân dân Việt Nam đã góp phần xóa bỏ chủ nghĩa phát xít trên thế giới?",
+    "options": [
+      "Hiệp định Giơ-ne-vơ được ký kết (1954).",
+      "Hiệp định Pa-ri được ký kết (1973).",
+      "Cách mạng tháng Tám năm 1945.",
+      "Chiến thắng Điện Biên Phủ (1954)."
+    ],
+    "a": "Cách mạng tháng Tám năm 1945."
+  },
+  {
+    "q": "Nguyên nhân nào sau đây là nhân tố quyết định dẫn tới thắng lợi của Tổng khởi nghĩa tháng Tám (1945)?",
+    "options": [
+      "Sự lãnh đạo sáng suốt của Đảng.",
+      "Tinh thần đoàn kết quốc tế vô sản.",
+      "Việc Nhật đầu hàng quân Đồng minh.",
+      "Thắng lợi của Hồng quân Liên Xô."
+    ],
+    "a": "Sự lãnh đạo sáng suốt của Đảng."
+  },
+  {
+    "q": "Một trong những nội dung thể hiện vai trò của Mặt trận Việt Minh đối với thắng lợi của Tổng khởi nghĩa tháng Tám (1945) là",
+    "options": [
+      "chính đảng duy nhất lãnh đạo cách mạng.",
+      "lực lượng quân sự xung kích chính.",
+      "tổ chức quốc tế hỗ trợ cách mạng",
+      "tập hợp, đoàn kết toàn dân tộc."
+    ],
+    "a": "tập hợp, đoàn kết toàn dân tộc."
+  },
+  {
+    "q": "Lực lượng nào sau đây đóng vai trò quyết định đến thắng lợi của Cách mạng tháng Tám (1945)?",
+    "options": [
+      "Lực lượng vũ trang nhân dân.",
+      "Lực lượng chính trị của quần chúng.",
+      "Đội ngũ trí thức yêu nước.",
+      "Lực lượng quân Đồng minh."
+    ],
+    "a": "Lực lượng chính trị của quần chúng."
+  },
+  {
+    "q": "Lực lượng nào sau đây đóng vai trò xung kích, hỗ trợ cho lực lượng chính trị trong Cách mạng tháng Tám (1945)?",
+    "options": [
+      "Giai cấp địa chủ.",
+      "Giai cấp tư sản mại bản.",
+      "Quân Đồng minh.",
+      "Lực lượng vũ trang."
+    ],
+    "a": "Lực lượng vũ trang."
+  },
+  {
+    "q": "Giai cấp đông đảo, hăng hái nhất tham gia Cách mạng tháng Tám (1945) là",
+    "options": [
+      "công nhân.",
+      "nông dân.",
+      "địa chủ.",
+      "tư sản mại bản."
+    ],
+    "a": "nông dân."
+  },
+  {
+    "q": "Trong Cách mạng tháng Tám (1945), nhân dân Việt Nam đã giành lại chính quyền từ trong tay kẻ thù nào?",
+    "options": [
+      "Thực dân Anh.",
+      "Thực dân Pháp.",
+      "Phát xít Nhật.",
+      "Đế quốc Mỹ."
+    ],
+    "a": "Phát xít Nhật."
+  },
+  {
+    "q": "Thắng lợi của Cách mạng tháng Tám đã có tác động như thế nào đến phong trào cách mạng thế giới?",
+    "options": [
+      "Cổ vũ phong trào giải phóng dân tộc ở nhiều nước thuộc địa.",
+      "Làm thất bại chiến lược toàn cầu của Mỹ.",
+      "Dẫn tới sự ra đời của hơn 100 quốc gia.",
+      "Xây dựng vững chắc hệ thống xã hội chủ nghĩa."
+    ],
+    "a": "Cổ vũ phong trào giải phóng dân tộc ở nhiều nước thuộc địa."
+  },
+  {
+    "q": "Giành được chính quyền ở Hà Nội, Huế, Sài Gòn có tác động quan trọng đến thắng lợi của Cách mạng tháng Tám (1945) vì nguyên nhân nào sau đây?",
+    "options": [
+      "Đây là nơi đặt cơ quan đầu não của địch.",
+      "Đây là những nơi giàu có, nhiều tài nguyên.",
+      "Lực lượng của địch ở đây bố trí rất mỏng.",
+      "Đã tiêu diệt hết quân Nhật ở các thành phố."
+    ],
+    "a": "Đây là nơi đặt cơ quan đầu não của địch."
+  },
+  {
+    "q": "Một trong những điểm giống nhau giữa Cách mạng tháng Tám (1945) ở Việt Nam và Cách mạng tháng Mười Nga (1917) là",
+    "options": [
+      "đều góp phần đánh bại chủ nghĩa phát xít.",
+      "đều xây dựng ngay chế độ xã hội chủ nghĩa.",
+      "nhân dân lao động giành chính quyền, làm chủ đất nước.",
+      "đều diễn ra khi chiến tranh thế giới đã kết thúc."
+    ],
+    "a": "nhân dân lao động giành chính quyền, làm chủ đất nước."
+  },
+  {
+    "q": "Nội dung nào sau đây là bài học kinh nghiệm trong lãnh đạo Tổng khởi nghĩa giành chính quyền năm 1945 của Đảng Cộng sản Đông Dương?",
+    "options": [
+      "Đấu tranh công khai, hợp pháp và nửa hợp pháp.",
+      "Chớp thời cơ, khởi nghĩa từng phần tiến lên Tổng khởi nghĩa.",
+      "Xây dựng lực lượng vũ trang hùng mạnh quyết định chiến trường.",
+      "Chỉ dựa vào sự giúp đỡ của lực lượng quốc tế."
+    ],
+    "a": "Chớp thời cơ, khởi nghĩa từng phần tiến lên Tổng khởi nghĩa."
+  },
+  {
+    "q": "Bài học kinh nghiệm nào sau đây được Đảng Cộng sản Đông Dương rút ra về tập hợp, tổ chức lực lượng, phân hóa và cô lập kẻ thù trong Cách mạng tháng Tám năm 1945?",
+    "options": [
+      "Tập trung đánh nhiều kẻ thù cùng một lúc.",
+      "Chỉ giải quyết yêu cầu của giai cấp công nhân.",
+      "Chỉ dựa vào lực lượng quân sự chuyên nghiệp.",
+      "Lập mặt trận thống nhất rộng rãi trên cơ sở liên minh công - nông."
+    ],
+    "a": "Lập mặt trận thống nhất rộng rãi trên cơ sở liên minh công - nông."
+  },
+  {
+    "q": "Một trong những bài học được rút ra từ Cách mạng tháng Tám năm 1945 có ý nghĩa quan trọng trong công cuộc xây dựng và phát triển đất nước hiện nay là",
+    "options": [
+      "dựa hoàn toàn vào viện trợ từ bên ngoài.",
+      "dự đoán chính xác, nhanh chóng nắm bắt thời cơ.",
+      "chỉ tập trung phát triển lực lượng vũ trang.",
+      "khép kín nền kinh tế, hạn chế hội nhập."
+    ],
+    "a": "dự đoán chính xác, nhanh chóng nắm bắt thời cơ."
+  },
+  {
+    "q": "Nhận định “Cách mạng tháng Tám là ăn may, là lấp lỗ trống quyền lực” đúng hay sai? Vì sao?",
+    "options": [
+      "Đúng, vì khi đó chưa hề có chính quyền nào hợp pháp.",
+      "Đúng, vì Nhật đã đầu hàng, Đồng minh chưa vào Đông Dương.",
+      "Sai, vì cách mạng nhận được sự hỗ trợ của phe Đồng minh.",
+      "Sai, vì Đảng và nhân dân đã chuẩn bị chu đáo suốt 15 năm."
+    ],
+    "a": "Sai, vì Đảng và nhân dân đã chuẩn bị chu đáo suốt 15 năm."
+  },
+  {
+    "q": "Nhận định nào sau đây đúng về vai trò của Chủ tịch Hồ Chí Minh đối với thắng lợi của Cách mạng tháng Tám 1945?",
+    "options": [
+      "Cùng Đảng trực tiếp lãnh đạo cuộc cách mạng đến thắng lợi.",
+      "Chỉ liên hệ với Liên Xô để nhận sự giúp đỡ.",
+      "Trực tiếp chỉ huy đánh chiếm mọi cơ quan đầu não.",
+      "Chỉ chủ trì việc thông qua danh sách chính phủ."
+    ],
+    "a": "Cùng Đảng trực tiếp lãnh đạo cuộc cách mạng đến thắng lợi."
+  }
+]

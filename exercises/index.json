@@ -214,6 +214,87 @@
           "file_path": "exercises/011/section-2.json"
         }
       ]
+    },
+    {
+      "id": "012",
+      "hidden": false,
+      "subject": "Lịch sử",
+      "title": "Hệ thống trắc nghiệm 12 - HK1",
+      "short_description": "Lịch sử 12 – Học kì I (có đáp án)",
+      "note": "File gốc thiếu đáp án ở Chủ đề 2 Câu 26, Chủ đề 4 Câu 38, Chủ đề 7 Câu 13 (trắc nghiệm) và Chủ đề 1 Câu 5 (đúng/sai); đã ghi đáp án theo kiến thức bản thân.",
+      "total_questions": 292,
+      "sections": [
+        {
+          "title": "Chủ đề 1: LIÊN HỢP QUỐC – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/012/section-1.json"
+        },
+        {
+          "title": "Chủ đề 1: LIÊN HỢP QUỐC – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 5,
+          "file_path": "exercises/012/section-2.json"
+        },
+        {
+          "title": "Chủ đề 2: TRẬT TỰ THẾ GIỚI TRONG CHIẾN TRANH LẠNH – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 33,
+          "file_path": "exercises/012/section-3.json"
+        },
+        {
+          "title": "Chủ đề 2: TRẬT TỰ THẾ GIỚI TRONG CHIẾN TRANH LẠNH – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 3,
+          "file_path": "exercises/012/section-4.json"
+        },
+        {
+          "title": "Chủ đề 3: TRẬT TỰ THẾ GIỚI SAU CHIẾN TRANH LẠNH – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 31,
+          "file_path": "exercises/012/section-5.json"
+        },
+        {
+          "title": "Chủ đề 3: TRẬT TỰ THẾ GIỚI SAU CHIẾN TRANH LẠNH – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 5,
+          "file_path": "exercises/012/section-6.json"
+        },
+        {
+          "title": "Chủ đề 4: ASEAN – NHỮNG CHẶNG ĐƯỜNG LỊCH SỬ – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 63,
+          "file_path": "exercises/012/section-7.json"
+        },
+        {
+          "title": "Chủ đề 4: ASEAN – NHỮNG CHẶNG ĐƯỜNG LỊCH SỬ – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 7,
+          "file_path": "exercises/012/section-8.json"
+        },
+        {
+          "title": "Chủ đề 5: CÁCH MẠNG THÁNG TÁM NĂM 1945 – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 35,
+          "file_path": "exercises/012/section-9.json"
+        },
+        {
+          "title": "Chủ đề 5: CÁCH MẠNG THÁNG TÁM NĂM 1945 – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 8,
+          "file_path": "exercises/012/section-10.json"
+        },
+        {
+          "title": "Chủ đề 6: CUỘC KHÁNG CHIẾN CHỐNG PHÁP (1945 – 1954) – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/012/section-11.json"
+        },
+        {
+          "title": "Chủ đề 6: CUỘC KHÁNG CHIẾN CHỐNG PHÁP (1945 – 1954) – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 4,
+          "file_path": "exercises/012/section-12.json"
+        },
+        {
+          "title": "Chủ đề 7: CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954 – 1975) – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 34,
+          "file_path": "exercises/012/section-13.json"
+        },
+        {
+          "title": "Chủ đề 7: CUỘC KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954 – 1975) – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 4,
+          "file_path": "exercises/012/section-14.json"
+        }
+      ]
     }
   ]
 }
