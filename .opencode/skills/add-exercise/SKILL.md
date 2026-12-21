@@ -121,6 +121,7 @@ python verify.py
 ### 6. Dọn dẹp và bàn giao
 
 - Xoá file tạm đã tạo (text trích xuất, thư mục media tạm...). Kiểm tra `git status --short`: chỉ còn `exercises/index.json` và `exercises/<id>/` (các file trong đúng thư mục đề).
+- **Trước khi commit: bắt buộc xoá mọi file sinh ra trong quá trình up đề (file tạm, script nháp, ảnh/section thừa).**
 - Chỉ commit khi người dùng yêu cầu. Nếu commit, dùng message ngắn theo Conventional Commits, ví dụ:
   `feat(exercises): add chemistry 12 CK1 test`
 - Báo cáo ngắn: ID, các file đã tạo/sửa, số câu từng phần, đáp án tự giải/lưu ý ở `note`, kết quả kiểm tra, commit hash (nếu có).
