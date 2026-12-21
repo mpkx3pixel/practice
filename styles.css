@@ -1199,6 +1199,52 @@ header p {
   display: none;
 }
 
+/* Light theme — override :root defaults */
+[data-theme="light"] {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-hover: #eef0f3;
+  --border: #d7dbe0;
+  --text: #1f2328;
+  --text-muted: #5c6470;
+  --accent: #4c7fe0;
+  --correct: #4c7a2f;
+  --incorrect: #b0304a;
+  --answered: #9a6b00;
+}
+
+/* Cụm điều khiển font + theme đặt trong #home-header */
+#home-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+#home-header .header-text { display: flex; flex-direction: column; gap: 4px; }
+.pref-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pref-btn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.pref-btn:hover:not(:disabled) { background: var(--surface-hover); color: var(--text); }
+.pref-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.pref-btn[data-size-label] { font-size: 0.8rem; }
+#font-size-label {
+  min-width: 42px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 480px) {
   body {
     padding: 32px 16px;

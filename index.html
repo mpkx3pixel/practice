@@ -1,17 +1,35 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ôn tập (bản 12TT)</title>
+  <script src="prefs.js"></script>
+  <script>
+    // Chống chớp màu: áp ngay trước khi CSS render
+    (function () {
+      var p = (window.Prefs || {}).readPrefs ? window.Prefs.readPrefs(document.cookie)
+              : { theme: 'dark', fontSize: 16 };
+      document.documentElement.dataset.theme = p.theme;
+      document.documentElement.style.fontSize = p.fontSize + 'px';
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="container">
     <section id="home-view">
       <header id="home-header">
-        <h1>Ôn tập (bản 12TT)</h1>
-        <p id="summary"></p>
+        <div class="header-text">
+          <h1>Ôn tập (bản 12TT)</h1>
+          <p id="summary"></p>
+        </div>
+        <div class="pref-controls" role="group" aria-label="Tùy chọn hiển thị">
+          <button type="button" id="font-dec-btn" class="pref-btn" aria-label="Giảm cỡ chữ">A−</button>
+          <span id="font-size-label" aria-live="polite"></span>
+          <button type="button" id="font-inc-btn" class="pref-btn" aria-label="Tăng cỡ chữ">A+</button>
+          <button type="button" id="theme-toggle-btn" class="pref-btn" aria-label="Đổi chủ đề sáng/tối">🌙</button>
+        </div>
       </header>
       <div class="filters" id="subject-filters" role="group" aria-label="Lọc theo môn"></div>
       <main class="grid" id="grid"></main>
@@ -271,6 +289,51 @@
     window.addEventListener('hashchange', route);
 
     loadExercises();
+  </script>
+  <script>
+    (function () {
+      var Prefs = window.Prefs;
+      if (!Prefs) return;
+      var root = document.documentElement;
+      var decBtn = document.getElementById('font-dec-btn');
+      var incBtn = document.getElementById('font-inc-btn');
+      var themeBtn = document.getElementById('theme-toggle-btn');
+      var sizeLabel = document.getElementById('font-size-label');
+      if (!decBtn || !incBtn || !themeBtn || !sizeLabel) return;
+
+      function current() { return Prefs.readPrefs(document.cookie); }
+
+      function apply(p) {
+        root.dataset.theme = p.theme;
+        root.style.fontSize = p.fontSize + 'px';
+        sizeLabel.textContent = p.fontSize + 'px';
+        themeBtn.textContent = p.theme === 'light' ? '☀️' : '🌙';
+        themeBtn.setAttribute('aria-label', p.theme === 'light' ? 'Chuyển sang chủ đề tối' : 'Chuyển sang chủ đề sáng');
+        decBtn.disabled = p.fontSize <= Prefs.FONT_MIN;
+        incBtn.disabled = p.fontSize >= Prefs.FONT_MAX;
+      }
+
+      apply(current());
+
+      decBtn.addEventListener('click', function () {
+        var p = current();
+        var next = Prefs.clampFontSize(p.fontSize - Prefs.FONT_STEP);
+        Prefs.setCookie('fontsize', String(next));
+        apply(current());
+      });
+      incBtn.addEventListener('click', function () {
+        var p = current();
+        var next = Prefs.clampFontSize(p.fontSize + Prefs.FONT_STEP);
+        Prefs.setCookie('fontsize', String(next));
+        apply(current());
+      });
+      themeBtn.addEventListener('click', function () {
+        var p = current();
+        var next = p.theme === 'light' ? 'dark' : 'light';
+        Prefs.setCookie('theme', next);
+        apply(current());
+      });
+    })();
   </script>
 </body>
 </html>
