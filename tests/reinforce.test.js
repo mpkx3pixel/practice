@@ -124,3 +124,29 @@ test('storage ném lỗi hoặc vắng mặt -> không ném, trả an toàn', ()
   assert.deepStrictEqual(R.loadProgress(null, NOW), { v: 1, wrong: {} });
   assert.strictEqual(R.saveProgress(undefined, R.emptyProgress()), false);
 });
+
+test('makeDeck giữ đủ phần tử, không trùng, câu score cao có xu hướng đứng trước', () => {
+  const entries = Array.from({ length: 20 }, (_, i) => ({ hash: 'h' + i }));
+  let progress = R.emptyProgress();
+  for (let i = 0; i < 10; i++) progress = R.recordResult(progress, 'h' + i, false, NOW);
+  // rng cố định: key = rng^(1/w); rng = 0.5 -> w càng lớn key càng lớn
+  const rng = () => 0.5;
+  const deck = R.makeDeck(entries, progress, rng);
+  assert.strictEqual(deck.length, 20);
+  assert.strictEqual(new Set(deck.map((e) => e.hash)).size, 20);
+  assert.deepStrictEqual(deck.slice(0, 10).map((e) => e.hash).sort(), entries.slice(0, 10).map((e) => e.hash).sort());
+  assert.strictEqual(entries[0].hash, 'h0'); // không đổi thứ tự mảng gốc
+  // rng ngẫu nhiên thật: deck vẫn là hoán vị
+  const d2 = R.makeDeck(entries, R.emptyProgress(), Math.random);
+  assert.strictEqual(new Set(d2.map((e) => e.hash)).size, 20);
+});
+
+test('insertBack chèn cách 1–5 câu, deck rỗng thì đứng một mình', () => {
+  const deck = ['a', 'b', 'c', 'd', 'e', 'f', 'g'];
+  const e = { hash: 'x' };
+  assert.deepStrictEqual(R.insertBack([], e, () => 0.99), [e]);
+  assert.deepStrictEqual(R.insertBack(deck, e, () => 0), [deck[0], e, ...deck.slice(1)]);
+  assert.deepStrictEqual(R.insertBack(deck, e, () => 0.9999), [...deck.slice(0, 5), e, ...deck.slice(5)]);
+  assert.deepStrictEqual(R.insertBack(['a'], e, () => 0.5), ['a', e]);
+  assert.strictEqual(deck.length, 7); // không mutate
+});

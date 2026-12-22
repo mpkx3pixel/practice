@@ -167,6 +167,26 @@
     return { v: VERSION, wrong };
   }
 
+  function makeDeck(entries, progress, rng) {
+    const rand = typeof rng === 'function' ? rng : Math.random;
+    return (entries || [])
+      .map((entry, i) => {
+        const weight = 1 + 2 * scoreOf(progress, entry.hash);
+        return { entry, i, key: Math.pow(rand(), 1 / weight) };
+      })
+      .sort((a, b) => (b.key - a.key) || (a.i - b.i))
+      .map((it) => it.entry);
+  }
+
+  function insertBack(deck, entry, rng) {
+    const rand = typeof rng === 'function' ? rng : Math.random;
+    const list = Array.isArray(deck) ? deck : [];
+    if (list.length === 0) return [entry];
+    const span = Math.min(5, list.length);
+    const idx = 1 + Math.floor(rand() * span);
+    return list.slice(0, idx).concat([entry], list.slice(idx));
+  }
+
   const Reinforce = {
     STORAGE_KEY,
     VERSION,
@@ -186,6 +206,8 @@
     saveProgress,
     scoreOf,
     recordResult,
+    makeDeck,
+    insertBack,
   };
 
   root.Reinforce = Reinforce;
