@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Câu 1. Cho bảng số liệu sau:\n\n| Chất | Sắt | Đồng | Chì |\n| Nhiệt độ nóng chảy (°C) | 1535 | 1084 | 327 |\n| Nhiệt nóng chảy riêng (J/kg) | 2,77 · 10⁵ | 1,80 · 10⁵ | 0,25 · 10⁵ |",
+    "items": [
+      { "t": "a) Cần nhiệt lượng 0,25 · 10⁵ J để làm nóng chảy hoàn toàn 1 kg chì ở 327°C.", "a": true },
+      { "t": "b) Sắt có nhiệt độ nóng chảy lớn nhất nên nhiệt nóng chảy riêng của nó lớn nhất.", "a": false },
+      { "t": "c) Cần nhiệt lượng 1,8 · 10⁵ J để làm nóng chảy đồng.", "a": false },
+      { "t": "d) Nhiệt dung của đồng lớn hơn của chì.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 2. Một lượng không khí có thể tích 240 cm³ chứa trong một xilanh có pittông đóng kín, diện tích tiết diện của pittông là 27 cm², áp suất của không khí trong xilanh bằng áp suất ngoài là 100 kPa (hình vẽ). Bỏ qua ma sát giữa pittông và thành xilanh. Coi quá trình là đẳng nhiệt. Dịch chuyển pittông một đoạn bằng 2 cm theo chiều làm thể tích khí tăng. (Hình vẽ: Xilanh nằm ngang tiết diện S, pittông dịch chuyển đoạn h, có lực F kéo)",
+    "items": [
+      { "t": "a) Có thể áp dụng định luật Boyle cho quá trình biến đổi trạng thái này.", "a": true },
+      { "t": "b) Sau khi dịch chuyển thì thể tích của khí lúc này là 294 cm³.", "a": true },
+      { "t": "c) Sau khi dịch chuyển thì áp suất của khí lúc này là (40/49) · 10⁵ Pa.", "a": true },
+      { "t": "d) Lực cần tác dụng vào pittông để nó cân bằng là 46,95 N.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 3. Trên hình vẽ biểu diễn đồ thị đông đặc của một chất lỏng có khối lượng 100 g. (Hình vẽ: Đồ thị Nhiệt độ (°C) theo Nhiệt lượng (kJ), đoạn đi từ (0; 10) xuống điểm A, đi ngang ở -20°C đoạn AB ứng với nhiệt lượng từ x đến 10, sau đó giảm xuống -40°C tại C ứng với nhiệt lượng 25 kJ)",
+    "items": [
+      { "t": "a) Nhiệt dung riêng của chất lỏng bằng 2000 J/(kg.K).", "a": true },
+      { "t": "b) Nhiệt lượng của chất lỏng trên tỏa ra để hạ nhiệt độ từ -20°C xuống -40°C là 6000 J.", "a": false },
+      { "t": "c) Đoạn AB biểu diễn quá trình hạ nhiệt độ của chất lỏng, đoạn BC biểu diễn quá trình đông đặc của chất lỏng.", "a": false },
+      { "t": "d) Giá trị x = 6.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 4. Cho các phát biểu về đường đẳng nhiệt như sau:",
+    "items": [
+      { "t": "a) Đường đẳng nhiệt trong hệ tọa độ (V, T) là một đoạn thẳng song song với trục OT.", "a": false },
+      { "t": "b) Đường đẳng nhiệt trong hệ tọa độ (p, V) là một cung hypebol.", "a": true },
+      { "t": "c) Ứng ứng với các nhiệt độ khác nhau của cùng một lượng khí có các đường đẳng nhiệt là giống nhau.", "a": false },
+      { "t": "d) Đường đẳng nhiệt trong hệ tọa độ (p, T) là một đoạn thẳng vuông góc với trục OT.", "a": true }
+    ]
+  }
+]

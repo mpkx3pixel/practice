@@ -1,0 +1,22 @@
+[
+  {
+    "q": "Có 100 g chì được truyền nhiệt lượng 260 J thì tăng nhiệt độ từ 15°C lên 35°C. Tìm nhiệt dung riêng của chì theo J/(kg.K) (viết kết quả làm tròn đến chữ số hàng đơn vị).",
+    "a": "130"
+  },
+  {
+    "q": "Một lượng khí xác định biến đổi từ trạng thái (1) sang trạng thái (2) được biểu diễn trên hệ tọa độ p - V như hình bên. Trong quá trình biến đổi đó, độ giảm nhiệt độ khối khí bằng bao nhiêu phần trăm so với nhiệt độ ban đầu (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "62,4"
+  },
+  {
+    "q": "Thả đồng thời hai vật là 0,2 kg sắt ở 15°C và 450 g đồng ở nhiệt độ 25°C vào 150 g nước ở nhiệt độ 80°C. Biết rằng sự hao phí nhiệt vì môi trường là không đáng kể và nhiệt dung riêng của sắt, đồng, nước lần lượt bằng 460 J/(kg.K), 400 J/(kg.K) và 4200 J/(kg.K). Khi cân bằng, nhiệt độ của hệ mấy °C (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "2070"
+  },
+  {
+    "q": "Một người cọ xát một tấm sắt có khối lượng 150 g trên một tấm đá mài. Sau một khoảng thời gian, miếng sắt nóng thêm 12°C. Biết nhiệt dung riêng của sắt là 460 J/(kg.K). Giả sử rằng 40% công đó được dùng để làm nóng miếng sắt, công mà người này đã thực hiện là bao nhiêu J (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "900"
+  },
+  {
+    "q": "Cho đồ thị biểu diễn sự thay đổi nhiệt độ của khối chất lỏng theo nhiệt lượng cung cấp có dạng hình bên. Biết nhiệt dung riêng của chất lỏng đó 2500 J/(kg.K). Nhiệt hoá hơi của chất lỏng này là a (kJ/kg). Giá trị của a (viết kết quả làm tròn đến chữ số hàng đơn vị)? (Hình vẽ: Đồ thị nhiệt độ tăng từ 20°C lên 80°C tại điểm A ứng với nhiệt lượng 180 kJ, sau đó đi ngang đoạn AB ứng với nhiệt lượng đến 1260 kJ)",
+    "a": "66,9"
+  }
+]

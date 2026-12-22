@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Đẩy pittông của một xilanh đủ chậm để nén lượng khí chứa trong xilanh sao cho thể tích của lượng khí này giảm đi 4 lần. Khi đó áp suất của khí trong xilanh:",
+    "options": [
+      "giảm 2 lần.",
+      "tăng 2 lần.",
+      "tăng 4 lần.",
+      "không thay đổi."
+    ],
+    "a": "tăng 4 lần."
+  },
+  {
+    "q": "Các tính chất nào sau đây không phải là tính chất của các phân tử chất lỏng?",
+    "options": [
+      "Chuyển động hỗn loạn không ngừng theo mọi phương.",
+      "Hình dạng phụ thuộc bình chứa.",
+      "Lực tương tác phân tử lớn hơn chất khí.",
+      "Lực tương tác phân tử nhỏ hơn chất rắn."
+    ],
+    "a": "Lực tương tác phân tử nhỏ hơn chất rắn."
+  },
+  {
+    "q": "Trường hợp nào dưới đây làm biến đổi nội năng không do thực hiện công?",
+    "options": [
+      "Nén khí trong xi lanh.",
+      "Một viên bi bằng thép rơi xuống đất mềm.",
+      "Cọ xát hai vật vào nhau.",
+      "Nung nước bằng bếp."
+    ],
+    "a": "Nung nước bằng bếp."
+  },
+  {
+    "q": "Một khối khí được giãn nở đẳng áp, sau đó nén đẳng nhiệt về thể tích ban đầu. Đồ thị nào sau đây diễn tả đúng quá trình trên? (Hình vẽ: 4 đồ thị Hình a, b, c, d)",
+    "options": [
+      "Hình a.",
+      "Hình b.",
+      "Hình c.",
+      "Hình d."
+    ],
+    "a": "Hình a."
+  },
+  {
+    "q": "Khí lí tưởng là môi trường vật chất, trong đó các phân tử khí được xem như:",
+    "options": [
+      "Chất điểm không có khối lượng.",
+      "Những đối tượng không tương tác nhau và có thể tích bằng không.",
+      "Chất điểm và chỉ tương tác với nhau khi va chạm.",
+      "Chất điểm có khối lượng hút lẫn nhau và có thể tích khác không."
+    ],
+    "a": "Chất điểm và chỉ tương tác với nhau khi va chạm."
+  },
+  {
+    "q": "Đường nào sau đây không biểu diễn quá trình đẳng nhiệt? (Hình vẽ: 4 đồ thị Hình A (O, V, p) đường cong hyperbol; Hình B (O, V, p) đường ngang; Hình C (O, T, V) đường thẳng đứng; Hình D (O, p, T) đường thẳng đứng)",
+    "options": [
+      "Hình A.",
+      "Hình B.",
+      "Hình C.",
+      "Hình D."
+    ],
+    "a": "Hình B."
+  },
+  {
+    "q": "Động năng tịnh tiến trung bình của phân tử khí lí tưởng ở 25°C có giá trị là:",
+    "options": [
+      "5,2 · 10⁻²² J.",
+      "6,2 · 10⁻²¹ J.",
+      "6,2 · 10²³ J.",
+      "3,2 · 10²⁵ J."
+    ],
+    "a": "6,2 · 10⁻²¹ J."
+  },
+  {
+    "q": "Nếu tốc độ chuyển động nhiệt trung bình của phân tử khí tăng gấp 2 lần thì nhiệt độ của khối khí sẽ:",
+    "options": [
+      "tăng 2 lần.",
+      "tăng 4 lần.",
+      "không thay đổi.",
+      "giảm 2 lần."
+    ],
+    "a": "tăng 4 lần."
+  },
+  {
+    "q": "Nhiệt độ của bề mặt Mặt trời vào khoảng 6000 K. Theo nhiệt giai Celsius, nhiệt độ là:",
+    "options": [
+      "6273°C.",
+      "3365°C.",
+      "2864°C.",
+      "5727°C."
+    ],
+    "a": "5727°C."
+  },
+  {
+    "q": "Người ta truyền cho khối khí trong xilanh một nhiệt lượng 100 J. Khí nở ra thực hiện công 70 J đẩy piston dịch chuyển. Độ biến thiên nội năng của khí bằng:",
+    "options": [
+      "20 J.",
+      "30 J.",
+      "40 J.",
+      "-30 J."
+    ],
+    "a": "30 J."
+  },
+  {
+    "q": "Đồ thị biểu diễn hai đường đẳng nhiệt của cùng một lượng khí lí tưởng biểu diễn như hình vẽ. Mối quan hệ về nhiệt độ của hai đường đẳng nhiệt này là (Hình vẽ: Đồ thị (O, V, p) đường T₂ nằm trên đường T₁):",
+    "options": [
+      "T₂ > T₁.",
+      "T₂ = T₁.",
+      "T₂ < T₁.",
+      "T₂ ≤ T₁."
+    ],
+    "a": "T₂ > T₁."
+  },
+  {
+    "q": "Hệ thức nào sau đây là của định luật Charles?",
+    "options": [
+      "V₁T₂ = V₂T₁.",
+      "V / T = hằng số.",
+      "pV = hằng số.",
+      "T / p = hằng số."
+    ],
+    "a": "V / T = hằng số."
+  },
+  {
+    "q": "Cho đồ thị biểu diễn sự thay đổi nhiệt độ theo thời gian của một lượng nước đá như hình vẽ. Nước đá tan trong khoảng thời gian (Hình vẽ: Đồ thị tăng từ 0 đến phút thứ 4, đi ngang từ phút thứ 4 đến phút thứ 7, sau đó tăng từ phút thứ 7 đến 10):",
+    "options": [
+      "Từ 0 đến phút thứ 4.",
+      "Từ phút thứ 7 đến phút thứ 10.",
+      "Từ phút thứ 10 trở đi.",
+      "Từ phút thứ 4 đến phút thứ 7."
+    ],
+    "a": "Từ phút thứ 4 đến phút thứ 7."
+  },
+  {
+    "q": "Phát biểu nào sau đây về nội năng là không đúng?",
+    "options": [
+      "Nội năng có thể chuyển hoá thành các dạng năng lượng khác.",
+      "Nội năng là nhiệt lượng vật nhận được chỉ trong quá trình truyền nhiệt.",
+      "Nội năng của một vật có thể tăng lên, giảm đi.",
+      "Nội năng của khí lí tưởng không phụ thuộc vào thể tích, mà phụ thuộc vào nhiệt độ."
+    ],
+    "a": "Nội năng là nhiệt lượng vật nhận được chỉ trong quá trình truyền nhiệt."
+  },
+  {
+    "q": "Gọi m là khối lượng chất, c là nhiệt dung riêng, λ là nhiệt nóng chảy riêng, L là nhiệt hóa hơi riêng thì ẩn nhiệt hóa hơi được xác định bằng công thức:",
+    "options": [
+      "Q = mcΔt.",
+      "Q = λm.",
+      "Q = Lm.",
+      "Q = ΔU - A."
+    ],
+    "a": "Q = Lm."
+  },
+  {
+    "q": "Đẳng quá trình là quá trình biến đổi trạng thái mà trong đó có:",
+    "options": [
+      "một thông số trạng thái không đổi.",
+      "các thông số trạng thái đều biến đổi.",
+      "ít nhất hai thông số trạng thái không đổi.",
+      "có nhiều thông số trạng thái không đổi."
+    ],
+    "a": "một thông số trạng thái không đổi."
+  },
+  {
+    "q": "Có 4 bình A, B, C, D giống nhau đều đựng nước ở cùng một nhiệt độ với thể tích nước tương ứng là: 1 lít, 2 lít, 3 lít, 4 lít. Sau khi dùng các đèn cồn giống hệt nhau để đun các bình này trong cùng một khoảng thời gian. Hỏi bình nào có nhiệt độ thấp nhất?",
+    "options": [
+      "Bình A.",
+      "Bình D.",
+      "Bình B.",
+      "Bình C."
+    ],
+    "a": "Bình D."
+  },
+  {
+    "q": "Theo phương trình trạng thái của khí lí tưởng, đối với một khối lượng khí xác định, tích của áp suất p và thể tích V:",
+    "options": [
+      "luôn là một hằng số.",
+      "luôn bằng 1.",
+      "tỉ lệ với nhiệt độ tuyệt đối.",
+      "không phụ thuộc vào nhiệt độ."
+    ],
+    "a": "tỉ lệ với nhiệt độ tuyệt đối."
+  }
+]

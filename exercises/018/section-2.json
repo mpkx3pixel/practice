@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Câu 1. Trong các quá trình thay đổi trạng thái sau đây, cả ba thông số trạng thái đều có sự thay đổi.",
+    "items": [
+      { "t": "a) Không khí bị nung nóng trong một bình đậy kín.", "a": false },
+      { "t": "b) Không khí trong một xilanh được nung nóng, dãn nở và đẩy pittông dịch chuyển.", "a": true },
+      { "t": "c) Hơi nước sôi trong ấm thoát ra làm bật nắp ấm.", "a": true },
+      { "t": "d) Dùng một ống bơm nén khí đẳng nhiệt.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 2. Người ta cung cấp nhiệt lượng 200 J cho chất khí chứa trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pittông đi một đoạn 5 cm với lực có độ lớn 600 N.",
+    "items": [
+      { "t": "a) Chất khí tỏa một nhiệt lượng 200 J.", "a": false },
+      { "t": "b) Chất khí thực hiện công 30 J.", "a": true },
+      { "t": "c) Nội năng của chất khí giảm.", "a": false },
+      { "t": "d) Độ biến thiên nội năng của chất khí 230 J.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 3. Người ta đun sôi m₁ = 0,5 kg nước có nhiệt độ ban đầu t₁ = 30°C chứa trong chiếc ấm nhôm khối lượng không đáng kể. Sau khi sôi được một lúc đã có 0,1 kg nước biến thành hơi. Biết nhiệt hóa hơi của nước là L = 2,3 · 10⁶ J/kg, nhiệt dung riêng của nước là c₁ = 4180 J/(kg.K). Bỏ qua sự hấp thụ nhiệt của ấm và môi trường.",
+    "items": [
+      { "t": "a) Nước thu nhiệt lượng để đạt nhiệt độ 100°C thì tiếp tục tăng nhiệt độ nữa để thành hơi.", "a": true },
+      { "t": "b) Nhiệt lượng cần thiết để đun nước từ nhiệt độ 30°C đến 100°C là 146,3 kJ.", "a": true },
+      { "t": "c) Nhiệt lượng cần cung cấp cho 0,1 kg nước hóa hơi là 2300 kJ.", "a": false },
+      { "t": "d) Nhiệt lượng tổng cộng đã cung cấp cho ấm nước để nước hoá hơi là 2446,4 kJ.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 4. Một bình kín chứa n = 0,8 mol khí Nitrogen ở áp suất p = 1,013 · 10⁵ Pa và nhiệt độ t = 27°C. Làm tròn kết quả đến hàng đơn vị.",
+    "items": [
+      { "t": "a) Theo thang Kelvin thì khí trong bình có nhiệt độ là 300 K.", "a": true },
+      { "t": "b) Thể tích khí chứa trong bình là 20 lít.", "a": true },
+      { "t": "c) Động năng tịnh tiến trung bình của phân tử Nitrogen là 6 · 10⁻²¹ J.", "a": true },
+      { "t": "d) Nung khí đẳng tích đến khi áp suất khí bằng 2,026 · 10⁵ Pa thì nhiệt độ của khối khí khi đó là 327°C.", "a": true }
+    ]
+  }
+]

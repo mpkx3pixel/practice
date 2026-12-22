@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Câu 1. Biết nhiệt dung riêng của sắt là 440 J/(kg.K), của đồng là 380 J/(kg.K).",
+    "items": [
+      { "t": "a) Nhiệt lượng cần truyền cho 1 kg sắt để nhiệt độ của nó tăng thêm 1°C là 440 J.", "a": true },
+      { "t": "b) Nhiệt lượng cần truyền cho 1 kg đồng để nó nóng chảy hoàn toàn là 380 J.", "a": false },
+      { "t": "c) Khối sắt 5 kg nhận nhiệt lượng 2640 J sẽ tăng nhiệt độ thêm 1,2°C.", "a": true },
+      { "t": "d) Nung cùng một nhiệt lượng với cùng một khối lượng chất, khối sắt sẽ nóng hơn khối đồng.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 2. Một nhóm học sinh tìm hiểu về mối liên hệ giữa sự thay đổi nội năng của một khối khí xác định và nhiệt độ của nó. Họ đã thực hiện các nội dung sau: (I) Chuẩn bị các dụng cụ: Xilanh có pittông và cảm biến nhiệt độ; (II) Họ cho rằng khi làm thay đổi nội năng của khối khí trong xilanh bằng cách tăng, giảm thể tích thì nhiệt độ của khối khí thay đổi; (III) Họ đã làm thí nghiệm nén khối khí trong xilanh và thu được kết quả là nhiệt độ khối khí tăng lên; (IV) Họ kết luận rằng thí nghiệm này đã chứng minh được nội dung ở (II).",
+    "items": [
+      { "t": "a) Nội dung (I) thể hiện việc thực hiện một phần kế hoạch nghiên cứu.", "a": true },
+      { "t": "b) Nội dung (II) là giả thuyết của nhóm học sinh.", "a": true },
+      { "t": "c) Nội dung (III) là đủ để đưa ra kết luận (IV).", "a": false },
+      { "t": "d) Trong thí nghiệm ở nội dung (III), nội năng của khối khí tăng lên là do khối khí đã nhận công.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 3. Hàn thiếc là một phương pháp nối kim loại với nhau bằng một kim loại hay hợp kim (thiếc) gọi là que hàn. Trong quá trình nung nóng để hàn, que hàn sẽ nóng chảy trước trong khi vật hàn chưa nóng chảy hoặc nóng chảy với số lượng không đáng kể. Khi đó kim loại làm que hàn sẽ khuếch tán thẩm thấu vào trong kim loại cần hàn tạo thành mối hàn kết dính hai vật kim loại cần hàn.",
+    "items": [
+      { "t": "a) Khi dùng que hàn để nối hai kim loại, đã xảy ra quá trình nóng chảy và đông đặc.", "a": true },
+      { "t": "b) Chất làm que hàn phải có nhiệt độ nóng chảy rất cao.", "a": false },
+      { "t": "c) Chất làm que hàn phải có nhiệt độ nóng chảy và nhiệt nóng chảy riêng nhỏ hơn của kim loại vật hàn.", "a": true },
+      { "t": "d) Có nhiều loại que hàn sử dụng cho các kim loại cần hàn khác nhau.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 4. Khi đun nóng một khối khí chứa trong một bình kín có thể tích cố định, áp suất chất khí tăng lên.",
+    "items": [
+      { "t": "a) Các phân tử khí dãn nở và trở nên nặng hơn, vì thế chúng va chạm nhau mạnh hơn.", "a": false },
+      { "t": "b) Các phân tử khí có ít không gian chuyển động hơn, nên chúng va chạm nhau thường xuyên hơn.", "a": false },
+      { "t": "c) Mật độ phân tử khí tăng lên.", "a": false },
+      { "t": "d) Các phân tử khí chuyển động nhanh hơn và va chạm với thành bình nhiều hơn.", "a": true }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Nếu áp suất của một lượng khí xác định tăng thêm 2 · 10⁵ Pa thì thể tích giảm 3 lít. Nếu áp suất tăng thêm 5 · 10⁵ Pa thì thể tích giảm 5 lít. Thể tích ban đầu của khí là bao nhiêu lít, biết nhiệt độ khí không đổi (viết kết quả làm tròn đến chữ số hàng đơn vị).",
+    "a": "10"
+  },
+  {
+    "q": "Khi nhiệt độ của một lượng khí lí tưởng tăng từ 27°C lên 227°C và có áp suất không đổi thì thể tích của khí sẽ tăng lên bao nhiêu % (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "66,7"
+  },
+  {
+    "q": "Một khối khí lí tưởng chuyển từ trạng thái (1) có áp suất p₁ = 6,0 atm, thể tích V₁ = 4,0 l và nhiệt độ T₁ = 270 K sang trạng thái (2) có áp suất p₂, thể tích V₂ = 3,0 l và nhiệt độ T₂ = 270 K. Giá trị của p₂ là mấy atm (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "8,0"
+  },
+  {
+    "q": "Người ta dùng một bơm tay có ống bơm dài l = 40 cm và đường kính trong d = 4 cm để bơm không khí vào một túi cao su sao cho túi phồng lên. Sau khi bơm, không khí trong túi có thể tích là 6,28 lít và áp suất không khí trong túi là 4 atm. Biết áp suất khí quyển là 1 atm và coi nhiệt độ của không khí được bơm vào túi không đổi. Số lần phải đẩy bơm là mấy lần (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "50"
+  },
+  {
+    "q": "Bên trong bóng đèn dây tóc có chứa khí trơ. Biết áp suất của khí trơ trong bóng đèn khi đèn sáng gấp 1,5 lần so với khi đèn tắt. Biết nhiệt độ đèn khi tắt là 27°C. Hỏi nhiệt độ đèn khi sáng bình thường bằng bao nhiêu °C (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "177"
+  },
+  {
+    "q": "Có 20 g khí Helium chứa trong xilanh đậy kín bởi 1 pittông biến đổi chậm từ (1) đến (2) theo đồ thị như hình vẽ. Cho V₁ = 30 lít, p₁ = 5 atm, V₂ = 10 lít, p₂ = 15 atm. Biết khối lượng mol của khí Helium là 4 g/mol. Nhiệt độ cao nhất mà khí đạt được trong quá trình trên là bao nhiêu độ C (viết kết quả làm tròn đến chữ số hàng đơn vị)? (Hình vẽ: Đồ thị hệ (O, V, p), đoạn thẳng nối từ (1) ở (30; 5) đến (2) ở (10; 15))",
+    "a": "215"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Quá trình một chất chuyển từ thể lỏng sang thể khí được gọi là quá trình:",
+    "options": [
+      "nóng chảy",
+      "hóa hơi",
+      "hóa lỏng",
+      "đông đặc"
+    ],
+    "a": "hóa hơi"
+  },
+  {
+    "q": "Cần một áp suất rất lớn để nén một chất lỏng, trong khi một chất khí được nén lại dễ dàng. Đó là vì:",
+    "options": [
+      "Các phân tử chất lỏng ở gần nhau hơn và có lực tương tác phân tử mạnh hơn nên khó nén.",
+      "Các phân tử chất lỏng luôn chuyển động ngẫu nhiên nên khó nén.",
+      "Các phân tử chất khí ở xa nhau hơn và không tương tác với nhau nên dễ nén.",
+      "Các phân tử chất khí thường xuyên va chạm với nhau và va chạm với thành bình chứa nên dễ nén."
+    ],
+    "a": "Các phân tử chất lỏng ở gần nhau hơn và có lực tương tác phân tử mạnh hơn nên khó nén."
+  },
+  {
+    "q": "Sử dụng các thông tin sau cho Câu 3 và Câu 4: Hình bên là sơ đồ nguyên lí hoạt động của một máy sưởi dùng nước nóng. Nước nóng được bơm vào ống bên trong máy, hệ thống tản nhiệt được gắn với ống này. Không khí lạnh được hút vào trong máy sưởi bằng quạt và được làm ấm lên nhờ hệ thống tản nhiệt. Mỗi giờ có 575 kg nước nóng được bơm qua máy. Biết nhiệt độ của nước giảm 5,0°C khi đi qua máy; nhiệt dung riêng của nước là c = 4180 J/(kg.K). Nhiệt độ của nước giảm bao nhiêu kelvin khi đi qua máy sưởi?",
+    "options": [
+      "5 K",
+      "278 K",
+      "268 K",
+      "4 K"
+    ],
+    "a": "5 K"
+  },
+  {
+    "q": "Sử dụng các thông tin sau cho Câu 3 và Câu 4: Hình bên là sơ đồ nguyên lí hoạt động của một máy sưởi dùng nước nóng. Nước nóng được bơm vào ống bên trong máy, hệ thống tản nhiệt được gắn với ống này. Không khí lạnh được hút vào trong máy sưởi bằng quạt và được làm ấm lên nhờ hệ thống tản nhiệt. Mỗi giờ có 575 kg nước nóng được bơm qua máy. Biết nhiệt độ của nước giảm 5,0°C khi đi qua máy; nhiệt dung riêng của nước là c = 4180 J/(kg.K). Nhiệt lượng tỏa ra từ nước trong mỗi giờ là:",
+    "options": [
+      "12 MJ",
+      "670 MJ",
+      "2,5 MJ",
+      "21 kJ"
+    ],
+    "a": "12 MJ"
+  },
+  {
+    "q": "Một vật đang được làm lạnh sao cho thể tích của vật không thay đổi. Nội năng của vật:",
+    "options": [
+      "tăng lên",
+      "giảm đi",
+      "không thay đổi",
+      "tăng lên rồi giảm đi"
+    ],
+    "a": "giảm đi"
+  },
+  {
+    "q": "Một khối khí lí tưởng xác định có áp suất bằng áp suất khí quyển. Nếu giữ nhiệt độ của khối khí đó không đổi và làm cho áp suất của nó bằng một nửa áp suất khí quyển thì thể tích của khối khí:",
+    "options": [
+      "bằng một nửa giá trị ban đầu.",
+      "bằng hai lần giá trị ban đầu.",
+      "bằng giá trị ban đầu.",
+      "bằng bốn lần giá trị ban đầu."
+    ],
+    "a": "bằng hai lần giá trị ban đầu."
+  },
+  {
+    "q": "Gọi p, V và T lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Charles?",
+    "options": [
+      "pV = hằng số.",
+      "V / T = hằng số.",
+      "VT = hằng số.",
+      "p / T = hằng số."
+    ],
+    "a": "V / T = hằng số."
+  },
+  {
+    "q": "Thực hiện công 170 J lên một khối khí trong xilanh làm nội năng khối khí tăng thêm 170 J. Chọn kết luận đúng?",
+    "options": [
+      "Khí nhận nhiệt lượng 170 J.",
+      "Khí tỏa nhiệt lượng 340 J.",
+      "Khí nhận nhiệt lượng 340 J.",
+      "Khí không trao đổi nhiệt lượng với môi trường."
+    ],
+    "a": "Khí không trao đổi nhiệt lượng với môi trường."
+  },
+  {
+    "q": "Một khối khí thực hiện các quá trình biến đổi trạng thái A, B và C được mô tả bởi đồ thị trong hình bên. Quá trình biến đổi trạng thái nào là đẳng nhiệt? (Hình vẽ: Đồ thị (O, V, p), đường cong AB, đoạn thẳng đứng BC, đoạn đi qua gốc tọa độ CA)",
+    "options": [
+      "Quá trình A sang B.",
+      "Quá trình B sang C.",
+      "Quá trình C sang A.",
+      "Không có quá trình nào."
+    ],
+    "a": "Quá trình A sang B."
+  },
+  {
+    "q": "Phát biểu nào sau đây không đúng?",
+    "options": [
+      "Nhiệt độ là đại lượng mô tả mức độ nóng, lạnh của vật.",
+      "Nhiệt độ cho biết trạng thái cân bằng nhiệt của các vật tiếp xúc nhau và chiều truyền nhiệt năng.",
+      "Nhiệt độ của một vật là số đo nội năng của vật đó.",
+      "Nhiệt độ của một vật phụ thuộc vào tốc độ chuyển động của các phân tử cấu tạo nên vật."
+    ],
+    "a": "Nhiệt độ của một vật là số đo nội năng của vật đó."
+  },
+  {
+    "q": "Trong quá trình hóa hơi, khi đạt đến nhiệt độ sôi và tiếp tục cung cấp năng lượng chất lỏng sôi thì nhiệt độ chất lỏng không tăng là do:",
+    "options": [
+      "phần nhiệt lượng nhận thêm đã chuyển thành động năng của các phân tử.",
+      "các phân tử nhận thêm năng lượng để phá vỡ liên kết với các phân tử xung quanh.",
+      "các phân tử nhận thêm nhiệt lượng để thoát khỏi bề mặt.",
+      "phần nhiệt lượng nhận thêm cân bằng với phần nhiệt tỏa ra môi trường bên ngoài."
+    ],
+    "a": "các phân tử nhận thêm năng lượng để phá vỡ liên kết với các phân tử xung quanh."
+  },
+  {
+    "q": "Một lượng khí có thể tích 10 lít và áp suất 10⁵ Pa. Nếu nhiệt độ được giữ không đổi và áp suất tăng thêm 25% so với ban đầu thì thể tích của lượng khí này là:",
+    "options": [
+      "12,5 lít.",
+      "8,0 lít.",
+      "7,5 lít.",
+      "40 lít."
+    ],
+    "a": "8,0 lít."
+  },
+  {
+    "q": "Gọi độ biến thiên nội năng là ΔU, nhiệt lượng trao đổi là Q, công là A thì hệ thức nào diễn tả quá trình nung nóng khí trong một bình kín (coi sự thay đổi thể tích của bình chứa là không đáng kể)?",
+    "options": [
+      "ΔU = 0.",
+      "ΔU = A - Q.",
+      "ΔU = Q.",
+      "ΔU = A."
+    ],
+    "a": "ΔU = Q."
+  },
+  {
+    "q": "Xét một khối khí xác định được chứa trong một xilanh kín với một pittông động. Ban đầu khối khí có áp suất p₁ và thể tích V₁. Nhiệt độ được giữ không đổi, dịch chuyển pittông để áp suất thay đổi đến giá trị p₂ và thể tích tương ứng là V₂. Phương trình nào diễn tả đúng mối liên hệ giữa các thông số p₁, V₁, p₂, V₂?",
+    "options": [
+      "p₁ / V₁ = p₂ / V₂.",
+      "p₁ / p₂ = V₁ / V₂.",
+      "p₁V₁ = p₂V₂.",
+      "p₁V₂ = p₂V₁."
+    ],
+    "a": "p₁V₁ = p₂V₂."
+  },
+  {
+    "q": "Với p là áp suất, T là nhiệt độ tuyệt đối, hệ thức nào dưới đây không phù hợp với quá trình đẳng tích của một lượng khí xác định?",
+    "options": [
+      "p / T = hằng số.",
+      "p ~ 1 / T.",
+      "p ~ T.",
+      "p₁ / T₁ = p₂ / T₂."
+    ],
+    "a": "p ~ 1 / T."
+  },
+  {
+    "q": "Tính chất nào sau đây không phải của phân tử vật chất ở thể khí?",
+    "options": [
+      "Chuyển động càng nhanh thì nhiệt độ của chất càng cao.",
+      "Chuyển động hỗn loạn xung quanh các vị trí cân bằng cố định.",
+      "Chuyển động hỗn loạn và không ngừng.",
+      "Va chạm với thành bình gây nên áp suất."
+    ],
+    "a": "Chuyển động hỗn loạn xung quanh các vị trí cân bằng cố định."
+  },
+  {
+    "q": "Ở 0°C, một khối khí chiếm thể tích là V₀. Nung nóng chất khí đến 273°C đồng thời giữ cho áp suất của khối khí không đổi. Thể tích của khối khí sau khi tăng nhiệt độ là:",
+    "options": [
+      "V₀.",
+      "2V₀.",
+      "273V₀.",
+      "0,5V₀."
+    ],
+    "a": "2V₀."
+  },
+  {
+    "q": "Gọi k là hằng số Boltzmann, T là nhiệt độ tuyệt đối. Động năng chuyển động trung bình của phân tử khí Eđ được xác định bởi công thức:",
+    "options": [
+      "Eđ = (3/2)kT.",
+      "Eđ = (2/3)kT.",
+      "Eđ = (3/2)kT².",
+      "Eđ = (2/3)kT²."
+    ],
+    "a": "Eđ = (3/2)kT."
+  }
+]

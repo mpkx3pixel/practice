@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Nhiệt kế là thiết bị dùng để đo?",
+    "options": [
+      "Chiều dài.",
+      "Diện tích.",
+      "Nhiệt độ.",
+      "Thể tích vật rắn."
+    ],
+    "a": "Nhiệt độ."
+  },
+  {
+    "q": "Gọi t là nhiệt độ lúc vật đang nóng chảy, t₀ là nhiệt độ lúc đầu của vật, m là khối lượng, c là nhiệt dung riêng, λ là nhiệt nóng chảy riêng của vật. Công thức nào là công thức tính nhiệt lượng mà vật thu vào khi ở nhiệt độ t đến khi nóng chảy hoàn toàn?",
+    "options": [
+      "Q = λm(t - t₀).",
+      "Q = cm(t - t₀).",
+      "Q = λm / (t - t₀).",
+      "Q = λm."
+    ],
+    "a": "Q = λm."
+  },
+  {
+    "q": "Công A và nhiệt lượng Q trái dấu với nhau trong trường hợp hệ xảy ra các quá trình:",
+    "options": [
+      "Nhận nhiệt và nhận công.",
+      "Nhận công và biến đổi đoạn nhiệt.",
+      "Tỏa nhiệt và sinh công.",
+      "Tỏa nhiệt và nhận công."
+    ],
+    "a": "Tỏa nhiệt và sinh công."
+  },
+  {
+    "q": "Khi hai vật có nhiệt độ khác nhau tiếp xúc với nhau thì xảy ra quá trình truyền nhiệt. Quá trình này làm thay đổi:",
+    "options": [
+      "trọng lượng của các vật.",
+      "nội năng của các vật.",
+      "nhiệt dung riêng của các vật.",
+      "khối lượng của các vật."
+    ],
+    "a": "nội năng của các vật."
+  },
+  {
+    "q": "Khi ấn pittông bơm xe đạp, hiện tượng nào sẽ xảy ra với khí trong bơm?",
+    "options": [
+      "Thể tích bình chứa khí giảm, áp suất khí trong bình tăng.",
+      "Thể tích bình chứa khí tăng, áp suất khí trong bình giảm.",
+      "Thể tích bình chứa khí tăng, áp suất khí trong bình tăng.",
+      "Thể tích bình chứa khí giảm, áp suất khí trong bình giảm."
+    ],
+    "a": "Thể tích bình chứa khí giảm, áp suất khí trong bình tăng."
+  },
+  {
+    "q": "Cho đồ thị biến đổi trạng thái của một khối khí trong hệ tọa độ (OTV) như hình vẽ bên. Đồ thị nào dưới đây biểu diễn đúng quá trình biến đổi trạng thái của khối khí này trong hệ tọa độ (OTp)? (Hình vẽ: Đồ thị (O, T, V), trạng thái (1) → (2) đẳng áp đi qua gốc tọa độ)",
+    "options": [
+      "Hình 1.",
+      "Hình 4.",
+      "Hình 3.",
+      "Hình 2."
+    ],
+    "a": "Hình 2."
+  },
+  {
+    "q": "Một quả bóng có thể tích 200 lít ở nhiệt độ 28°C trên mặt đất. Bóng được thả bay lên đến độ cao mà ở đó áp suất khí quyển chỉ còn 0,55 lần áp suất khí quyển ở mặt đất và có nhiệt độ 5°C. Bỏ qua áp suất phụ gây ra bởi vỏ bóng, thể tích của quả bóng ở độ cao đó bằng:",
+    "options": [
+      "35,71 lít.",
+      "1120 lít.",
+      "335,9 lít.",
+      "184,7 lít."
+    ],
+    "a": "335,9 lít."
+  },
+  {
+    "q": "Áp suất khí không phụ thuộc vào đại lượng nào sau đây?",
+    "options": [
+      "Kích thước phân tử.",
+      "Thể tích bình chứa.",
+      "Khối lượng phân tử.",
+      "Tốc độ chuyển động của phân tử."
+    ],
+    "a": "Kích thước phân tử."
+  },
+  {
+    "q": "Khi cung cấp nhiệt lượng 2 J cho khí trong xilanh đặt nằm ngang. Khí nở ra đẩy pittông di chuyển đều đi được 5 cm. Cho lực ma sát giữa pittông và xilanh là 10 N. Độ biến thiên nội năng của khí là:",
+    "options": [
+      "2,5 J.",
+      "1,5 J.",
+      "0,5 J.",
+      "7 J."
+    ],
+    "a": "1,5 J."
+  },
+  {
+    "q": "Cách nào sau đây không phải là cách truyền nhiệt?",
+    "options": [
+      "Dẫn nhiệt.",
+      "Bức xạ.",
+      "Ma sát.",
+      "Đối lưu."
+    ],
+    "a": "Ma sát."
+  },
+  {
+    "q": "Nhiệt kế chất lỏng được chế tạo dựa trên nguyên tắc:",
+    "options": [
+      "sự nở ra của chất lỏng khi nhiệt độ tăng.",
+      "sự nở ra của chất lỏng khi nhiệt độ giảm.",
+      "sự co lại của chất lỏng khi nhiệt độ tăng.",
+      "thể tích chất lỏng không phụ thuộc vào nhiệt độ."
+    ],
+    "a": "sự nở ra của chất lỏng khi nhiệt độ tăng."
+  },
+  {
+    "q": "Phát biểu nào sau đây là sai khi nói về chất khí?",
+    "options": [
+      "Lực tương tác giữa các phân tử rất yếu.",
+      "Các phân tử khí ở rất gần nhau.",
+      "Chất khí không có hình dạng và thể tích riêng.",
+      "Có thể nén được dễ dàng."
+    ],
+    "a": "Các phân tử khí ở rất gần nhau."
+  },
+  {
+    "q": "Công thức liên hệ hằng số Boltzmann k với số Avogadro Nₐ và hằng số khí lí tưởng R là:",
+    "options": [
+      "Nₐ R².",
+      "Nₐ R.",
+      "R / Nₐ.",
+      "Nₐ / R."
+    ],
+    "a": "R / Nₐ."
+  },
+  {
+    "q": "Trong hệ tọa độ (OTV), đường đẳng nhiệt là:",
+    "options": [
+      "đường thẳng vuông góc với trục OV.",
+      "đường thẳng vuông góc với trục OT.",
+      "đường hyperbol.",
+      "đường thẳng kéo dài qua gốc tọa độ."
+    ],
+    "a": "đường thẳng vuông góc với trục OT."
+  },
+  {
+    "q": "Một khối khí có thể tích 1 m³ nhiệt độ 11°C. Để giảm thể tích khí còn một nửa khi áp suất không đổi thì nhiệt độ của khí phải:",
+    "options": [
+      "giảm đến 5,4°C.",
+      "tăng đến 22°C.",
+      "giảm đến -131°C.",
+      "giảm đến -11°C."
+    ],
+    "a": "giảm đến -131°C."
+  },
+  {
+    "q": "Trong quá trình đẳng nhiệt của một lượng khí nhất định, mật độ phân tử khí trong một đơn vị thể tích:",
+    "options": [
+      "chưa đủ dữ kiện để kết luận.",
+      "tăng tỉ lệ thuận với áp suất.",
+      "giảm tỉ lệ nghịch với áp suất.",
+      "luôn không đổi."
+    ],
+    "a": "tăng tỉ lệ thuận với áp suất."
+  },
+  {
+    "q": "Tổng động năng trung bình của 1 kg khí helium ở nhiệt độ 1000 K là:",
+    "options": [
+      "5 MJ.",
+      "5 kJ.",
+      "3 MJ.",
+      "3 kJ."
+    ],
+    "a": "3 MJ."
+  },
+  {
+    "q": "Hệ thức phù hợp với định luật Boyle là:",
+    "options": [
+      "p₁V₁ = p₂V₂.",
+      "p₁ / V₁ = p₂ / V₂.",
+      "p ~ V.",
+      "p₁ / p₂ = V₁ / V₂."
+    ],
+    "a": "p₁V₁ = p₂V₂."
+  }
+]

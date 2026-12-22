@@ -1,0 +1,14 @@
+[
+  {
+    "q": "Biết nhiệt nóng chảy riêng của nước đá là 3,34 · 10⁵ J/kg. Người ta cung cấp nhiệt lượng 5,01 · 10⁵ J có thể làm nóng chảy hoàn toàn bao nhiêu kg nước đá (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "1,5"
+  },
+  {
+    "q": "Biết khối lượng của 1 mol khí Helium là 4,0 g. Có 2,0 g khí Helium ở điều kiện tiêu chuẩn thì chiếm thể tích bao nhiêu (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "11,2"
+  },
+  {
+    "q": "Ở áp suất 1 atm thì khối lượng riêng của không khí là 1,29 kg/m³. Hỏi ở áp suất 2 atm thì khối lượng riêng của không khí là bao nhiêu kg/m³, coi quá trình là quá trình đẳng nhiệt (viết kết quả làm tròn đến chữ số hàng phần trăm)?",
+    "a": "2,58"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Khối lượng của một phân tử khí hydrogen là a · 10⁻²³ g. Giá trị của a (viết kết quả làm tròn đến chữ số hàng phần trăm) là bao nhiêu?",
+    "a": "0,33"
+  },
+  {
+    "q": "Một khối khí được truyền một nhiệt lượng 2000 J thì khối khí dãn nở đẩy pittông và thực hiện được một công 1500 J. Độ biến thiên nội năng của khối khí là bao nhiêu J (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "500"
+  },
+  {
+    "q": "Biết nhiệt độ sôi, nhiệt dung riêng và nhiệt hóa hơi của nước là 100°C, 4200 J/(kg.K) và 2,3 · 10⁶ J/kg. Nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn 2 kg nước ở 20°C là bao nhiêu MJ (viết kết quả làm tròn đến chữ số hàng phần trăm)?",
+    "a": "5,27"
+  },
+  {
+    "q": "Nung nóng một lượng không khí trong điều kiện đẳng áp, người ta thấy nhiệt độ của nó tăng thêm 6 K, còn thể tích tăng thêm 3% so với thể tích ban đầu. Nhiệt độ ban đầu của lượng không khí là bao nhiêu kelvin (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "200"
+  },
+  {
+    "q": "Có hai bình cách nhiệt: bình A chứa 5 lít nước ở 60°C, bình B chứa 1 lít nước ở 20°C. Đầu tiên, rót x lít nước ở bình A sang bình B. Sau khi bình B cân bằng nhiệt, người ta lại rót x lít nước từ bình B sang bình A. Nhiệt độ sau cùng của nước trong bình A là 59°C. Tính giá trị của x (viết kết quả làm tròn đến chữ số hàng phần trăm).",
+    "a": "0,15"
+  },
+  {
+    "q": "Tổng khối lượng của một vận động viên và tấm ván trượt là 75 kg. Hệ số ma sát giữa tấm ván trượt và mặt băng là 0,2. Giả sử rằng toàn bộ băng tuyết bên dưới ván trượt đang ở 0°C và năng lượng sinh ra (dưới dạng nhiệt) do ma sát được lớp tuyết bên dưới ván hấp thụ hoàn toàn và tan chảy. Cho nhiệt nóng chảy riêng của băng là λ = 330 kJ/kg. Vận động viên này phải trượt đi quãng đường bao nhiêu kilometer để có thể làm tan chảy hết khối lượng 1 kg băng bên dưới ván trượt (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "2,2"
+  }
+]

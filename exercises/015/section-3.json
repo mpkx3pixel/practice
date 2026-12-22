@@ -1,0 +1,26 @@
+[
+  {
+    "q": "Nhiệt lượng mà một vật đồng chất thu vào để tăng nhiệt độ thêm 40°C là 17,6 kJ. Bỏ qua sự trao đổi nhiệt với môi trường. Biết khối lượng của vật là 500 g, nhiệt dung riêng của chất làm vật là bao nhiêu J/(kg.K) (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "880"
+  },
+  {
+    "q": "Khối lượng riêng của một chất khí bằng 6,6 · 10⁻² kg/m³. Căn bậc hai của trung bình bình phương vận tốc (vận tốc căn quân phương) của phân tử khí là 500 m/s. Áp suất mà khí đó tác dụng lên thành bình là mấy kPa (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "5,5"
+  },
+  {
+    "q": "Khi chưa đóng cửa, không khí bên trong ô tô có nhiệt độ là 25°C. Sau khi đóng cửa và đỗ ô tô dưới trời nắng một thời gian, nhiệt độ không khí trong ô tô là 55°C. So với số mol khí trong ô tô ngay khi vừa đóng cửa, phần trăm số mol khí đã thoát ra là bao nhiêu % (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "9,1"
+  },
+  {
+    "q": "Dùng dữ kiện sau trả lời câu 4 và 5: Không khí ở 0°C và áp suất 10⁵ Pa có khối lượng riêng bằng 1,29 kg/m³. Khối lượng của 1 mol không khí nói trên là bao nhiêu gam (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "29,3"
+  },
+  {
+    "q": "Dùng dữ kiện sau trả lời câu 4 và 5: Không khí ở 0°C và áp suất 10⁵ Pa có khối lượng riêng bằng 1,29 kg/m³. Nếu không khí có nhiệt độ 100°C và áp suất 2 · 10⁵ Pa thì có khối lượng riêng là bao nhiêu kg/m³ (viết kết quả làm tròn đến chữ số hàng phần trăm)?",
+    "a": "1,89"
+  },
+  {
+    "q": "Một bình dung tích 10 lít chứa khí oxygen (O₂) ở áp suất 250 kPa và nhiệt độ 27°C. Biết hằng số chất khí R = 8,31 J/(mol.K); khối lượng mol của oxygen (O₂) là 32 g/mol. Khối lượng khí có trong bình là mấy gam (viết kết quả làm tròn đến chữ số hàng phần mười)?",
+    "a": "32,1"
+  }
+]

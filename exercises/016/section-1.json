@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Phát biểu nào sau đây về nội năng là không đúng?",
+    "options": [
+      "Nội năng là một dạng năng lượng.",
+      "Nội năng có thể chuyển hoá thành các dạng năng lượng khác.",
+      "Nội năng là nhiệt lượng.",
+      "Nội năng của một vật có thể tăng lên, giảm đi."
+    ],
+    "a": "Nội năng là nhiệt lượng."
+  },
+  {
+    "q": "Câu nào sau đây nói về sự truyền nhiệt là không đúng?",
+    "options": [
+      "Nhiệt không thể tự truyền trực tiếp từ vật lạnh hơn sang vật nóng hơn.",
+      "Nhiệt có thể tự truyền trực tiếp từ vật nóng hơn sang vật lạnh hơn.",
+      "Nhiệt có thể truyền từ vật lạnh hơn sang vật nóng hơn trong một quá trình biến đổi trạng thái.",
+      "Nhiệt có thể tự truyền trực tiếp giữa hai vật có cùng nhiệt độ."
+    ],
+    "a": "Nhiệt có thể tự truyền trực tiếp giữa hai vật có cùng nhiệt độ."
+  },
+  {
+    "q": "Cho p là áp suất, V là thể tích, T là nhiệt độ tuyệt đối của một lượng khí lí tưởng xác định. Hình nào dưới đây diễn biến quá trình biến đổi trạng thái của lượng khí đó khác với các hình còn lại? (Hình vẽ: Hình 1 hệ (O, T, p); Hình 2 hệ (O, p, T); Hình 3 hệ (O, T, V); Hình 4 hệ (O, p, V))",
+    "options": [
+      "Hình 1.",
+      "Hình 2.",
+      "Hình 3.",
+      "Hình 4."
+    ],
+    "a": "Hình 4."
+  },
+  {
+    "q": "Một ống thủy tinh tiết diện đều có một đầu kín, một đầu hở đặt thẳng đứng hướng lên. Một lượng không khí xác định giữ bên trong ống bởi một cột chất lỏng có độ cao h và khối lượng riêng là ρ. Biết áp suất khí quyển là p₀. Áp suất của lượng khí bên trong ống là:",
+    "options": [
+      "p = p₀ - ρgh.",
+      "p = p₀ + ρgh.",
+      "p = p₀.",
+      "p = p₀ + 2ρgh."
+    ],
+    "a": "p = p₀ + ρgh."
+  },
+  {
+    "q": "Trong quá trình đẳng nhiệt, thể tích V của một khối lượng khí xác định giảm 2 lần thì áp suất p:",
+    "options": [
+      "tăng lên 2 lần.",
+      "giảm đi 2 lần.",
+      "tăng lên 4 lần.",
+      "không đổi."
+    ],
+    "a": "tăng lên 2 lần."
+  },
+  {
+    "q": "Gọi p là áp suất, T là nhiệt độ tuyệt đối, V là thể tích của một lượng khí xác định và C là một hằng số. Biểu thức đúng của định luật Charles là:",
+    "options": [
+      "p / T = C.",
+      "pV = C.",
+      "V / T = C.",
+      "pV / T = C."
+    ],
+    "a": "V / T = C."
+  },
+  {
+    "q": "Cho đồ thị hai đường đẳng áp của cùng một khối khí xác định như hình vẽ. Kết luận đúng là (Hình vẽ: Đồ thị (O, T, V), đường p₁ nằm trên đường p₂):",
+    "options": [
+      "p₁ > p₂.",
+      "p₁ < p₂.",
+      "p₁ = p₂.",
+      "p₁ ≥ p₂."
+    ],
+    "a": "p₁ < p₂."
+  },
+  {
+    "q": "Hằng số của các khí có giá trị bằng:",
+    "options": [
+      "tích của áp suất và thể tích của 1 mol khí ở 0°C.",
+      "thương số của áp suất và thể tích và số mol ở 0°C.",
+      "tích của áp suất và thể tích của 1 mol khí ở nhiệt độ bất kì chia cho nhiệt độ tuyệt đối đó.",
+      "thể tích của 1 mol khí ở nhiệt độ bất kì."
+    ],
+    "a": "tích của áp suất và thể tích của 1 mol khí ở nhiệt độ bất kì chia cho nhiệt độ tuyệt đối đó."
+  },
+  {
+    "q": "Một khối khí lí tưởng thực hiện quá trình được biểu diễn trên đồ thị bên. Biết áp suất của khối khí ở cuối quá trình là 1,2 atm. Phát biểu nào sau đây sai? (Hình vẽ: Đồ thị (O, T, V), đoạn thẳng đứng từ trạng thái (1) có V₁ = 2,4 lít lên trạng thái (2) có V₂ = 7,2 lít)",
+    "options": [
+      "Quá trình biến đổi từ trạng thái (1) đến trạng thái (2) là quá trình đẳng nhiệt.",
+      "Thể tích và áp suất của khối khí biến đổi tuân theo định luật Boyle.",
+      "Quá trình biến đổi từ trạng thái (1) đến trạng thái (2) thì áp suất chất khí giảm.",
+      "Áp suất khí ở trạng thái (2) gấp 3 lần áp suất khí ở trạng thái (1)."
+    ],
+    "a": "Thể tích và áp suất của khối khí biến đổi tuân theo định luật Boyle."
+  },
+  {
+    "q": "Cho các phát biểu sau: (1) Áp suất chất khí tác dụng lên thành bình càng lớn khi càng có nhiều phân tử cùng tác dụng lên một đơn vị diện tích thành bình. (2) Số các phân tử khí tác dụng lên một đơn vị diện tích thành bình phụ thuộc vào số phân tử khí có trong một đơn vị thể tích, nghĩa là phụ thuộc vào mật độ phân tử khí. (3) Với một lượng khí nhất định thì mật độ khí tỉ lệ nghịch với thể tích. (4) Áp suất của chất khí tác dụng lên thành bình tỉ lệ nghịch với thể tích V. Phát biểu đúng là:",
+    "options": [
+      "chỉ (1) và (3).",
+      "chỉ (2) và (3).",
+      "chỉ (1) và (4).",
+      "(1), (2), (3) và (4)."
+    ],
+    "a": "(1), (2), (3) và (4)."
+  },
+  {
+    "q": "Động năng trung bình của phân tử khí helium ở nhiệt độ 0°C là:",
+    "options": [
+      "5,65 · 10⁻²¹ J.",
+      "5,66 · 10⁻²¹ J.",
+      "8,31 · 10⁻²¹ J.",
+      "5,65 · 10⁻¹⁹ J."
+    ],
+    "a": "5,66 · 10⁻²¹ J."
+  },
+  {
+    "q": "Một vật khối lượng m, có nhiệt dung riêng c, nhiệt độ đầu và cuối là t₁ và t₂. Công thức Q = cm(t₂ - t₁) dùng để xác định:",
+    "options": [
+      "biến thiên nội năng.",
+      "nhiệt lượng trao đổi.",
+      "công thực hiện.",
+      "nhiệt lượng hóa hơi."
+    ],
+    "a": "nhiệt lượng trao đổi."
+  },
+  {
+    "q": "Các hình vẽ bên là đồ thị biểu diễn mối liên hệ giữa số đo được từ nhiệt giai Celsius và nhiệt giai Fahrenheit của một vật. Đồ thị nào biểu diễn đúng mối liên hệ giữa hai số đo này? (Hình vẽ: 4 đồ thị (a), (b), (c), (d))",
+    "options": [
+      "Đồ thị (a).",
+      "Đồ thị (b).",
+      "Đồ thị (c).",
+      "Đồ thị (d)."
+    ],
+    "a": "Đồ thị (c)."
+  },
+  {
+    "q": "Phát biểu nào sau đây nói đúng về cấu tạo của chất?",
+    "options": [
+      "Chất được cấu tạo từ các hạt xếp chặt vào nhau.",
+      "Chất được cấu tạo từ các hạt riêng biệt đứng yên và nối liền với nhau.",
+      "Chất được cấu tạo từ các hạt riêng biệt gọi là nguyên tử, phân tử.",
+      "Chất là một khối liền với nhau."
+    ],
+    "a": "Chất được cấu tạo từ các hạt riêng biệt gọi là nguyên tử, phân tử."
+  },
+  {
+    "q": "Đối với một lượng khí xác định, định luật Charles cho biết hệ thức liên hệ giữa:",
+    "options": [
+      "thể tích và áp suất khi nhiệt độ không đổi.",
+      "áp suất và nhiệt độ khi thể tích không đổi.",
+      "thể tích và nhiệt độ khi áp suất không đổi.",
+      "thể tích, áp suất và nhiệt độ của khí lí tưởng."
+    ],
+    "a": "thể tích và nhiệt độ khi áp suất không đổi."
+  },
+  {
+    "q": "Một khối khí thay đổi trạng thái như đồ thị biểu diễn như hình bên. Sự biến đổi khí trên trải qua hai quá trình (Hình vẽ: Đồ thị (O, T, p), đoạn (1)-(2) đi xiên hướng xuống, đoạn (2)-(3) thẳng đứng):",
+    "options": [
+      "nung nóng đẳng tích rồi nén đẳng nhiệt.",
+      "nung nóng đẳng tích rồi dãn đẳng nhiệt.",
+      "nung nóng đẳng áp rồi dãn đẳng nhiệt.",
+      "nung nóng đẳng áp rồi nén đẳng nhiệt."
+    ],
+    "a": "nung nóng đẳng áp rồi nén đẳng nhiệt."
+  },
+  {
+    "q": "Phát biểu nào sau đây là đúng khi nói về nhiệt nóng chảy riêng của chất rắn?",
+    "options": [
+      "Nhiệt nóng chảy riêng của một chất là nhiệt lượng cung cấp để làm nóng chảy 1 kg chất đó.",
+      "Đơn vị của nhiệt nóng chảy riêng là Jun trên kilogam.độ (J/kg.K).",
+      "Các chất khác nhau thì nhiệt nóng chảy riêng của chúng khác nhau.",
+      "Nhiệt nóng chảy riêng tỉ lệ thuận với khối lượng chất nóng chảy."
+    ],
+    "a": "Các chất khác nhau thì nhiệt nóng chảy riêng của chúng khác nhau."
+  },
+  {
+    "q": "Một khối cầu cứng có thể tích V chứa một khối khí helium ở nhiệt độ T. Áp suất của khối khí là p. Số mol khí helium trong khối cầu là:",
+    "options": [
+      "pR / (VT).",
+      "pV / T.",
+      "pV / (RT).",
+      "pV / R."
+    ],
+    "a": "pV / (RT)."
+  }
+]

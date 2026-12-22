@@ -1,0 +1,14 @@
+[
+  {
+    "q": "Một chậu chứa 5 lít nước được phơi nắng. Sau một thời gian thì nhiệt độ của nước tăng từ 25°C lên 30°C. Biết nhiệt dung riêng của nước là 4200 J/(kg.K), khối lượng riêng của nước là 1000 kg/m³. Nhiệt lượng mà nước thu được từ Mặt Trời bao nhiêu kJ (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "105"
+  },
+  {
+    "q": "Có 40 gam khí oxygen ở thể tích 3,69 lít, áp suất 10 atm được cho nở đẳng áp đến thể tích 4 lít, xem oxygen là khí lí tưởng. Nhiệt độ của khối khí sau khi giãn nở là bao nhiêu kelvin (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "390"
+  },
+  {
+    "q": "Ở nhiệt độ bao nhiêu Kelvin thì vận tốc trung bình của phân tử CO₂ là 720 km/h (viết kết quả làm tròn đến chữ số hàng đơn vị)?",
+    "a": "70,6"
+  }
+]

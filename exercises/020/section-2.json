@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Câu 1. Đồ thị biểu diễn sự thay đổi nhiệt độ theo thời gian khi một chất lỏng nào đó đông đặc. Dùng đồ thị đã cho hãy trả lời các nhận xét sau. (Hình vẽ: Đồ thị Nhiệt độ (°C) theo Thời gian (phút) đi ngang ở 80°C từ phút 0 đến phút 4, sau đó giảm dần đến phút 12)",
+    "items": [
+      { "t": "a) Quá trình giảm nhiệt độ diễn ra trong 12 phút.", "a": false },
+      { "t": "b) Chất lỏng đông đặc ở 20°C.", "a": false },
+      { "t": "c) Chất lỏng hoàn thành đông đặc và nguội đi từ phút thứ 4.", "a": true },
+      { "t": "d) Để chất lỏng từ nhiệt độ nóng chảy hạ xuống 20°C mất 8 phút.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 2. Một khối khí đựng trong xilanh ở trạng thái (1) có áp suất p₁ = 3 · 10³ Pa, thể tích V₁ = 0,002 m³, nhiệt độ t₁ = 27°C được nung nóng đẳng áp đến trạng thái (2) có thể tích V₂ = 0,003 m³, nhiệt độ T₂.",
+    "items": [
+      { "t": "a) Áp suất khối khí của hai trạng thái là như nhau (p₂ = p₁).", "a": true },
+      { "t": "b) Nhiệt độ khí ở hai trạng thái là như nhau (T₂ = T₁).", "a": false },
+      { "t": "c) Công mà khí thực hiện đẩy pittông đi có độ lớn là 3 J.", "a": true },
+      { "t": "d) Nếu nhiệt lượng mà khí nhận được là 10 J thì độ biến thiên nội năng của khí là 8 J.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 3. Một bình kín có thể tích 40 dm³ chứa 3,96 kg khí carbon dioxide (CO₂) ở nhiệt độ 27°C. Khối lượng mol của khí là 44 g. Biết rằng bình sẽ bị nổ khi áp suất trong bình vượt quá 60 atm và 1 atm = 1,013 · 10⁵ Pa.",
+    "items": [
+      { "t": "a) Ở điều kiện tiêu chuẩn khối khí có áp suất 1 atm và nhiệt độ 273 K.", "a": true },
+      { "t": "b) Có thể áp dụng phương trình trạng thái cho khối khí này.", "a": true },
+      { "t": "c) Áp suất khí trong bình là 52,4 atm (làm tròn đến hàng phần mười).", "a": false },
+      { "t": "d) Nhiệt độ trong bình vượt quá 52°C thì bình bị nổ.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 4. Một khối khí lí tưởng chứa trong xilanh có pittông nhẹ, diện tích tiết diện S = 8 · 10⁻³ m². Một đầu pittông được gắn chặt với lò xo có độ cứng k = 8000 N/m. Ban đầu pittông nằm cân bằng, lò xo ở trạng thái tự nhiên, nhiệt độ khí trong xilanh là 300 K và có thể tích 2,4 · 10⁻³ m³. Khí được nung nóng cho đến khi pittông dịch chuyển chậm ra ngoài một đoạn 0,1 m. Bỏ qua ma sát giữa pittông với thành xilanh, cho áp suất khí quyển là p₀ = 10⁵ Pa.",
+    "items": [
+      { "t": "a) Khi pittông cân bằng, áp suất khí trong xilanh bằng với áp suất khí quyển.", "a": true },
+      { "t": "b) Thể tích của khối khí sau khi bị nung nóng là 3,2 · 10⁻³ m³.", "a": true },
+      { "t": "c) Áp lực của pittông lên chất khí là 10⁴ N/m².", "a": false },
+      { "t": "d) Nhiệt độ của khí trong xilanh lúc sau là 800 K.", "a": true }
+    ]
+  }
+]

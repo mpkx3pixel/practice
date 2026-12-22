@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Câu 1. Người ta thực hiện công 100 J để nén khí trong một xilanh. Khí truyền ra môi trường xung quanh một nhiệt lượng 20 J.",
+    "items": [
+      { "t": "a) Người ta thực hiện công lên khối khí nên khối khí nhận công.", "a": true },
+      { "t": "b) Do khối khí nhận công nên A < 0 và có giá trị là -100 J.", "a": false },
+      { "t": "c) Khối khí truyền nhiệt ra môi trường bên ngoài nên Q < 0 và có giá trị là -20 J.", "a": true },
+      { "t": "d) Độ biến thiên nội năng của khí có giá trị là -80 J.", "a": false }
+    ]
+  },
+  {
+    "title": "Câu 2. Thả một cục nước đá có khối lượng 30 gam ở 0°C vào cốc nước có chứa 0,2 lít nước ở 20°C. Bỏ qua nhiệt dung của cốc và mất mát nhiệt độ ra môi trường. Cho nhiệt dung riêng của nước c = 4,2 J/(g.K); khối lượng riêng của nước là ρ = 1 g/cm³; nhiệt nóng chảy riêng của nước đá là λ = 334 J/g. Gọi t là nhiệt độ cuối của cốc nước khi cân bằng nhiệt.",
+    "items": [
+      { "t": "a) Nhiệt lượng để làm nóng chảy 30 gam nước đá là 10020 J.", "a": true },
+      { "t": "b) Nhiệt lượng thu để nâng nhiệt độ của 30 gam nước ở 0°C đến nhiệt độ t là 126t.", "a": true },
+      { "t": "c) Nhiệt lượng tỏa ra từ 0,2 lít nước ở 20°C để giảm nhiệt độ xuống t là Q = 16800 - 840t.", "a": true },
+      { "t": "d) Giá trị của t là 7°C (làm tròn kết quả đến hàng đơn vị).", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 3. Một quả bóng có dung tích 2,5 lít. Người ta bơm 45 lần không khí ở áp suất 10⁵ Pa vào bóng. Mỗi lần bơm được 125 cm³ không khí. Coi quả bóng trước khi bơm không có không khí và trong khi bơm nhiệt độ của không khí không thay đổi.",
+    "items": [
+      { "t": "a) Định luật Boyle được áp dụng cho quá trình biến đổi trạng thái này.", "a": true },
+      { "t": "b) Sau 45 lần bơm thể tích không khí người ta đưa vào quả bóng là 5625 cm³ ở áp suất p₁ = 10⁵ Pa.", "a": true },
+      { "t": "c) Sau khi bơm cả thể tích và áp suất của không khí bên trong quả bóng đều không đổi.", "a": true },
+      { "t": "d) Sau 45 lần bơm áp suất cuối cùng của khối khí là 2,25 · 10⁵ Pa.", "a": true }
+    ]
+  },
+  {
+    "title": "Câu 4. Trong sự hóa hơi của chất, phát biểu nào đúng? Phát biểu nào sai?",
+    "items": [
+      { "t": "a) Nhiệt lượng cần cung cấp cho một lượng chất lỏng hoá hơi ở nhiệt độ không đổi không phụ thuộc vào khối lượng và bản chất của chất lỏng.", "a": false },
+      { "t": "b) Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần để chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ xác định.", "a": true },
+      { "t": "c) Nhiệt hoá hơi riêng của một chất tăng khi nhiệt độ tăng.", "a": false },
+      { "t": "d) Ứng dụng của nhiệt hoá hơi như: trong các thiết bị làm lạnh (như máy điều hoà nhiệt độ, dàn lạnh, dàn bay hơi,...), nồi hấp tiệt trùng trong y học, thiết bị xử lí rác thải ứng dụng công nghệ hoá hơi,...", "a": true }
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Gọi x, y và z lần lượt là khoảng cách trung bình giữa các phân tử của một chất ở thể rắn, lỏng và khí. Hệ thức đúng là:",
+    "options": [
+      "z < y < x.",
+      "x < z < y.",
+      "y < x < z.",
+      "x < y < z."
+    ],
+    "a": "x < y < z."
+  },
+  {
+    "q": "Hệ thức ΔU = A + Q khi Q < 0 và A > 0 mô tả quá trình:",
+    "options": [
+      "hệ truyền nhiệt và sinh công.",
+      "hệ nhận nhiệt và sinh công.",
+      "hệ truyền nhiệt và nhận công.",
+      "hệ nhận nhiệt và nhận công."
+    ],
+    "a": "hệ truyền nhiệt và nhận công."
+  },
+  {
+    "q": "Nhiệt độ nóng chảy riêng của vật rắn phụ thuộc vào:",
+    "options": [
+      "nhiệt độ của vật rắn và áp suất bên ngoài.",
+      "bản chất của vật rắn.",
+      "bản chất và nhiệt độ của vật rắn.",
+      "bản chất và áp suất bên ngoài."
+    ],
+    "a": "bản chất của vật rắn."
+  },
+  {
+    "q": "Nhiệt lượng được truyền vào hỗn hợp nước đá đang tan để làm tan chảy một phần nước đá. Trong quá trình này, hỗn hợp nước đá:",
+    "options": [
+      "thực hiện công.",
+      "có nhiệt độ tăng lên.",
+      "có nội năng tăng lên.",
+      "thực hiện công, nhiệt độ và nội năng đều tăng."
+    ],
+    "a": "có nội năng tăng lên."
+  },
+  {
+    "q": "Ta có 8 gam khí Oxygen thì được bao nhiêu mol khí Oxygen?",
+    "options": [
+      "0,125.",
+      "0,250.",
+      "0,500.",
+      "1,000."
+    ],
+    "a": "0,250."
+  },
+  {
+    "q": "Khi tăng nhiệt độ của một lượng khí từ 32°C lên 117°C và giữ áp suất khí không đổi thì thể tích khí tăng thêm 1,7 lít. Thể tích khí ban đầu là:",
+    "options": [
+      "6,10 lít.",
+      "7,80 lít.",
+      "1,32 lít.",
+      "0,46 lít."
+    ],
+    "a": "6,10 lít."
+  },
+  {
+    "q": "Một khối khí ở nhiệt độ 37°C có áp suất p = 5 · 10⁻⁹ Pa. Hằng số Boltzmann k = 1,38 · 10⁻²³ J/K. Số lượng phân tử trên mỗi lít của khối khí khoảng:",
+    "options": [
+      "1,2 · 10¹⁰.",
+      "1,2 · 10⁹.",
+      "1,2 · 10⁸.",
+      "2,4 · 10¹¹."
+    ],
+    "a": "1,2 · 10¹⁰."
+  },
+  {
+    "q": "Phương trình trạng thái của khí lí tưởng cho biết mối liên hệ giữa:",
+    "options": [
+      "nhiệt độ và áp suất.",
+      "nhiệt độ và thể tích.",
+      "thể tích và áp suất.",
+      "nhiệt độ, áp suất và thể tích."
+    ],
+    "a": "nhiệt độ, áp suất và thể tích."
+  },
+  {
+    "q": "Một lượng khí lí tưởng xác định biến đổi theo chu trình như hình vẽ bên. Nếu biểu diễn quá trình đó sang hệ trục tọa độ (V, T) thì đồ thị đúng là (Hình vẽ: Đồ thị hệ (O, T, p) gồm chu trình tam giác (1) → (2) → (3) → (1)):",
+    "options": [
+      "Hình 1.",
+      "Hình 2.",
+      "Hình 3.",
+      "Hình 4."
+    ],
+    "a": "Hình 1."
+  },
+  {
+    "q": "Điều nào sau đây không đúng trong sự chuyển thể chất?",
+    "options": [
+      "Sự bay hơi là quá trình chuyển từ thể lỏng sang thể khí ở bề mặt chất lỏng.",
+      "Sự nóng chảy là quá trình chuyển từ thể rắn sang thể lỏng.",
+      "Sự ngưng tụ là quá trình chuyển từ thể lỏng sang thể rắn.",
+      "Sự sôi là quá trình chuyển từ thể lỏng sang thể khí xảy ra ở bên trong và trên bề mặt chất lỏng."
+    ],
+    "a": "Sự ngưng tụ là quá trình chuyển từ thể lỏng sang thể rắn."
+  },
+  {
+    "q": "Nội năng của vật bị thay đổi không phải do quá trình truyền nhiệt là:",
+    "options": [
+      "chậu nước để ngoài nắng một lúc thì nóng lên.",
+      "gió mùa đông bắc tràn về làm cho không khí lạnh đi.",
+      "khi trời lạnh, ta xoa hai tay vào nhau cho ấm lên.",
+      "cho nước nóng vào ly thì ta cầm ly cảm thấy nóng."
+    ],
+    "a": "khi trời lạnh, ta xoa hai tay vào nhau cho ấm lên."
+  },
+  {
+    "q": "Một hệ gồm ba vật, mỗi vật có nhiệt độ 30°C. Nhiệt độ của hệ là:",
+    "options": [
+      "90°C.",
+      "100°C.",
+      "15°C.",
+      "30°C."
+    ],
+    "a": "30°C."
+  },
+  {
+    "q": "Các vật không thể có nhiệt độ thấp hơn:",
+    "options": [
+      "0°C.",
+      "100 K.",
+      "-273,15°C.",
+      "273,15 K."
+    ],
+    "a": "-273,15°C."
+  },
+  {
+    "q": "Hoa Kỳ thường sử dụng nhiệt kế có thang nhiệt độ Fahrenheit, đơn vị là °F. Trong đó, 0°C tương ứng với 32°F và nhiệt độ của nước tinh khiết khi sôi ở áp suất 1 atm là 212°F. Thân nhiệt người là 36,8°C thì số chỉ tương ứng là bao nhiêu °F (lấy kết quả với 1 chữ số thập phân)?",
+    "options": [
+      "175,2°F.",
+      "68,8°F.",
+      "98,2°F.",
+      "-36,8°F."
+    ],
+    "a": "98,2°F."
+  },
+  {
+    "q": "Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần để làm cho 1 kg chất đó:",
+    "options": [
+      "chuyển hoàn toàn thành hơi ở nhiệt độ sôi.",
+      "chuyển hoàn toàn thành hơi ở tất cả các nhiệt độ.",
+      "tăng nhiệt độ tới nhiệt độ sôi và bay hơi.",
+      "tăng nhiệt độ tới nhiệt độ sôi."
+    ],
+    "a": "chuyển hoàn toàn thành hơi ở nhiệt độ sôi."
+  },
+  {
+    "q": "Phát biểu nào về các khí lí tưởng là không đúng?",
+    "options": [
+      "Có thể tích riêng không đáng kể.",
+      "Có lực tương tác với nhau không đáng kể.",
+      "Có khối lượng không đáng kể.",
+      "Chỉ tương tác khi va chạm."
+    ],
+    "a": "Có khối lượng không đáng kể."
+  },
+  {
+    "q": "Thông số trạng thái 1 (p₁, V₁, T₁) và trạng thái 2 (p₂, V₂, T₂), biểu thức nào sau đây là của định luật Boyle của một lượng khí nhất định?",
+    "options": [
+      "V₁ / T₁ = V₂ / T₂.",
+      "V₁ / p₁ = V₂ / p₂.",
+      "p₁ / V₁ = p₂ / V₂.",
+      "p₁V₁ = p₂V₂."
+    ],
+    "a": "p₁V₁ = p₂V₂."
+  },
+  {
+    "q": "Khi được nén đẳng nhiệt từ thể tích 10 lít đến 5 lít, áp suất khí tăng thêm 0,5 atm. Áp suất ban đầu của khí là:",
+    "options": [
+      "1,5 atm.",
+      "0,5 atm.",
+      "1,0 atm.",
+      "0,75 atm."
+    ],
+    "a": "1,0 atm."
+  }
+]
