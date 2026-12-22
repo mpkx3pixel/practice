@@ -1,14 +1,23 @@
 :root {
-  --bg: #121417;
-  --surface: #1a1d21;
-  --surface-hover: #22262b;
-  --border: #2a2e34;
-  --text: #e6e8ea;
-  --text-muted: #9aa0a6;
-  --accent: #7aa2f7;
+  /* Bảng màu Giáng sinh — nền xanh thông đêm, điểm nhấn đỏ holly */
+  --bg: #0f1512;
+  --surface: #17201b;
+  --surface-hover: #1f2b24;
+  --border: #2b3a31;
+  --text: #eef3ef;
+  --text-muted: #a6b4aa;
+  --accent: #ec6a74;
+  --accent-soft: rgba(236, 106, 116, 0.12);
+  --on-accent: #1a1012;
   --correct: #9ece6a;
+  --correct-soft: rgba(158, 206, 106, 0.10);
   --incorrect: #f7768e;
   --answered: #e0af68;
+
+  /* Trang trí: quầng sáng ấm + tuyết rơi */
+  --glow-red: rgba(236, 106, 116, 0.10);
+  --glow-green: rgba(110, 205, 150, 0.07);
+  --snow-color: rgba(255, 255, 255, 0.6);
 }
 
 * {
@@ -29,10 +38,72 @@ body {
   padding: 48px 24px;
 }
 
+/* Quầng sáng lễ hội rất nhẹ phía sau nội dung */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 42% at 12% 0%, var(--glow-red), transparent 70%),
+    radial-gradient(55% 40% at 88% 4%, var(--glow-green), transparent 72%);
+}
+
+/* Tuyết rơi: 3 lớp hạt nhỏ, dịu mắt; tắt khi người dùng giảm chuyển động */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.75;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(2px 2px at 140px 90px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(1px 1px at 70px 190px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(2px 2px at 110px 240px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(1px 1px at 60px 70px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 300px 150px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(1px 1px at 220px 300px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(2px 2px at 70px 60px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(1px 1px at 250px 260px, var(--snow-color) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 420px 380px, var(--snow-color) 50%, transparent 51%);
+  background-size: 260px 260px, 260px 260px, 260px 260px, 260px 260px, 260px 260px,
+                   390px 390px, 390px 390px, 390px 390px, 390px 390px, 520px 520px;
+  background-position: 12px 18px, 140px 90px, 70px 190px, 110px 240px, 60px 70px,
+                       300px 150px, 220px 300px, 70px 60px, 250px 260px, 420px 380px;
+  animation: snowfall 34s linear infinite;
+}
+
+@keyframes snowfall {
+  to {
+    background-position:
+      12px 538px, 140px 610px, 70px 710px, 110px 760px, 60px 590px,
+      300px 930px, 220px 1080px, 70px 840px, 250px 1040px, 420px 1420px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after {
+    animation: none;
+    opacity: 0.45;
+  }
+}
+
 .container {
+  position: relative;
+  z-index: 1;
   max-width: 960px;
   margin: 0 auto;
 }
+
+/* Trang trí Giáng sinh nhỏ ở tiêu đề và chân trang */
+#home-header h1::before {
+  content: "🎄 ";
+}
+
+
 
 header h1 {
   font-size: 1.75rem;
@@ -73,7 +144,7 @@ header p {
 .filter-chip.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #121417;
+  color: var(--on-accent);
   font-weight: 600;
 }
 
@@ -85,6 +156,7 @@ header p {
 }
 
 .card {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -97,13 +169,32 @@ header p {
   text-decoration: none;
   color: inherit;
   cursor: pointer;
-  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  overflow: hidden;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease,
+              box-shadow 0.2s ease;
+}
+
+/* Dải ruy-băng đỏ–xanh hé ra khi rê chuột */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--answered), var(--correct));
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
 
 .card:hover {
   background: var(--surface-hover);
   border-color: var(--accent);
   transform: translateY(-2px);
+  box-shadow: 0 10px 26px -14px rgba(236, 106, 116, 0.55);
+}
+
+.card:hover::before,
+.card:focus-visible::before {
+  opacity: 1;
 }
 
 .card-title {
@@ -324,13 +415,13 @@ header p {
 }
 
 .option-row.correct {
-  border-color: var(--accent);
-  background: rgba(122, 162, 247, 0.08);
+  border-color: var(--correct);
+  background: var(--correct-soft);
   color: var(--text);
 }
 
 .option-row.correct .opt-letter {
-  color: var(--accent);
+  color: var(--correct);
 }
 
 .answer-row {
@@ -338,7 +429,7 @@ header p {
   align-items: flex-start;
   gap: 10px;
   padding: 10px 12px;
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--correct);
   background: var(--surface-hover);
   border-radius: 8px;
   font-size: 0.95rem;
@@ -348,7 +439,7 @@ header p {
 .answer-label {
   flex-shrink: 0;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--correct);
 }
 
 .answer-text {
@@ -606,7 +697,7 @@ header p {
 .tf-btn.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #121417;
+  color: var(--on-accent);
 }
 
 .tf-btn:disabled {
@@ -660,7 +751,7 @@ header p {
   border: none;
   border-radius: 10px;
   background: var(--accent);
-  color: #121417;
+  color: var(--on-accent);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -739,11 +830,11 @@ header p {
 .pal.current {
   background: var(--accent);
   border-color: var(--accent);
-  color: #121417;
+  color: var(--on-accent);
 }
 
 .pal.current:hover {
-  color: #121417;
+  color: var(--on-accent);
 }
 
 .pal-nav {
@@ -810,7 +901,7 @@ header p {
 .pal-page.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #121417;
+  color: var(--on-accent);
 }
 
 /* ===== Kiểm tra thử ===== */
@@ -853,7 +944,7 @@ header p {
 
 .practice-opt.selected {
   border-color: var(--accent);
-  background: rgba(122, 162, 247, 0.08);
+  background: var(--accent-soft);
 }
 
 .practice-opt.selected .opt-letter {
@@ -1052,7 +1143,7 @@ header p {
 }
 
 .code-summary:hover {
-  background: rgba(122, 162, 247, 0.1);
+  background: var(--accent-soft);
 }
 
 .code-block {
@@ -1166,7 +1257,7 @@ header p {
 }
 
 .sql-table tr:hover td {
-  background: rgba(122, 162, 247, 0.04);
+  background: rgba(236, 106, 116, 0.05);
 }
 
 .sql-error {
@@ -1201,16 +1292,24 @@ header p {
 
 /* Light theme — override :root defaults */
 [data-theme="light"] {
-  --bg: #f6f7f9;
+  /* Sáng: nền kem ấm, điểm nhấn đỏ holly đậm, tuyết xám xanh dịu */
+  --bg: #fffaf6;
   --surface: #ffffff;
-  --surface-hover: #eef0f3;
-  --border: #d7dbe0;
-  --text: #1f2328;
-  --text-muted: #5c6470;
-  --accent: #4c7fe0;
-  --correct: #4c7a2f;
+  --surface-hover: #fdf0ea;
+  --border: #ecdfd7;
+  --text: #23191a;
+  --text-muted: #6b5854;
+  --accent: #b3253a;
+  --accent-soft: rgba(179, 37, 58, 0.08);
+  --on-accent: #ffffff;
+  --correct: #2f7d4f;
+  --correct-soft: rgba(47, 125, 79, 0.08);
   --incorrect: #b0304a;
   --answered: #9a6b00;
+
+  --glow-red: rgba(179, 37, 58, 0.06);
+  --glow-green: rgba(47, 125, 79, 0.05);
+  --snow-color: rgba(120, 150, 180, 0.45);
 }
 
 /* Cụm điều khiển font + theme đặt trong #home-header */
