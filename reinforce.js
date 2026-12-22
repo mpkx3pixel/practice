@@ -98,6 +98,75 @@
     return pool;
   }
 
+  function emptyProgress() {
+    return { v: VERSION, wrong: {} };
+  }
+
+  function loadProgress(storage, now) {
+    try {
+      if (!storage || typeof storage.getItem !== 'function') return emptyProgress();
+      const raw = storage.getItem(STORAGE_KEY);
+      if (!raw) return emptyProgress();
+      const parsed = JSON.parse(raw);
+      if (!parsed || parsed.v !== VERSION || !parsed.wrong || typeof parsed.wrong !== 'object' || Array.isArray(parsed.wrong)) {
+        return emptyProgress();
+      }
+      const out = emptyProgress();
+      const ref = Number.isFinite(now) ? now : Date.now();
+      for (const key of Object.keys(parsed.wrong)) {
+        const entry = parsed.wrong[key];
+        if (!Array.isArray(entry) || entry.length < 2) continue;
+        const score = Number(entry[0]);
+        const lastSeen = Number(entry[1]);
+        if (!Number.isFinite(score) || !Number.isFinite(lastSeen)) continue;
+        const rounded = Math.round(score);
+        if (rounded < 1) continue;
+        const clamped = Math.min(SCORE_MAX, rounded);
+        if (ref - lastSeen > PRUNE_MS) continue;
+        out.wrong[key] = [clamped, lastSeen];
+      }
+      return out;
+    } catch (err) {
+      return emptyProgress();
+    }
+  }
+
+  function saveProgress(storage, data) {
+    try {
+      if (!storage || typeof storage.setItem !== 'function') return false;
+      storage.setItem(STORAGE_KEY, JSON.stringify(data));
+      return true;
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function scoreOf(data, hash) {
+    const entry = data && data.wrong && data.wrong[hash];
+    return entry ? entry[0] : 0;
+  }
+
+  function recordResult(data, hash, correct, now) {
+    const wrong = {};
+    const src = (data && data.wrong) || {};
+    for (const key of Object.keys(src)) {
+      wrong[key] = Array.isArray(src[key]) ? src[key].slice() : src[key];
+    }
+    const ts = Number.isFinite(now) ? now : Date.now();
+    const existing = wrong[hash];
+    if (correct) {
+      if (existing) {
+        const next = existing[0] - 1;
+        if (next <= 0) delete wrong[hash];
+        else wrong[hash] = [next, ts];
+      }
+    } else {
+      const prev = existing ? existing[0] : 0;
+      wrong[hash] = [Math.min(SCORE_MAX, prev + 1), ts];
+    }
+    return { v: VERSION, wrong };
+  }
+
   const Reinforce = {
     STORAGE_KEY,
     VERSION,
@@ -112,6 +181,11 @@
     detectType,
     timerSeconds,
     buildPool,
+    emptyProgress,
+    loadProgress,
+    saveProgress,
+    scoreOf,
+    recordResult,
   };
 
   root.Reinforce = Reinforce;

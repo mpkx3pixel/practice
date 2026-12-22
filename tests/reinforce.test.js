@@ -75,3 +75,52 @@ test('buildPool chịu item thiếu field', () => {
   assert.strictEqual(pool[0].kind, 'tf');
   assert.strictEqual(R.buildPool([{ section: {}, list: [{ type: 'sql', q: 'q' }] }]).length, 0);
 });
+
+function fakeStorage(initial) {
+  const map = new Map(initial ? [[R.STORAGE_KEY, initial]] : []);
+  return {
+    getItem: (k) => (map.has(k) ? map.get(k) : null),
+    setItem: (k, v) => map.set(k, v),
+    dump: () => map.get(R.STORAGE_KEY),
+  };
+}
+const NOW = 1_800_000_000_000;
+const DAY = 24 * 60 * 60 * 1000;
+
+test('recordResult: sai +1 kẹp 5, đúng -1 về 0 thì xoá, không mutate input', () => {
+  let d = R.emptyProgress();
+  const d0 = d;
+  d = R.recordResult(d, 'h1', false, NOW);
+  assert.deepStrictEqual(d0.wrong, {});
+  assert.deepStrictEqual(d.wrong.h1, [1, NOW]);
+  for (let i = 0; i < 10; i++) d = R.recordResult(d, 'h1', false, NOW + i);
+  assert.strictEqual(R.scoreOf(d, 'h1'), 5);
+  assert.deepStrictEqual(d.wrong.h1, [5, NOW + 9]);
+  d = R.recordResult(d, 'h1', true, NOW + 10);
+  assert.deepStrictEqual(d.wrong.h1, [4, NOW + 10]);
+  d = R.recordResult(d, 'h2', true, NOW + 11);
+  assert.strictEqual(R.scoreOf(d, 'h2'), 0); // đúng câu chưa từng sai -> không tạo mục
+  let d2 = R.emptyProgress();
+  d2 = R.recordResult(d2, 'x', false, NOW);
+  d2 = R.recordResult(d2, 'x', true, NOW + 1);
+  assert.deepStrictEqual(d2.wrong, {}); // 1 -> 0 thì xoá
+});
+
+test('load/saveProgress vòng tròn, lọc hết hạn 30 ngày và dữ liệu hỏng', () => {
+  const s = fakeStorage();
+  assert.strictEqual(R.saveProgress(s, { v: 1, wrong: { h1: [2, NOW], h2: [1, NOW - 31 * DAY] } }), true);
+  const back = R.loadProgress(s, NOW + 1);
+  assert.deepStrictEqual(back, { v: 1, wrong: { h1: [2, NOW] } });
+  assert.deepStrictEqual(R.loadProgress(fakeStorage('{not json'), NOW), { v: 1, wrong: {} });
+  assert.deepStrictEqual(R.loadProgress(fakeStorage(JSON.stringify({ v: 2, wrong: { h1: [1, NOW] } })), NOW), { v: 1, wrong: {} });
+  assert.deepStrictEqual(R.loadProgress(fakeStorage(JSON.stringify({ v: 1, wrong: { h1: 'x', h2: [0, NOW], h3: [9, NOW], h4: [2] } })), NOW),
+                         { v: 1, wrong: { h3: [5, NOW] } });
+});
+
+test('storage ném lỗi hoặc vắng mặt -> không ném, trả an toàn', () => {
+  const boom = { getItem() { throw new Error('blocked'); }, setItem() { throw new Error('quota'); } };
+  assert.deepStrictEqual(R.loadProgress(boom, NOW), { v: 1, wrong: {} });
+  assert.strictEqual(R.saveProgress(boom, R.emptyProgress()), false);
+  assert.deepStrictEqual(R.loadProgress(null, NOW), { v: 1, wrong: {} });
+  assert.strictEqual(R.saveProgress(undefined, R.emptyProgress()), false);
+});
