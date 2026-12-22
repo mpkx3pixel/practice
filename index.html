@@ -71,6 +71,14 @@
       <div id="test-content"></div>
     </section>
 
+    <section id="reinforce-view" hidden>
+      <button class="back-btn" id="reinforce-back-btn" type="button">← Quay lại chọn chế độ</button>
+      <h2 class="ex-title" id="reinforce-ex-title"></h2>
+      <p class="ex-meta" id="reinforce-ex-meta"></p>
+      <h1 class="mode-heading">Học tăng cường</h1>
+      <div id="reinforce-content"></div>
+    </section>
+
     <footer class="footer">Made by x3pixel ❄ Merry Christmas 🎄</footer>
   </div>
 
@@ -78,6 +86,7 @@
   <script src="outline.js"></script>
   <script src="sql-engine.js"></script>
   <script src="practice.js"></script>
+  <script src="reinforce.js"></script>
   <script src="test.js"></script>
   <script>
     const MODES = [
@@ -98,6 +107,12 @@
         icon: '📝',
         name: 'Kiểm tra thử',
         desc: 'Làm toàn bộ đề cương trong một lượt để xem số điểm hiện tại của bạn.',
+      },
+      {
+        id: 'reinforce',
+        icon: '🔁',
+        name: 'Học tăng cường',
+        desc: 'Trộn câu trắc nghiệm và đúng/sai, trả lời trong 15–30 giây, câu sai quay lại nhiều hơn.',
       },
     ];
 
@@ -193,7 +208,7 @@
     }
 
     function showOnly(viewID) {
-      for (const id of ['home-view', 'mode-view', 'outline-view', 'practice-view', 'test-view']) {
+      for (const id of ['home-view', 'mode-view', 'outline-view', 'practice-view', 'test-view', 'reinforce-view']) {
         document.getElementById(id).hidden = id !== viewID;
       }
     }
@@ -218,7 +233,7 @@
           </span>
           <span class="option-arrow">→</span>
         `;
-        if (mode.id === 'outline' || mode.id === 'practice' || mode.id === 'test') {
+        if (mode.id) {
           option.addEventListener('click', () => setHash(`#${ex.id}/${mode.id}`));
         }
         options.appendChild(option);
@@ -226,6 +241,7 @@
     }
 
     async function route() {
+      if (window.Reinforce && Reinforce.destroy) Reinforce.destroy();
       const [exID, mode] = decodeURIComponent(location.hash.slice(1)).split('/');
 
       if (!exID) {
@@ -275,6 +291,15 @@
         showOnly('test-view');
         await Test.render(document.getElementById('test-content'), ex);
       }
+
+      if (mode === 'reinforce') {
+        document.getElementById('reinforce-ex-title').textContent = ex.title;
+        document.getElementById('reinforce-ex-meta').textContent =
+          `${ex.sections?.length ?? 0} phần · ${ex.total_questions ?? 0} câu hỏi`;
+        document.getElementById('reinforce-back-btn').dataset.exId = ex.id;
+        showOnly('reinforce-view');
+        await Reinforce.render(document.getElementById('reinforce-content'), ex);
+      }
     }
 
     document.getElementById('back-btn').addEventListener('click', () => setHash(''));
@@ -285,6 +310,9 @@
       setHash(`#${event.currentTarget.dataset.exId}`);
     });
     document.getElementById('test-back-btn').addEventListener('click', (event) => {
+      setHash(`#${event.currentTarget.dataset.exId}`);
+    });
+    document.getElementById('reinforce-back-btn').addEventListener('click', (event) => {
       setHash(`#${event.currentTarget.dataset.exId}`);
     });
     window.addEventListener('hashchange', route);

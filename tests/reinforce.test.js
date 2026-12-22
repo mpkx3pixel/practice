@@ -150,3 +150,41 @@ test('insertBack chèn cách 1–5 câu, deck rỗng thì đứng một mình', 
   assert.deepStrictEqual(R.insertBack(['a'], e, () => 0.5), ['a', e]);
   assert.strictEqual(deck.length, 7); // không mutate
 });
+
+test('isCorrect chấm mcq theo chỉ số và tf theo boolean', () => {
+  const pool = R.buildPool([{ section: { title: '' }, list: [mcq, tf] }]);
+  const m = pool[0];
+  assert.strictEqual(R.isCorrect(m, 1), true);
+  assert.strictEqual(R.isCorrect(m, 0), false);
+  assert.strictEqual(R.isCorrect(m, 99), false);
+  assert.strictEqual(R.isCorrect(pool[1], true), true);
+  assert.strictEqual(R.isCorrect(pool[1], false), false);
+  assert.strictEqual(R.isCorrect(pool[2], false), true);
+});
+
+test('formatClock trả mm:ss làm tròn lên, không âm', () => {
+  assert.strictEqual(R.formatClock(0), '00:00');
+  assert.strictEqual(R.formatClock(-500), '00:00');
+  assert.strictEqual(R.formatClock(1), '00:01');
+  assert.strictEqual(R.formatClock(59_001), '01:00');
+  assert.strictEqual(R.formatClock(600_000), '10:00');
+  assert.strictEqual(R.formatClock(1_800_000), '30:00');
+});
+
+test('index.html nối chế độ học tăng cường', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  assert.ok(html.includes("id: 'reinforce'"), 'thiếu mode reinforce trong MODES');
+  assert.ok(html.includes('id="reinforce-view"'), 'thiếu section reinforce-view');
+  assert.ok(html.includes('id="reinforce-back-btn"'), 'thiếu nút back');
+  assert.ok(html.includes('id="reinforce-content"'), 'thiếu vùng nội dung');
+  assert.ok(html.includes("'reinforce-view'"), 'showOnly chưa có reinforce-view');
+  assert.ok(html.includes("mode === 'reinforce'"), 'route chưa có nhánh reinforce');
+  assert.ok(html.includes('Reinforce.render'), 'route chưa gọi Reinforce.render');
+  assert.ok(html.includes('Reinforce.destroy'), 'route chưa gọi Reinforce.destroy');
+  const iScript = html.indexOf('<script src="reinforce.js"></script>');
+  assert.ok(iScript !== -1, 'chưa nạp reinforce.js');
+  assert.ok(iScript > html.indexOf('<script src="practice.js"></script>'), 'reinforce.js phải sau practice.js');
+  assert.ok(iScript < html.indexOf('const MODES ='), 'reinforce.js phải trước script inline');
+});
