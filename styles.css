@@ -14,10 +14,11 @@
   --incorrect: #f7768e;
   --answered: #e0af68;
 
-  /* Trang trí: quầng sáng ấm + tuyết rơi */
+  /* Trang trí: quầng sáng ấm + tuyết rơi + mũ tuyết đọng */
   --glow-red: rgba(236, 106, 116, 0.10);
   --glow-green: rgba(110, 205, 150, 0.07);
   --snow-color: rgba(255, 255, 255, 0.6);
+  --snow-fill: #eef2f4;
 }
 
 * {
@@ -155,8 +156,30 @@ header p {
   gap: 16px;
 }
 
-.card {
+/* Mũ tuyết đọng trên card đề: SVG vẽ theo chiều rộng thật (snow.js) */
+.snow {
+  position: absolute;
+  left: -1px; /* bù border 1px để mép trên trùng viền card */
+  top: -1px;
+  z-index: 2;
+  pointer-events: none;
+  overflow: visible;
+  filter: drop-shadow(0 2px 1px rgba(160, 180, 200, 0.45));
+}
+
+.snow path {
+  fill: var(--snow-fill);
+}
+
+/* Các khối nhận mũ tuyết cần làm gốc định vị (sidebar đã sticky sẵn) */
+.card,
+.option,
+.question,
+.test-scoreboard {
   position: relative;
+}
+
+.card {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -169,7 +192,6 @@ header p {
   text-decoration: none;
   color: inherit;
   cursor: pointer;
-  overflow: hidden;
   transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease,
               box-shadow 0.2s ease;
 }
@@ -178,8 +200,10 @@ header p {
 .card::before {
   content: "";
   position: absolute;
-  inset: 0 0 auto;
+  inset: auto 0 0;
   height: 3px;
+  z-index: 1;
+  border-radius: 0 0 12px 12px;
   background: linear-gradient(90deg, var(--accent), var(--answered), var(--correct));
   opacity: 0;
   transition: opacity 0.2s ease;
@@ -1310,6 +1334,7 @@ header p {
   --glow-red: rgba(179, 37, 58, 0.06);
   --glow-green: rgba(47, 125, 79, 0.05);
   --snow-color: rgba(120, 150, 180, 0.45);
+  --snow-fill: #eef2f4;
 }
 
 /* Cụm điều khiển font + theme đặt trong #home-header */
