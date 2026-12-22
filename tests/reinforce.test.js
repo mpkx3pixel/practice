@@ -188,3 +188,112 @@ test('index.html nối chế độ học tăng cường', () => {
   assert.ok(iScript > html.indexOf('<script src="practice.js"></script>'), 'reinforce.js phải sau practice.js');
   assert.ok(iScript < html.indexOf('const MODES ='), 'reinforce.js phải trước script inline');
 });
+
+function makeFakeElement(tag, className) {
+  const node = {
+    tag,
+    className: className || '',
+    children: [],
+    parentNode: null,
+    style: {},
+    dataset: {},
+    textContent: '',
+    disabled: false,
+    type: '',
+    _listeners: {},
+    classList: {
+      _set: new Set(),
+      add(c) { this._set.add(c); },
+      remove(c) { this._set.delete(c); },
+      toggle(c, f) {
+        const on = f === undefined ? !this._set.has(c) : !!f;
+        if (on) this._set.add(c);
+        else this._set.delete(c);
+      },
+      contains(c) { return this._set.has(c); },
+    },
+    addEventListener(ev, fn) { (this._listeners[ev] = this._listeners[ev] || []).push(fn); },
+    removeEventListener(ev, fn) {
+      const l = this._listeners[ev] || [];
+      const i = l.indexOf(fn);
+      if (i >= 0) l.splice(i, 1);
+    },
+    appendChild(child) { child.parentNode = this; this.children.push(child); return child; },
+    append(...kids) { for (const k of kids) { k.parentNode = this; this.children.push(k); } },
+    remove() {
+      const p = this.parentNode;
+      if (!p) return;
+      const i = p.children.indexOf(this);
+      if (i >= 0) p.children.splice(i, 1);
+    },
+  };
+  Object.defineProperty(node, 'innerHTML', {
+    get() { return ''; },
+    set(v) { if (v === '') node.children = []; },
+  });
+  return node;
+}
+
+function allText(node) {
+  let out = node.textContent || '';
+  for (const c of node.children || []) out += ' ' + allText(c);
+  return out;
+}
+
+function makeFakeDocument() {
+  const doc = {
+    hidden: false,
+    _listeners: {},
+    addEventListener(ev, fn) { (doc._listeners[ev] = doc._listeners[ev] || []).push(fn); },
+    removeEventListener(ev, fn) {
+      const l = doc._listeners[ev] || [];
+      const i = l.indexOf(fn);
+      if (i >= 0) l.splice(i, 1);
+    },
+  };
+  return doc;
+}
+
+test('render: tải đề cũ xong muộn không ghi đè đề mới đang mở', async () => {
+  const saved = {
+    document: global.document,
+    localStorage: global.localStorage,
+    el: global.el,
+    fetch: global.fetch,
+    appendQuestionImage: global.appendQuestionImage,
+    stripNumbering: global.stripNumbering,
+    location: global.location,
+  };
+  const pending = [];
+  global.document = makeFakeDocument();
+  global.localStorage = fakeStorage();
+  global.location = { hash: '' };
+  global.el = (tag, cls) => makeFakeElement(tag, cls);
+  global.appendQuestionImage = () => {};
+  global.stripNumbering = (t) => t;
+  global.fetch = (url) => new Promise((resolve) => {
+    pending.push({ url, resolve: (list) => resolve({ ok: true, json: async () => list }) });
+  });
+  try {
+    const container = makeFakeElement('div');
+    const exA = { id: 'A', title: 'Đề A', sections: [{ title: 'S', file_path: 'a.json' }] };
+    const exB = { id: 'B', title: 'Đề B', sections: [{ title: 'S', file_path: 'b.json' }] };
+    const pA = R.render(container, exA);
+    const pB = R.render(container, exB);
+    const aFetch = pending.find((p) => p.url === 'a.json');
+    const bFetch = pending.find((p) => p.url === 'b.json');
+    assert.ok(aFetch && bFetch, 'phải gọi fetch cho cả hai đề');
+    // Đề mới (B) tải xong trước
+    bFetch.resolve([{ title: 'S', items: [{ t: 'ý 1', a: true }, { t: 'ý 2', a: false }] }]);
+    await pB;
+    // Đề cũ (A) tải xong muộn
+    aFetch.resolve([{ q: 'Câu A?', options: ['x', 'y'], a: 'x' }]);
+    await pA;
+    const text = allText(container);
+    assert.ok(text.includes('0 câu trắc nghiệm · 2 ý đúng/sai'), `màn hình phải là của đề B: ${text}`);
+    assert.ok(!text.includes('1 câu trắc nghiệm'), `đề A không được ghi đè: ${text}`);
+  } finally {
+    R.destroy();
+    Object.assign(global, saved);
+  }
+});

@@ -219,6 +219,7 @@
     storageOk: null,
     state: null,
     refs: null,
+    renderToken: 0,
     _interval: null,
     _onKey: null,
     _onVisibility: null,
@@ -247,6 +248,7 @@
 
   function destroy() {
     clearTimersAndListeners();
+    ui.renderToken++;
     ui.active = false;
     ui.state = null;
     ui.refs = null;
@@ -255,16 +257,19 @@
     ui.entries = null;
   }
 
-  async function loadSections(exercise) {
+  async function loadSections(exercise, token) {
     const loaded = [];
     for (const section of exercise.sections || []) {
+      if (token !== ui.renderToken || !ui.active) return null;
       let list;
       if (ui.cache[section.file_path]) {
         list = ui.cache[section.file_path];
       } else {
         const res = await fetch(section.file_path);
+        if (token !== ui.renderToken || !ui.active) return null;
         if (!res.ok) throw new Error(`${section.file_path}: ${res.statusText}`);
         list = await res.json();
+        if (token !== ui.renderToken || !ui.active) return null;
         ui.cache[section.file_path] = list;
       }
       loaded.push({ section, list });
@@ -274,6 +279,7 @@
 
   async function render(container, exercise) {
     destroy();
+    const token = ++ui.renderToken;
     ui.active = true;
     ui.container = container;
     ui.exercise = exercise;
@@ -285,15 +291,15 @@
 
     let sections;
     try {
-      sections = await loadSections(exercise);
+      sections = await loadSections(exercise, token);
     } catch (err) {
       console.error(err);
-      if (ui.active && ui.container === container) {
+      if (ui.active && ui.container === container && token === ui.renderToken) {
         status.textContent = 'Không thể tải bài học tăng cường.';
       }
       return;
     }
-    if (!ui.active || ui.container !== container) return;
+    if (!sections || !ui.active || ui.container !== container || token !== ui.renderToken) return;
 
     const entries = buildPool(sections);
     status.remove();
