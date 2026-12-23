@@ -1547,6 +1547,7 @@ header p {
 .reinforce-auto-label {
   color: var(--text);
   font-size: 0.95rem;
+  cursor: pointer;
 }
 
 .reinforce-auto-state {

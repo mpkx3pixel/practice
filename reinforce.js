@@ -240,6 +240,14 @@
     }
   }
 
+  function readAutoNextFromDocument() {
+    try {
+      return readAutoNextCookie(typeof document !== 'undefined' ? document.cookie : '');
+    } catch (err) {
+      return false;
+    }
+  }
+
   /* ===== Giao diện chế độ Học tăng cường ===== */
 
   const LETTERS = 'ABCDEFGH';
@@ -366,7 +374,7 @@
   function renderPicker() {
     if (!ui.active || !ui.container) return;
     const container = ui.container;
-    ui.autoNext = readAutoNextCookie(typeof document !== 'undefined' ? document.cookie : '');
+    ui.autoNext = readAutoNextFromDocument();
     container.innerHTML = '';
 
     const wrap = el('div', 'reinforce-picker');
@@ -403,11 +411,13 @@
       autoBtn.classList.toggle('is-on', ui.autoNext);
       autoState.textContent = ui.autoNext ? 'Bật' : 'Tắt';
     };
-    autoBtn.addEventListener('click', () => {
+    const toggleAuto = () => {
       ui.autoNext = !ui.autoNext;
       writeAutoNextCookie(ui.autoNext);
       syncAuto();
-    });
+    };
+    autoBtn.addEventListener('click', toggleAuto);
+    autoLabel.addEventListener('click', toggleAuto);
     syncAuto();
     autoRow.append(autoLabel, autoBtn, autoState);
 
@@ -512,12 +522,16 @@
   }
 
   function runAutoNext() {
+    const dueAt = ui._autoDueAt;
     ui._autoTimer = null;
     ui._autoDueAt = 0;
     ui._autoRemaining = 0;
     const s = ui.state;
     if (!s || s.ended || s.phase !== 'feedback' || !s.autoNext) return;
-    if (typeof document !== 'undefined' && document.hidden) return;
+    if (typeof document !== 'undefined' && document.hidden) {
+      ui._autoRemaining = Math.max(0, dueAt - Date.now());
+      return;
+    }
     if (Date.now() >= s.deadline) {
       finishSession('time');
       return;
@@ -757,12 +771,15 @@
     fb.appendChild(line);
     const next = el('button', 'practice-check');
     next.type = 'button';
-    next.textContent = s.deck.length === 0 && s.correct ? 'Xem tổng kết' : 'Câu tiếp theo';
+    const finalCard = s.deck.length === 0 && s.correct;
+    next.textContent = finalCard ? 'Xem tổng kết' : 'Câu tiếp theo';
     next.addEventListener('click', nextQuestion);
     fb.appendChild(next);
     if (s.autoNext) {
       const hint = el('p', 'reinforce-auto-hint');
-      hint.textContent = `Tự động chuyển câu sau ${AUTO_NEXT_MS / 1000} giây…`;
+      hint.textContent = finalCard
+        ? `Tự động xem tổng kết sau ${AUTO_NEXT_MS / 1000} giây…`
+        : `Tự động chuyển câu sau ${AUTO_NEXT_MS / 1000} giây…`;
       fb.appendChild(hint);
     }
     body.appendChild(fb);

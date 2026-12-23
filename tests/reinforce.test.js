@@ -332,8 +332,8 @@ function click(node) {
   for (const fn of (node._listeners.click || []).slice()) fn({ currentTarget: node, preventDefault() {} });
 }
 
-function emit(doc, ev) {
-  for (const fn of (doc._listeners[ev] || []).slice()) fn({});
+function emit(doc, ev, data) {
+  for (const fn of (doc._listeners[ev] || []).slice()) fn(Object.assign({ preventDefault() {} }, data || {}));
 }
 
 function mcqOption(container, index) {
@@ -473,6 +473,9 @@ test('picker: công tắc auto-next đọc cookie và ghi cookie khi bấm', asy
     assert.strictEqual(sw.getAttribute('aria-checked'), 'false');
     assert.ok(!hasClass(sw, 'is-on'));
     assert.ok(page.doc.cookie.startsWith('reinforce_auto_next=0; '), page.doc.cookie);
+    click(findByClass(container, 'reinforce-auto-label'));
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'true', 'bấm nhãn cũng bật/tắt');
+    assert.strictEqual(page.doc.cookie, 'reinforce_auto_next=1; path=/; max-age=31536000; SameSite=Lax');
   } finally {
     page.restore();
   }
@@ -491,14 +494,15 @@ test('picker: cookie đang bật thì công tắc hiện bật sẵn', async () 
   }
 });
 
-test('picker: không ghi được cookie vẫn bật/tắt được trong phiên', async () => {
+test('picker: không ghi được cookie vẫn bật/tắt và tự chuyển câu trong phiên', async () => {
   const doc = makeFakeDocument();
   let stored = '';
   Object.defineProperty(doc, 'cookie', {
     get() { return stored; },
     set() { throw new Error('cookie bị chặn'); },
   });
-  const page = setupFakePage({ doc, sections: [Q1] });
+  const page = setupFakePage({ doc, sections: [Q1, Q2] });
+  const clock = makeFakeClock(1000000);
   try {
     const container = makeFakeElement('div');
     await R.render(container, { id: 'T', title: 'Đề', sections: [{ title: 'Trắc nghiệm', file_path: 'an-toggle-blocked.json' }] });
@@ -506,6 +510,31 @@ test('picker: không ghi được cookie vẫn bật/tắt được trong phiên
     click(sw);
     assert.strictEqual(sw.getAttribute('aria-checked'), 'true');
     assert.strictEqual(stored, '');
+    click(findButton(container, '10 phút'));
+    click(mcqOption(container, 0));
+    clock.advance(2000);
+    assert.ok(allText(container).includes('Câu hai?'), allText(container));
+  } finally {
+    clock.restore();
+    page.restore();
+  }
+});
+
+test('picker: đọc cookie ném lỗi vẫn hiện công tắc ở trạng thái tắt', async () => {
+  const doc = makeFakeDocument();
+  Object.defineProperty(doc, 'cookie', {
+    get() { throw new Error('cookie bị chặn'); },
+    set() {},
+  });
+  const page = setupFakePage({ doc, sections: [Q1] });
+  try {
+    const container = makeFakeElement('div');
+    await R.render(container, { id: 'T', title: 'Đề', sections: [{ title: 'Trắc nghiệm', file_path: 'an-toggle-read-blocked.json' }] });
+    const sw = findByClass(container, 'reinforce-switch');
+    assert.ok(sw, 'vẫn dựng được màn chọn phiên');
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'false');
+    click(sw);
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'true');
   } finally {
     page.restore();
   }
@@ -581,6 +610,37 @@ test('auto-next: bấm "Câu tiếp theo" ngay thì không tự nhảy thêm l�
     const text = allText(h.container);
     assert.ok(text.includes('Câu hai?'), 'vẫn ở câu 2');
     assert.ok(!text.includes('Câu ba?'), 'không bị nhảy sang câu 3');
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: bấm Enter ngay thì không tự nhảy thêm lần nữa', async () => {
+  const h = await startSessionWith([Q1, Q2, Q3], { cookie: 'reinforce_auto_next=1', file: 'an-enter.json' });
+  try {
+    click(mcqOption(h.container, 0));
+    emit(h.page.doc, 'keydown', { key: 'Enter' });
+    assert.ok(allText(h.container).includes('Câu hai?'));
+    h.clock.advance(5000);
+    const text = allText(h.container);
+    assert.ok(text.includes('Câu hai?'), 'vẫn ở câu 2');
+    assert.ok(!text.includes('Câu ba?'), 'không bị nhảy sang câu 3');
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: câu cuối đúng thì sau 2 giây hiện tổng kết', async () => {
+  const h = await startSessionWith([Q1], { cookie: 'reinforce_auto_next=1', file: 'an-last.json' });
+  try {
+    click(mcqOption(h.container, 0));
+    const hint = findByClass(h.container, 'reinforce-auto-hint');
+    assert.ok(hint && hint.textContent.includes('tổng kết'), 'gợi ý nói rõ sẽ xem tổng kết');
+    assert.ok(findButton(h.container, 'Xem tổng kết'));
+    h.clock.advance(1999);
+    assert.ok(allText(h.container).includes('Chính xác!'));
+    h.clock.advance(1);
+    assert.ok(allText(h.container).includes('Đã thuộc hết các câu trong đề!'), allText(h.container));
   } finally {
     h.restore();
   }
