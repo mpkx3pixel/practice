@@ -205,15 +205,24 @@ function makeFakeElement(tag, className) {
     getAttribute(name) { return Object.prototype.hasOwnProperty.call(this.attrs, name) ? this.attrs[name] : null; },
     _listeners: {},
     classList: {
-      _set: new Set(),
-      add(c) { this._set.add(c); },
-      remove(c) { this._set.delete(c); },
-      toggle(c, f) {
-        const on = f === undefined ? !this._set.has(c) : !!f;
-        if (on) this._set.add(c);
-        else this._set.delete(c);
+      add(c) {
+        const set = new Set(String(node.className || '').split(/\s+/).filter(Boolean));
+        set.add(c);
+        node.className = [...set].join(' ');
       },
-      contains(c) { return this._set.has(c); },
+      remove(c) {
+        const set = new Set(String(node.className || '').split(/\s+/).filter(Boolean));
+        set.delete(c);
+        node.className = [...set].join(' ');
+      },
+      toggle(c, f) {
+        const has = String(node.className || '').split(/\s+/).includes(c);
+        const on = f === undefined ? !has : !!f;
+        if (on) this.add(c);
+        else this.remove(c);
+        return on;
+      },
+      contains(c) { return String(node.className || '').split(/\s+/).includes(c); },
     },
     addEventListener(ev, fn) { (this._listeners[ev] = this._listeners[ev] || []).push(fn); },
     removeEventListener(ev, fn) {
@@ -689,6 +698,105 @@ test('auto-next: destroy khi đang đếm thì hủy hẹn giờ', async () => {
     h.clock.advance(5000);
     assert.ok(allText(h.container).includes('Chính xác!'));
     assert.ok(!allText(h.container).includes('Câu hai?'));
+  } finally {
+    h.restore();
+  }
+});
+
+test('picker: không còn tô sáng mặc định 15 phút', async () => {
+  const page = setupFakePage({ cookie: '', sections: [Q1] });
+  try {
+    const container = makeFakeElement('div');
+    await R.render(container, { id: 'T', title: 'Đề', sections: [{ title: 'Trắc nghiệm', file_path: 'an-no-default.json' }] });
+    const buttons = findNodes(container, (n) => n.tag === 'button' && hasClass(n, 'reinforce-duration-btn'));
+    assert.deepStrictEqual(buttons.map((b) => b.textContent), ['10 phút', '15 phút', '25 phút', '30 phút']);
+    assert.ok(buttons.every((b) => !hasClass(b, 'is-default')), 'không nút thời lượng nào được tô sáng mặc định');
+  } finally {
+    page.restore();
+  }
+});
+
+test('auto-next: có thanh tiến trình 2 giây và tạm dừng khi ẩn tab', async () => {
+  const h = await startSessionWith([Q1, Q2], { cookie: 'reinforce_auto_next=1', file: 'an-bar.json' });
+  try {
+    click(mcqOption(h.container, 0));
+    const box = findByClass(h.container, 'reinforce-auto-next');
+    const fill = findByClass(h.container, 'reinforce-auto-fill');
+    const track = findByClass(h.container, 'reinforce-auto-track');
+    assert.ok(box && fill && track, 'có thanh tiến trình tự chuyển');
+    assert.strictEqual(fill.style.animationDuration, '2000ms');
+    assert.ok(!hasClass(box, 'is-paused'));
+    h.clock.advance(1000);
+    h.page.doc.hidden = true;
+    emit(h.page.doc, 'visibilitychange');
+    assert.ok(hasClass(box, 'is-paused'), 'thanh tiến trình dừng khi ẩn tab');
+    h.clock.advance(5000);
+    assert.ok(allText(h.container).includes('Chính xác!'));
+    h.page.doc.hidden = false;
+    emit(h.page.doc, 'visibilitychange');
+    assert.ok(!hasClass(box, 'is-paused'), 'thanh tiến trình chạy tiếp khi hiện tab');
+    h.clock.advance(1000);
+    assert.ok(allText(h.container).includes('Câu hai?'), allText(h.container));
+  } finally {
+    h.restore();
+  }
+});
+
+test('phím tắt MCQ: a/b/c/d chọn đáp án, bỏ qua khi giữ Ctrl', async () => {
+  const h = await startSessionWith([Q1, Q2], { file: 'an-keys-mcq.json' });
+  try {
+    emit(h.page.doc, 'keydown', { key: 'a', ctrlKey: true });
+    assert.ok(allText(h.container).includes('Câu một?'), 'Ctrl+A không được chọn đáp án');
+    assert.ok(!allText(h.container).includes('Chính xác!'));
+    emit(h.page.doc, 'keydown', { key: 'A' });
+    assert.ok(allText(h.container).includes('Chính xác!'), 'A chọn đáp án A');
+    assert.ok(allText(h.container).includes('Đáp án A1'));
+    emit(h.page.doc, 'keydown', { key: 'Enter' });
+    assert.ok(allText(h.container).includes('Câu hai?'));
+    emit(h.page.doc, 'keydown', { key: 'b' });
+    const text = allText(h.container);
+    assert.ok(text.includes('Chính xác!'), `phím b chọn đáp án B: ${text}`);
+  } finally {
+    h.restore();
+  }
+});
+
+const TF_ITEM = {
+  title: 'Đoạn dẫn đúng sai',
+  items: [
+    { t: 'Ý một đúng', a: true },
+    { t: 'Ý hai sai', a: false },
+  ],
+};
+
+test('phím tắt đúng/sai: mũi tên di chuyển qua lại, Enter xác nhận', async () => {
+  const h = await startSessionWith([TF_ITEM], { file: 'an-keys-tf.json' });
+  try {
+    assert.ok(allText(h.container).includes('Ý một đúng'), allText(h.container));
+    const findTf = (label) => findNodes(h.container, (n) =>
+      n.tag === 'button' && hasClass(n, 'tf-btn') && n.textContent === label)[0];
+    assert.ok(findByClass(h.container, 'reinforce-key-hint'), 'có gợi ý phím tắt');
+    assert.ok(hasClass(findTf('Đúng'), 'is-cursor'), 'mặc định con trỏ ở Đúng');
+    assert.ok(!hasClass(findTf('Sai'), 'is-cursor'));
+    emit(h.page.doc, 'keydown', { key: 'ArrowRight' });
+    assert.ok(allText(h.container).includes('Ý một đúng'), 'mũi tên chỉ di chuyển, chưa trả lời');
+    assert.ok(hasClass(findTf('Sai'), 'is-cursor'));
+    assert.ok(!hasClass(findTf('Đúng'), 'is-cursor'));
+    emit(h.page.doc, 'keydown', { key: 'ArrowLeft' });
+    assert.ok(hasClass(findTf('Đúng'), 'is-cursor'));
+    emit(h.page.doc, 'keydown', { key: 'ArrowDown' });
+    assert.ok(hasClass(findTf('Sai'), 'is-cursor'));
+    emit(h.page.doc, 'keydown', { key: 'ArrowUp' });
+    assert.ok(hasClass(findTf('Đúng'), 'is-cursor'));
+    emit(h.page.doc, 'keydown', { key: 'ArrowRight' });
+    emit(h.page.doc, 'keydown', { key: 'Enter' });
+    assert.ok(allText(h.container).includes('Sai rồi.'), 'chọn Sai cho ý đúng thì sai');
+    emit(h.page.doc, 'keydown', { key: 'Enter' });
+    assert.ok(allText(h.container).includes('Ý hai sai'), allText(h.container));
+    assert.ok(hasClass(findTf('Đúng'), 'is-cursor'), 'câu mới bắt đầu lại ở Đúng');
+    emit(h.page.doc, 'keydown', { key: 'ArrowRight' });
+    emit(h.page.doc, 'keydown', { key: 'Enter' });
+    assert.ok(allText(h.container).includes('Chính xác!'), allText(h.container));
   } finally {
     h.restore();
   }

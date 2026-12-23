@@ -4,7 +4,6 @@
   const STORAGE_KEY = 'practice.reinforce.v1';
   const VERSION = 1;
   const DURATIONS = [10, 15, 25, 30];
-  const DEFAULT_DURATION = 15;
   const SCORE_MAX = 5;
   const PRUNE_MS = 30 * 24 * 60 * 60 * 1000;
   const TIMER_MIN = 15;
@@ -391,7 +390,7 @@
 
     const durations = el('div', 'reinforce-durations');
     for (const min of DURATIONS) {
-      const btn = el('button', 'reinforce-duration-btn' + (min === DEFAULT_DURATION ? ' is-default' : ''));
+      const btn = el('button', 'reinforce-duration-btn');
       btn.type = 'button';
       btn.textContent = `${min} phút`;
       btn.addEventListener('click', () => startSession(min));
@@ -448,6 +447,7 @@
       questionDeadline: 0,
       response: null,
       correct: false,
+      tfCursor: true,
       autoNext: ui.autoNext === true,
       ended: false,
     };
@@ -480,6 +480,7 @@
     s.phase = 'question';
     s.response = null;
     s.correct = false;
+    s.tfCursor = true;
     s.questionMs = timerSeconds(s.current) * 1000;
     s.questionDeadline = Date.now() + s.questionMs;
     s.questionLeft = s.questionMs;
@@ -543,13 +544,16 @@
     if (ui._autoTimer === null) return;
     clearTimeout(ui._autoTimer);
     ui._autoTimer = null;
+    if (ui.refs && ui.refs.autoBox) ui.refs.autoBox.classList.add('is-paused');
     ui._autoRemaining = Math.max(0, ui._autoDueAt - Date.now());
     ui._autoDueAt = 0;
   }
 
   function resumeAutoNext() {
     const s = ui.state;
-    if (!s || s.ended || !s.autoNext || s.phase !== 'feedback' || ui._autoTimer !== null) return;
+    if (!s || s.ended || !s.autoNext || s.phase !== 'feedback') return;
+    if (ui.refs && ui.refs.autoBox) ui.refs.autoBox.classList.remove('is-paused');
+    if (ui._autoTimer !== null) return;
     scheduleAutoNext(ui._autoRemaining || 0);
   }
 
@@ -632,6 +636,8 @@
     ui.refs.timerFill = null;
     ui.refs.clock = null;
     ui.refs.nextBtn = null;
+    ui.refs.tfBtns = null;
+    ui.refs.autoBox = null;
 
     const top = el('div', 'reinforce-top');
     const count = el('span', 'practice-count');
@@ -705,7 +711,13 @@
       opts.appendChild(opt);
     });
     body.appendChild(opts);
-    if (graded) appendFeedback(body);
+    if (graded) {
+      appendFeedback(body);
+    } else {
+      const hint = el('p', 'reinforce-key-hint');
+      hint.textContent = 'Phím A B C D để chọn đáp án';
+      body.appendChild(hint);
+    }
   }
 
   function renderTf(body) {
@@ -733,14 +745,17 @@
     row.appendChild(text);
 
     const choices = el('div', 'tf-choices');
+    const tfBtns = {};
     for (const val of [true, false]) {
-      const btn = el('button', 'tf-btn');
+      const cursor = !graded && s.tfCursor === val;
+      const btn = el('button', 'tf-btn' + (cursor ? ' is-cursor' : ''));
       btn.type = 'button';
       btn.textContent = val ? 'Đúng' : 'Sai';
       if (graded) {
         btn.disabled = true;
       } else {
         btn.addEventListener('click', () => handleAnswer(val));
+        tfBtns[val ? 'true' : 'false'] = btn;
       }
       choices.appendChild(btn);
     }
@@ -754,7 +769,14 @@
       }
     }
     body.appendChild(row);
-    if (graded) appendFeedback(body);
+    if (graded) {
+      appendFeedback(body);
+    } else {
+      ui.refs.tfBtns = tfBtns;
+      const hint = el('p', 'reinforce-key-hint');
+      hint.textContent = '← → chọn Đúng/Sai · Enter xác nhận';
+      body.appendChild(hint);
+    }
   }
 
   function appendFeedback(body) {
@@ -776,20 +798,41 @@
     next.addEventListener('click', nextQuestion);
     fb.appendChild(next);
     if (s.autoNext) {
-      const hint = el('p', 'reinforce-auto-hint');
+      const autoBox = el('div', 'reinforce-auto-next');
+      const hint = el('span', 'reinforce-auto-hint');
       hint.textContent = finalCard
         ? `Tự động xem tổng kết sau ${AUTO_NEXT_MS / 1000} giây…`
         : `Tự động chuyển câu sau ${AUTO_NEXT_MS / 1000} giây…`;
-      fb.appendChild(hint);
+      const track = el('div', 'reinforce-auto-track');
+      const fill = el('div', 'reinforce-auto-fill');
+      fill.style.animationDuration = `${AUTO_NEXT_MS}ms`;
+      track.appendChild(fill);
+      track.setAttribute('aria-hidden', 'true');
+      autoBox.append(hint, track);
+      if (typeof document !== 'undefined' && document.hidden) autoBox.classList.add('is-paused');
+      fb.appendChild(autoBox);
+      ui.refs.autoBox = autoBox;
     }
     body.appendChild(fb);
     ui.refs.nextBtn = next;
+  }
+
+  function moveTfCursor(val) {
+    const s = ui.state;
+    if (!s || s.phase !== 'question' || !s.current || s.current.kind !== 'tf') return;
+    if (s.tfCursor === val) return;
+    s.tfCursor = val;
+    if (!ui.refs || !ui.refs.tfBtns) return;
+    for (const key of Object.keys(ui.refs.tfBtns)) {
+      ui.refs.tfBtns[key].classList.toggle('is-cursor', (key === 'true') === val);
+    }
   }
 
   function onKeyDown(e) {
     const s = ui.state;
     if (!s || s.ended || !ui.active) return;
     const key = String(e.key || '').toLowerCase();
+    if (!key || e.ctrlKey || e.metaKey || e.altKey) return;
     if (s.phase === 'feedback') {
       if (key === 'enter' || key === ' ') {
         e.preventDefault();
@@ -807,7 +850,16 @@
         handleAnswer(idx);
       }
     } else if (entry.kind === 'tf') {
-      if (key === '1') {
+      if (key === 'arrowleft' || key === 'arrowup') {
+        e.preventDefault();
+        moveTfCursor(true);
+      } else if (key === 'arrowright' || key === 'arrowdown') {
+        e.preventDefault();
+        moveTfCursor(false);
+      } else if (key === 'enter' || key === ' ') {
+        e.preventDefault();
+        handleAnswer(s.tfCursor !== false);
+      } else if (key === '1') {
         e.preventDefault();
         handleAnswer(true);
       } else if (key === '2') {
@@ -877,7 +929,6 @@
     STORAGE_KEY,
     VERSION,
     DURATIONS,
-    DEFAULT_DURATION,
     SCORE_MAX,
     PRUNE_MS,
     TIMER_MIN,
