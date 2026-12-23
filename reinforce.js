@@ -9,6 +9,9 @@
   const PRUNE_MS = 30 * 24 * 60 * 60 * 1000;
   const TIMER_MIN = 15;
   const TIMER_MAX = 30;
+  const AUTO_NEXT_MS = 2000;
+  const AUTO_NEXT_COOKIE = 'reinforce_auto_next';
+  const COOKIE_MAX_AGE_DAYS = 365;
 
   function normalizeText(value) {
     return String(value == null ? '' : value).replace(/\s+/g, ' ').trim();
@@ -206,6 +209,37 @@
     return String(Math.floor(total / 60)).padStart(2, '0') + ':' + String(total % 60).padStart(2, '0');
   }
 
+  function parseCookies(cookieString) {
+    const out = {};
+    String(cookieString || '').split(';').forEach((part) => {
+      const idx = part.indexOf('=');
+      if (idx < 0) return;
+      const k = part.slice(0, idx).trim();
+      const v = part.slice(idx + 1).trim();
+      if (k) out[k] = v;
+    });
+    return out;
+  }
+
+  function readAutoNextCookie(cookieString) {
+    return parseCookies(cookieString)[AUTO_NEXT_COOKIE] === '1';
+  }
+
+  function autoNextCookieString(on) {
+    const maxAge = Math.round(COOKIE_MAX_AGE_DAYS * 86400);
+    return `${AUTO_NEXT_COOKIE}=${on ? '1' : '0'}; path=/; max-age=${maxAge}; SameSite=Lax`;
+  }
+
+  function writeAutoNextCookie(on) {
+    try {
+      if (typeof document === 'undefined') return false;
+      document.cookie = autoNextCookieString(on);
+      return true;
+    } catch (err) {
+      return false;
+    }
+  }
+
   /* ===== Giao diện chế độ Học tăng cường ===== */
 
   const LETTERS = 'ABCDEFGH';
@@ -220,6 +254,10 @@
     state: null,
     refs: null,
     renderToken: 0,
+    autoNext: false,
+    _autoTimer: null,
+    _autoRemaining: 0,
+    _autoDueAt: 0,
     _interval: null,
     _onKey: null,
     _onVisibility: null,
@@ -233,7 +271,17 @@
     }
   }
 
+  function clearAutoNext() {
+    if (ui._autoTimer !== null) {
+      clearTimeout(ui._autoTimer);
+      ui._autoTimer = null;
+    }
+    ui._autoRemaining = 0;
+    ui._autoDueAt = 0;
+  }
+
   function clearTimersAndListeners() {
+    clearAutoNext();
     if (ui._interval) {
       clearInterval(ui._interval);
       ui._interval = null;
@@ -318,6 +366,7 @@
   function renderPicker() {
     if (!ui.active || !ui.container) return;
     const container = ui.container;
+    ui.autoNext = readAutoNextCookie(typeof document !== 'undefined' ? document.cookie : '');
     container.innerHTML = '';
 
     const wrap = el('div', 'reinforce-picker');
@@ -341,7 +390,28 @@
       durations.appendChild(btn);
     }
 
-    wrap.append(title, desc, stats, durations);
+    const autoRow = el('div', 'reinforce-auto-row');
+    const autoLabel = el('span', 'reinforce-auto-label');
+    autoLabel.textContent = 'Tự động chuyển câu sau 2 giây';
+    const autoBtn = el('button', 'reinforce-switch');
+    autoBtn.type = 'button';
+    autoBtn.setAttribute('role', 'switch');
+    autoBtn.setAttribute('aria-label', 'Tự động chuyển câu sau 2 giây');
+    const autoState = el('span', 'reinforce-auto-state');
+    const syncAuto = () => {
+      autoBtn.setAttribute('aria-checked', ui.autoNext ? 'true' : 'false');
+      autoBtn.classList.toggle('is-on', ui.autoNext);
+      autoState.textContent = ui.autoNext ? 'Bật' : 'Tắt';
+    };
+    autoBtn.addEventListener('click', () => {
+      ui.autoNext = !ui.autoNext;
+      writeAutoNextCookie(ui.autoNext);
+      syncAuto();
+    });
+    syncAuto();
+    autoRow.append(autoLabel, autoBtn, autoState);
+
+    wrap.append(title, desc, stats, durations, autoRow);
     container.appendChild(wrap);
   }
 
@@ -368,6 +438,7 @@
       questionDeadline: 0,
       response: null,
       correct: false,
+      autoNext: ui.autoNext === true,
       ended: false,
     };
 
@@ -390,6 +461,7 @@
   function nextQuestion() {
     const s = ui.state;
     if (!s || s.ended) return;
+    clearAutoNext();
     if (s.deck.length === 0) {
       finishSession('done');
       return;
@@ -424,6 +496,47 @@
       s.deck = insertBack(s.deck, s.current, Math.random);
     }
     renderQuestion();
+    if (s.autoNext) scheduleAutoNext(AUTO_NEXT_MS);
+  }
+
+  function scheduleAutoNext(delay) {
+    const s = ui.state;
+    if (!s || s.ended || !s.autoNext || s.phase !== 'feedback') return;
+    if (typeof document !== 'undefined' && document.hidden) {
+      ui._autoRemaining = delay;
+      return;
+    }
+    if (ui._autoTimer !== null) clearTimeout(ui._autoTimer);
+    ui._autoDueAt = Date.now() + delay;
+    ui._autoTimer = setTimeout(runAutoNext, delay);
+  }
+
+  function runAutoNext() {
+    ui._autoTimer = null;
+    ui._autoDueAt = 0;
+    ui._autoRemaining = 0;
+    const s = ui.state;
+    if (!s || s.ended || s.phase !== 'feedback' || !s.autoNext) return;
+    if (typeof document !== 'undefined' && document.hidden) return;
+    if (Date.now() >= s.deadline) {
+      finishSession('time');
+      return;
+    }
+    nextQuestion();
+  }
+
+  function pauseAutoNext() {
+    if (ui._autoTimer === null) return;
+    clearTimeout(ui._autoTimer);
+    ui._autoTimer = null;
+    ui._autoRemaining = Math.max(0, ui._autoDueAt - Date.now());
+    ui._autoDueAt = 0;
+  }
+
+  function resumeAutoNext() {
+    const s = ui.state;
+    if (!s || s.ended || !s.autoNext || s.phase !== 'feedback' || ui._autoTimer !== null) return;
+    scheduleAutoNext(ui._autoRemaining || 0);
   }
 
   function tick() {
@@ -455,10 +568,12 @@
         clearInterval(ui._interval);
         ui._interval = null;
       }
+      pauseAutoNext();
     } else {
       s.deadline = now + s.sessionLeft;
       if (s.phase === 'question') s.questionDeadline = now + s.questionLeft;
       if (!ui._interval) ui._interval = setInterval(tick, 100);
+      resumeAutoNext();
     }
   }
 
@@ -645,6 +760,11 @@
     next.textContent = s.deck.length === 0 && s.correct ? 'Xem tổng kết' : 'Câu tiếp theo';
     next.addEventListener('click', nextQuestion);
     fb.appendChild(next);
+    if (s.autoNext) {
+      const hint = el('p', 'reinforce-auto-hint');
+      hint.textContent = `Tự động chuyển câu sau ${AUTO_NEXT_MS / 1000} giây…`;
+      fb.appendChild(hint);
+    }
     body.appendChild(fb);
     ui.refs.nextBtn = next;
   }
@@ -745,12 +865,16 @@
     PRUNE_MS,
     TIMER_MIN,
     TIMER_MAX,
+    AUTO_NEXT_MS,
+    AUTO_NEXT_COOKIE,
     normalizeText,
     hashText,
     detectType,
     timerSeconds,
     buildPool,
     emptyProgress,
+    readAutoNextCookie,
+    autoNextCookieString,
     loadProgress,
     saveProgress,
     scoreOf,

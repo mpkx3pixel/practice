@@ -200,6 +200,9 @@ function makeFakeElement(tag, className) {
     textContent: '',
     disabled: false,
     type: '',
+    attrs: {},
+    setAttribute(name, value) { this.attrs[name] = String(value); },
+    getAttribute(name) { return Object.prototype.hasOwnProperty.call(this.attrs, name) ? this.attrs[name] : null; },
     _listeners: {},
     classList: {
       _set: new Set(),
@@ -243,6 +246,7 @@ function allText(node) {
 function makeFakeDocument() {
   const doc = {
     hidden: false,
+    cookie: '',
     _listeners: {},
     addEventListener(ev, fn) { (doc._listeners[ev] = doc._listeners[ev] || []).push(fn); },
     removeEventListener(ev, fn) {
@@ -295,5 +299,337 @@ test('render: tải đề cũ xong muộn không ghi đè đề mới đang mở
   } finally {
     R.destroy();
     Object.assign(global, saved);
+  }
+});
+
+/* ===== Tự động chuyển câu sau 2 giây ===== */
+
+const Q1 = { q: 'Câu một?', options: ['Đáp án A1', 'Đáp án B1'], a: 'Đáp án A1' };
+const Q2 = { q: 'Câu hai?', options: ['Đáp án A2', 'Đáp án B2'], a: 'Đáp án B2' };
+const Q3 = { q: 'Câu ba?', options: ['Đáp án A3', 'Đáp án B3'], a: 'Đáp án A3' };
+
+function findNodes(node, pred, out) {
+  out = out || [];
+  if (pred(node)) out.push(node);
+  for (const c of node.children || []) findNodes(c, pred, out);
+  return out;
+}
+
+function hasClass(node, cls) {
+  if (String(node.className || '').split(/\s+/).includes(cls)) return true;
+  return !!(node.classList && node.classList.contains(cls));
+}
+
+function findByClass(node, cls) {
+  return findNodes(node, (n) => hasClass(n, cls))[0] || null;
+}
+
+function findButton(node, text) {
+  return findNodes(node, (n) => n.tag === 'button' && n.textContent === text)[0] || null;
+}
+
+function click(node) {
+  for (const fn of (node._listeners.click || []).slice()) fn({ currentTarget: node, preventDefault() {} });
+}
+
+function emit(doc, ev) {
+  for (const fn of (doc._listeners[ev] || []).slice()) fn({});
+}
+
+function mcqOption(container, index) {
+  return findNodes(container, (n) => hasClass(n, 'practice-opt'))[index];
+}
+
+function setupFakePage(opts) {
+  opts = opts || {};
+  const saved = {};
+  for (const k of ['document', 'localStorage', 'el', 'fetch', 'appendQuestionImage', 'stripNumbering', 'location']) {
+    saved[k] = global[k];
+  }
+  saved.random = Math.random;
+  Math.random = () => 0.5;
+  const doc = opts.doc || makeFakeDocument();
+  if (opts.cookie !== undefined && !opts.doc) doc.cookie = opts.cookie;
+  if (opts.hidden) doc.hidden = true;
+  global.document = doc;
+  global.localStorage = fakeStorage();
+  global.location = { hash: '' };
+  global.el = (tag, cls) => makeFakeElement(tag, cls);
+  global.appendQuestionImage = () => {};
+  global.stripNumbering = (t) => t;
+  global.fetch = async () => ({ ok: true, json: async () => opts.sections || [] });
+  return {
+    doc,
+    restore() {
+      R.destroy();
+      for (const k of Object.keys(saved)) {
+        if (k === 'random') Math.random = saved[k];
+        else global[k] = saved[k];
+      }
+    },
+  };
+}
+
+function makeFakeClock(start) {
+  let now = start || 1000000;
+  let nextId = 1;
+  const timers = new Map();
+  const real = {
+    setTimeout: global.setTimeout,
+    clearTimeout: global.clearTimeout,
+    setInterval: global.setInterval,
+    clearInterval: global.clearInterval,
+    dateNow: Date.now,
+  };
+  global.setTimeout = (fn, ms) => {
+    const id = nextId++;
+    timers.set(id, { fn, at: now + Math.max(0, Number(ms) || 0), every: 0 });
+    return id;
+  };
+  global.clearTimeout = (id) => { timers.delete(id); };
+  global.setInterval = (fn, ms) => {
+    const id = nextId++;
+    const every = Math.max(1, Number(ms) || 0);
+    timers.set(id, { fn, at: now + every, every });
+    return id;
+  };
+  global.clearInterval = (id) => { timers.delete(id); };
+  Date.now = () => now;
+  function advance(ms) {
+    const target = now + ms;
+    for (;;) {
+      let dueId = null;
+      let due = null;
+      for (const [id, t] of timers) {
+        if (t.at <= target && (!due || t.at < due.at)) { dueId = id; due = t; }
+      }
+      if (!due) break;
+      if (due.at > now) now = due.at;
+      if (due.every) due.at = now + due.every;
+      else timers.delete(dueId);
+      due.fn();
+    }
+    now = target;
+  }
+  return {
+    advance,
+    jump(ms) { now += ms; },
+    now: () => now,
+    restore() {
+      global.setTimeout = real.setTimeout;
+      global.clearTimeout = real.clearTimeout;
+      global.setInterval = real.setInterval;
+      global.clearInterval = real.clearInterval;
+      Date.now = real.dateNow;
+    },
+  };
+}
+
+async function startSessionWith(sections, opts) {
+  const page = setupFakePage({ cookie: opts.cookie, sections });
+  const container = makeFakeElement('div');
+  await R.render(container, { id: 'T', title: 'Đề test', sections: [{ title: 'Trắc nghiệm', file_path: opts.file }] });
+  const clock = makeFakeClock(1000000);
+  click(findButton(container, '10 phút'));
+  return {
+    page,
+    clock,
+    container,
+    restore() { clock.restore(); page.restore(); },
+  };
+}
+
+test('cookie auto-next: mặc định tắt, đọc 1/0, ghi đúng định dạng', () => {
+  assert.strictEqual(R.readAutoNextCookie(''), false);
+  assert.strictEqual(R.readAutoNextCookie('foo=bar'), false);
+  assert.strictEqual(R.readAutoNextCookie('reinforce_auto_next=1'), true);
+  assert.strictEqual(R.readAutoNextCookie('a=1; reinforce_auto_next=0'), false);
+  assert.strictEqual(R.readAutoNextCookie('reinforce_auto_next=yes'), false);
+  const on = R.autoNextCookieString(true);
+  assert.ok(on.startsWith('reinforce_auto_next=1; '), on);
+  assert.ok(on.includes('path=/'), on);
+  assert.ok(on.includes('SameSite=Lax'), on);
+  assert.ok(on.includes('max-age=31536000'), on);
+  const off = R.autoNextCookieString(false);
+  assert.ok(off.startsWith('reinforce_auto_next=0; '), off);
+});
+
+test('picker: công tắc auto-next đọc cookie và ghi cookie khi bấm', async () => {
+  const page = setupFakePage({ cookie: '', sections: [Q1] });
+  try {
+    const container = makeFakeElement('div');
+    await R.render(container, { id: 'T', title: 'Đề', sections: [{ title: 'Trắc nghiệm', file_path: 'an-toggle.json' }] });
+    const sw = findByClass(container, 'reinforce-switch');
+    assert.ok(sw, 'có nút gạt');
+    assert.strictEqual(sw.getAttribute('role'), 'switch');
+    assert.strictEqual(sw.getAttribute('aria-label'), 'Tự động chuyển câu sau 2 giây');
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'false');
+    assert.ok(allText(container).includes('Tự động chuyển câu sau 2 giây'));
+    click(sw);
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'true');
+    assert.ok(hasClass(sw, 'is-on'));
+    assert.strictEqual(page.doc.cookie, 'reinforce_auto_next=1; path=/; max-age=31536000; SameSite=Lax');
+    click(sw);
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'false');
+    assert.ok(!hasClass(sw, 'is-on'));
+    assert.ok(page.doc.cookie.startsWith('reinforce_auto_next=0; '), page.doc.cookie);
+  } finally {
+    page.restore();
+  }
+});
+
+test('picker: cookie đang bật thì công tắc hiện bật sẵn', async () => {
+  const page = setupFakePage({ cookie: 'reinforce_auto_next=1', sections: [Q1] });
+  try {
+    const container = makeFakeElement('div');
+    await R.render(container, { id: 'T', title: 'Đề', sections: [{ title: 'Trắc nghiệm', file_path: 'an-toggle-on.json' }] });
+    const sw = findByClass(container, 'reinforce-switch');
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'true');
+    assert.ok(hasClass(sw, 'is-on'));
+  } finally {
+    page.restore();
+  }
+});
+
+test('picker: không ghi được cookie vẫn bật/tắt được trong phiên', async () => {
+  const doc = makeFakeDocument();
+  let stored = '';
+  Object.defineProperty(doc, 'cookie', {
+    get() { return stored; },
+    set() { throw new Error('cookie bị chặn'); },
+  });
+  const page = setupFakePage({ doc, sections: [Q1] });
+  try {
+    const container = makeFakeElement('div');
+    await R.render(container, { id: 'T', title: 'Đề', sections: [{ title: 'Trắc nghiệm', file_path: 'an-toggle-blocked.json' }] });
+    const sw = findByClass(container, 'reinforce-switch');
+    click(sw);
+    assert.strictEqual(sw.getAttribute('aria-checked'), 'true');
+    assert.strictEqual(stored, '');
+  } finally {
+    page.restore();
+  }
+});
+
+test('auto-next: bật cookie thì trả lời đúng xong 2 giây tự sang câu kế', async () => {
+  const h = await startSessionWith([Q1, Q2], { cookie: 'reinforce_auto_next=1', file: 'an-basic.json' });
+  try {
+    assert.ok(allText(h.container).includes('Câu một?'), 'câu 1 hiện trước');
+    click(mcqOption(h.container, 0));
+    assert.ok(allText(h.container).includes('Chính xác!'));
+    assert.ok(findByClass(h.container, 'reinforce-auto-hint'), 'có gợi ý tự chuyển');
+    h.clock.advance(1999);
+    assert.ok(allText(h.container).includes('Chính xác!'), 'chưa tới 2 giây thì chưa chuyển');
+    h.clock.advance(1);
+    const text = allText(h.container);
+    assert.ok(text.includes('Câu hai?'), `phải sang câu 2: ${text}`);
+    assert.ok(!text.includes('Chính xác!'), 'đã rời màn phản hồi');
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: mặc định tắt thì không tự chuyển', async () => {
+  const h = await startSessionWith([Q1, Q2], { file: 'an-off.json' });
+  try {
+    assert.ok(!findByClass(h.container, 'reinforce-auto-hint'));
+    click(mcqOption(h.container, 0));
+    h.clock.advance(5000);
+    assert.ok(allText(h.container).includes('Chính xác!'));
+    assert.ok(findButton(h.container, 'Câu tiếp theo'));
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: trả lời sai cũng tự sang câu kế sau 2 giây', async () => {
+  const h = await startSessionWith([Q1, Q2], { cookie: 'reinforce_auto_next=1', file: 'an-wrong.json' });
+  try {
+    click(mcqOption(h.container, 1));
+    assert.ok(allText(h.container).includes('Sai rồi.'));
+    h.clock.advance(1999);
+    assert.ok(allText(h.container).includes('Sai rồi.'));
+    h.clock.advance(1);
+    const text = allText(h.container);
+    assert.ok(text.includes('Câu hai?'), `phải sang câu 2: ${text}`);
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: hết giờ câu cũng tự sang câu kế sau 2 giây', async () => {
+  const h = await startSessionWith([Q1, Q2], { cookie: 'reinforce_auto_next=1', file: 'an-timeout.json' });
+  try {
+    h.clock.advance(15000);
+    assert.ok(allText(h.container).includes('Hết giờ.'), allText(h.container));
+    h.clock.advance(1999);
+    assert.ok(allText(h.container).includes('Hết giờ.'));
+    h.clock.advance(1);
+    assert.ok(allText(h.container).includes('Câu hai?'), allText(h.container));
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: bấm "Câu tiếp theo" ngay thì không tự nhảy thêm lần nữa', async () => {
+  const h = await startSessionWith([Q1, Q2, Q3], { cookie: 'reinforce_auto_next=1', file: 'an-manual.json' });
+  try {
+    click(mcqOption(h.container, 0));
+    click(findButton(h.container, 'Câu tiếp theo'));
+    assert.ok(allText(h.container).includes('Câu hai?'));
+    h.clock.advance(5000);
+    const text = allText(h.container);
+    assert.ok(text.includes('Câu hai?'), 'vẫn ở câu 2');
+    assert.ok(!text.includes('Câu ba?'), 'không bị nhảy sang câu 3');
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: ẩn tab thì tạm dừng, hiện lại chạy nốt 2 giây', async () => {
+  const h = await startSessionWith([Q1, Q2], { cookie: 'reinforce_auto_next=1', file: 'an-hidden.json' });
+  try {
+    click(mcqOption(h.container, 0));
+    h.clock.advance(1000);
+    h.page.doc.hidden = true;
+    emit(h.page.doc, 'visibilitychange');
+    h.clock.advance(5000);
+    assert.ok(allText(h.container).includes('Chính xác!'), 'ẩn tab không tự chuyển');
+    h.page.doc.hidden = false;
+    emit(h.page.doc, 'visibilitychange');
+    h.clock.advance(999);
+    assert.ok(allText(h.container).includes('Chính xác!'), 'phải chờ nốt 1 giây còn lại');
+    h.clock.advance(1);
+    assert.ok(allText(h.container).includes('Câu hai?'), 'hiện lại thì chạy nốt');
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: hết giờ phiên khi đang xem phản hồi thì kết thúc, không sang câu mới', async () => {
+  const h = await startSessionWith([Q1, Q2], { cookie: 'reinforce_auto_next=1', file: 'an-deadline.json' });
+  try {
+    click(mcqOption(h.container, 0));
+    h.clock.jump(10 * 60 * 1000);
+    h.clock.advance(2000);
+    const text = allText(h.container);
+    assert.ok(text.includes('Hết giờ phiên học'), text);
+    assert.ok(!text.includes('Câu hai?'));
+  } finally {
+    h.restore();
+  }
+});
+
+test('auto-next: destroy khi đang đếm thì hủy hẹn giờ', async () => {
+  const h = await startSessionWith([Q1, Q2], { cookie: 'reinforce_auto_next=1', file: 'an-destroy.json' });
+  try {
+    click(mcqOption(h.container, 0));
+    h.clock.advance(1000);
+    R.destroy();
+    h.clock.advance(5000);
+    assert.ok(allText(h.container).includes('Chính xác!'));
+    assert.ok(!allText(h.container).includes('Câu hai?'));
+  } finally {
+    h.restore();
   }
 });
