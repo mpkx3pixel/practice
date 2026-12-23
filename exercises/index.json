@@ -196,7 +196,7 @@
     },
     {
       "id": "011",
-      "hidden": false,
+      "hidden": true,
       "subject": "Lịch sử",
       "title": "Bài test 1",
       "short_description": "đề cương ôn tập",
@@ -217,7 +217,7 @@
     },
     {
       "id": "012",
-      "hidden": false,
+      "hidden": true,
       "subject": "Lịch sử",
       "title": "Sử CHKI ",
       "short_description": "Lịch sử 12 – Học kì I (có đáp án)",
@@ -323,7 +323,7 @@
     },
     {
       "id": "014",
-      "hidden": false,
+      "hidden": true,
       "subject": "Lịch sử",
       "title": "Đề sử CKI - Hà Nội",
       "short_description": "Lịch sử 12 – Kiểm tra cuối học kì I (Hà Nội, mã đề 0003)",
