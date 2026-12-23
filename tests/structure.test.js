@@ -29,3 +29,16 @@ test('có nút A- A+ và nút chủ đề trong header', () => {
 test('styles.css có block [data-theme="light"]', () => {
   assert.ok(css.includes('[data-theme="light"]'), 'thiếu block light theme');
 });
+
+test('trang chủ có nút thông tin và overlay giới thiệu Học tăng cường', () => {
+  assert.ok(html.includes('id="reinforce-info-btn"'), 'thiếu nút thông tin (id=reinforce-info-btn)');
+  assert.ok(html.includes('aria-controls="reinforce-info-overlay"'), 'nút thông tin cần aria-controls tới overlay');
+  assert.ok(html.includes('id="reinforce-info-overlay"'), 'thiếu overlay giới thiệu');
+  assert.ok(/<div[^>]*id="reinforce-info-overlay"[^>]*\bhidden\b/.test(html), 'overlay phải ẩn mặc định');
+  assert.ok(html.includes('role="dialog"') && html.includes('aria-modal="true"'), 'dialog cần role/aria-modal');
+  assert.ok(html.includes('id="reinforce-info-close"') && html.includes('id="reinforce-info-ok"'), 'thiếu nút đóng overlay');
+  assert.ok(html.includes("e.key === 'Escape'"), 'Esc phải đóng overlay');
+  assert.ok(html.includes("addEventListener('hashchange', close)"), 'chuyển trang phải đóng overlay');
+  assert.ok(css.includes('.info-btn') && css.includes('.info-overlay') && css.includes('.info-dialog'),
+    'thiếu CSS cho nút thông tin/overlay');
+});
