@@ -1,0 +1,102 @@
+[
+  {
+    "q": "This exercise is much _______ than the previous one.",
+    "options": [
+      "easy",
+      "easier",
+      "easiest",
+      "more easy"
+    ],
+    "a": "easier"
+  },
+  {
+    "q": "You _______ wear a helmet when riding a motorbike. It is the law.",
+    "options": [
+      "can",
+      "may",
+      "must",
+      "might"
+    ],
+    "a": "must"
+  },
+  {
+    "q": "English _______ in many countries around the world.",
+    "options": [
+      "speaks",
+      "is spoken",
+      "spoke",
+      "speaking"
+    ],
+    "a": "is spoken"
+  },
+  {
+    "q": "She enjoys _______ novels in her free time.",
+    "options": [
+      "read",
+      "to read",
+      "reading",
+      "reads"
+    ],
+    "a": "reading"
+  },
+  {
+    "q": "There isn't _______ milk left in the fridge.",
+    "options": [
+      "many",
+      "some",
+      "any",
+      "a few"
+    ],
+    "a": "any"
+  },
+  {
+    "q": "The man _______ lives next door is a famous doctor.",
+    "options": [
+      "which",
+      "who",
+      "whose",
+      "whom"
+    ],
+    "a": "who"
+  },
+  {
+    "q": "My house is _______ than yours.",
+    "options": [
+      "big",
+      "biggest",
+      "bigger",
+      "more big"
+    ],
+    "a": "bigger"
+  },
+  {
+    "q": "He promised _______ me with my presentation tomorrow.",
+    "options": [
+      "help",
+      "helping",
+      "to help",
+      "helped"
+    ],
+    "a": "to help"
+  },
+  {
+    "q": "If I _______ enough money, I would buy a new bicycle.",
+    "options": [
+      "have",
+      "had",
+      "will have",
+      "would have"
+    ],
+    "a": "had"
+  },
+  {
+    "q": "She speaks English very _______.",
+    "options": [
+      "fluent",
+      "fluency",
+      "fluently",
+      "more fluent"
+    ],
+    "a": "fluently"
+  }
+]

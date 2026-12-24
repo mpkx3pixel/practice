@@ -490,6 +490,116 @@
           "file_path": "exercises/020/section-3.json"
         }
       ]
+    },
+    {
+      "id": "021",
+      "hidden": false,
+      "subject": "Tiếng Anh",
+      "title": "Bộ đề luyện tập ngữ pháp tiếng Anh (120 câu)",
+      "short_description": "120 câu trắc nghiệm ngữ pháp tiếng Anh (có đáp án)",
+      "total_questions": 120,
+      "sections": [
+        {
+          "title": "Phần I: Past Simple & Past Continuous",
+          "number_of_questions": 25,
+          "file_path": "exercises/021/section-1.json"
+        },
+        {
+          "title": "Phần II: Articles – Mạo từ (a, an, the, Ø)",
+          "number_of_questions": 20,
+          "file_path": "exercises/021/section-2.json"
+        },
+        {
+          "title": "Phần III: Verbs with Prepositions",
+          "number_of_questions": 20,
+          "file_path": "exercises/021/section-3.json"
+        },
+        {
+          "title": "Phần IV: Present Perfect – Hiện tại hoàn thành",
+          "number_of_questions": 25,
+          "file_path": "exercises/021/section-4.json"
+        },
+        {
+          "title": "Phần V: Simple, Compound & Complex Sentences",
+          "number_of_questions": 20,
+          "file_path": "exercises/021/section-5.json"
+        },
+        {
+          "title": "Phần VI: Các điểm ngữ pháp bổ trợ khác",
+          "number_of_questions": 10,
+          "file_path": "exercises/021/section-6.json"
+        }
+      ]
+    },
+    {
+      "id": "022",
+      "hidden": false,
+      "subject": "Tiếng Anh",
+      "title": "Đề kiểm tra cuối kì 1 – END-OF-TERM TEST (SEMESTER 1)",
+      "short_description": "Đề kiểm tra cuối kì 1 môn Tiếng Anh (có đáp án, audio và audio script)",
+      "total_questions": 50,
+      "sections": [
+        {
+          "title": "Phần I: Listening – True/False",
+          "number_of_questions": 5,
+          "file_path": "exercises/022/section-1.json"
+        },
+        {
+          "title": "Phần II: Listening – Complete the sentences",
+          "number_of_questions": 5,
+          "file_path": "exercises/022/section-2.json"
+        },
+        {
+          "title": "Phần III: Language – Pronunciation",
+          "number_of_questions": 2,
+          "file_path": "exercises/022/section-3.json"
+        },
+        {
+          "title": "Phần IV: Language – Stress",
+          "number_of_questions": 2,
+          "file_path": "exercises/022/section-4.json"
+        },
+        {
+          "title": "Phần V: Language – Multiple choice",
+          "number_of_questions": 5,
+          "file_path": "exercises/022/section-5.json"
+        },
+        {
+          "title": "Phần VI: Reading – Earth Day 2024",
+          "number_of_questions": 3,
+          "file_path": "exercises/022/section-6.json"
+        },
+        {
+          "title": "Phần VII: Reading – Before You Leave the Interview",
+          "number_of_questions": 3,
+          "file_path": "exercises/022/section-7.json"
+        },
+        {
+          "title": "Phần VIII: Reading – The Tale of Kieu",
+          "number_of_questions": 5,
+          "file_path": "exercises/022/section-8.json"
+        },
+        {
+          "title": "Phần IX: Reading – Rolls-Royce",
+          "number_of_questions": 6,
+          "file_path": "exercises/022/section-9.json"
+        },
+        {
+          "title": "Phần X: Reading – Cultural traditions",
+          "number_of_questions": 5,
+          "file_path": "exercises/022/section-10.json"
+        },
+        {
+          "title": "Phần XI: Reading – Dress code",
+          "number_of_questions": 7,
+          "file_path": "exercises/022/section-11.json"
+        },
+        {
+          "title": "Phần XII: Writing – Sentence arrangement",
+          "number_of_questions": 2,
+          "file_path": "exercises/022/section-12.json"
+        }
+      ]
     }
   ]
 }

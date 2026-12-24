@@ -1,0 +1,22 @@
+[
+  {
+    "q": "Mark the letter A, B, C, or D to indicate the word that differs from the other three in the position of primary stress.",
+    "options": [
+      "security",
+      "development",
+      "mobility",
+      "population"
+    ],
+    "a": "population"
+  },
+  {
+    "q": "Mark the letter A, B, C, or D to indicate the word that differs from the other three in the position of primary stress.",
+    "options": [
+      "multicultural",
+      "globalisation",
+      "popularity",
+      "speciality"
+    ],
+    "a": "globalisation"
+  }
+]

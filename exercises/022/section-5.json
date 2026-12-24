@@ -1,0 +1,52 @@
+[
+  {
+    "q": "Over the years, urbanisation ______ the natural landscape, leading to the reduction of green spaces within cities.",
+    "options": [
+      "is affecting",
+      "affected",
+      "affects",
+      "has affected"
+    ],
+    "a": "has affected"
+  },
+  {
+    "q": "Steve Job’s enormous success has taken a lot of hardwork and ______.",
+    "options": [
+      "dedication",
+      "preference",
+      "redundancy",
+      "reputation"
+    ],
+    "a": "dedication"
+  },
+  {
+    "q": "The new environmentally-friendly ______ design aims to reduce plastic waste and promote sustainable practices.",
+    "options": [
+      "distribution",
+      "branding",
+      "packaging",
+      "marketing"
+    ],
+    "a": "packaging"
+  },
+  {
+    "q": "______ urbanisation has been steadily increasing over ______ past century, with more people migrating to cities for better opportunities.",
+    "options": [
+      "Ø/the",
+      "The/the",
+      "The/Ø",
+      "Ø/Ø"
+    ],
+    "a": "Ø/the"
+  },
+  {
+    "q": "The national hero Vo Thi Sau ______ attacks against French soldiers when she was a teenager.",
+    "options": [
+      "ran away",
+      "dropped out",
+      "carried out",
+      "gave up"
+    ],
+    "a": "carried out"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "q": "She wanted to buy the dress, _______ she didn't have enough money.",
+    "options": [
+      "so",
+      "but",
+      "because",
+      "although"
+    ],
+    "a": "but"
+  },
+  {
+    "q": "_______ it was raining heavily, they still played the soccer match.",
+    "options": [
+      "Because",
+      "So",
+      "Although",
+      "But"
+    ],
+    "a": "Although"
+  },
+  {
+    "q": "He studied very hard for the exam, _______ he got the highest score.",
+    "options": [
+      "so",
+      "or",
+      "because",
+      "although"
+    ],
+    "a": "so"
+  },
+  {
+    "q": "We stayed at home _______ the weather was extremely cold.",
+    "options": [
+      "but",
+      "so",
+      "because",
+      "and"
+    ],
+    "a": "because"
+  },
+  {
+    "q": "You can take the bus, _______ you can walk to school.",
+    "options": [
+      "or",
+      "because",
+      "although",
+      "since"
+    ],
+    "a": "or"
+  },
+  {
+    "q": "Identify the sentence type: \"The cat slept peacefully on the sofa.\"",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "None"
+    ],
+    "a": "Simple sentence"
+  },
+  {
+    "q": "Identify the sentence type: \"I like coffee, and my sister prefers tea.\"",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "None"
+    ],
+    "a": "Compound sentence"
+  },
+  {
+    "q": "Identify the sentence type: \"Because he was late, he missed the beginning of the film.\"",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "None"
+    ],
+    "a": "Complex sentence"
+  },
+  {
+    "q": "Please call me _______ you arrive at the station.",
+    "options": [
+      "as soon as",
+      "but",
+      "so",
+      "or"
+    ],
+    "a": "as soon as"
+  },
+  {
+    "q": "She will fail the test _______ she starts studying more seriously.",
+    "options": [
+      "if",
+      "unless",
+      "because",
+      "so"
+    ],
+    "a": "unless"
+  },
+  {
+    "q": "Identify the sentence type: \"Tom and Jerry ran across the yard.\"",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "None"
+    ],
+    "a": "Simple sentence"
+  },
+  {
+    "q": "Identify the sentence type: \"She smiled warmly when she saw her puppy.\"",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "None"
+    ],
+    "a": "Complex sentence"
+  },
+  {
+    "q": "It was late, _______ we decided to take a taxi home.",
+    "options": [
+      "because",
+      "although",
+      "so",
+      "while"
+    ],
+    "a": "so"
+  },
+  {
+    "q": "He couldn't sleep well _______ he drank two cups of strong coffee.",
+    "options": [
+      "because",
+      "so",
+      "but",
+      "or"
+    ],
+    "a": "because"
+  },
+  {
+    "q": "_______ she is very busy, she always finds time to help her friends.",
+    "options": [
+      "Since",
+      "Even though",
+      "So",
+      "And"
+    ],
+    "a": "Even though"
+  },
+  {
+    "q": "Identify the sentence type: \"He was tired, yet he finished all his chores.\"",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "None"
+    ],
+    "a": "Compound sentence"
+  },
+  {
+    "q": "We will go for a picnic _______ the weather stays sunny.",
+    "options": [
+      "if",
+      "but",
+      "so",
+      "or"
+    ],
+    "a": "if"
+  },
+  {
+    "q": "I cleaned the kitchen, _______ my brother washed the car.",
+    "options": [
+      "and",
+      "because",
+      "although",
+      "unless"
+    ],
+    "a": "and"
+  },
+  {
+    "q": "Wait here _______ I come back with the tickets.",
+    "options": [
+      "until",
+      "so",
+      "but",
+      "or"
+    ],
+    "a": "until"
+  },
+  {
+    "q": "Identify the sentence type: \"The book that you lent me is very interesting.\"",
+    "options": [
+      "Simple sentence",
+      "Compound sentence",
+      "Complex sentence",
+      "None"
+    ],
+    "a": "Complex sentence"
+  }
+]

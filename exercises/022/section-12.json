@@ -1,0 +1,22 @@
+[
+  {
+    "q": "Mark the letter A, B, C or D to indicate the best arrangement of sentences to make a meaningful text.\na. Despite facing detention by the French authorities for his political activism during 1930-1936 and 1939-1944, he remained committed to the cause of Vietnamese independence.\nb. Upon his second release, he returned to Ha Noi in 1945, where he played a crucial role in leading both the Viet Nam Workers’ Party, the communist party, and the Viet Minh, the Vietnamese independence organisation.\nc. In 1930, Le Duc Tho emerged as one of the founding members of the Indochinese Communist Party.\nd. As the top Viet Minh official in southern Viet Nam until the 1954 Geneva Agreement, Le Duc Tho demonstrated his dedication to the liberation movement.\ne. Le Duc Tho (1911-1990) played a significant role in shaping Vietnamese history through his involvement in political activities and leadership within communist organisations.\nf. His influence within the party continued to grow, as evidenced by his appointment in 1955 to the Politburo of the Viet Nam Workers’ Party, which later became the Communist Party of Viet Nam in 1976.\n(Adapted from https://www.britannica.com/biography/Le-Duc-Tho)",
+    "options": [
+      "c — a — b — d — e — f",
+      "e — f — a — c — b — d",
+      "c — e — a — b — d — f",
+      "e — c — a — b — d — f"
+    ],
+    "a": "e — c — a — b — d — f"
+  },
+  {
+    "q": "Mark the letter A, B, C or D to indicate the best arrangement of sentences to make a meaningful text.\na. Legend has it that on his business trip to China from 1960-1962, while Le and a few Qing officials were travelling in Beijing, they came upon a Chinese poem written on a stone palette.\nb. Le Quy Don, an excellent official under the Revival Le Dynasty, was famous for his broad knowledge and excellent memory.\nc. After this event, the Qing Dynasty gave him a great deal of respect, extending his reputation beyond Dai Viet.\nd. Later, a Qing official asked him to recall this poem to test his intellectual ability.\ne. Le Quy Don immediately read out loud the poem in full; not just that, he provided a complete and accurate explanation of it.\n(Adapted from https://peoplepill.com/i/le-quy-don)",
+    "options": [
+      "b — e — d — a — c",
+      "b — a — d — e — c",
+      "b — c — a — e — d",
+      "b — d — e — a — c"
+    ],
+    "a": "b — a — d — e — c"
+  }
+]

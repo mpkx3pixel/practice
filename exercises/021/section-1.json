@@ -1,0 +1,252 @@
+[
+  {
+    "q": "When I _______ home yesterday, my mother was cooking dinner.",
+    "options": [
+      "arrive",
+      "arrived",
+      "was arriving",
+      "have arrived"
+    ],
+    "a": "arrived"
+  },
+  {
+    "q": "They _______ football in the park at 5 p.m. yesterday afternoon.",
+    "options": [
+      "played",
+      "play",
+      "were playing",
+      "are playing"
+    ],
+    "a": "were playing"
+  },
+  {
+    "q": "While she _______ a book, the lights suddenly went out.",
+    "options": [
+      "read",
+      "was reading",
+      "is reading",
+      "reads"
+    ],
+    "a": "was reading"
+  },
+  {
+    "q": "Last summer, we _______ to Da Nang and stayed near the beach.",
+    "options": [
+      "traveled",
+      "were traveling",
+      "travel",
+      "have traveled"
+    ],
+    "a": "traveled"
+  },
+  {
+    "q": "He broke his leg while he _______ down the mountain.",
+    "options": [
+      "skied",
+      "skis",
+      "was skiing",
+      "is skiing"
+    ],
+    "a": "was skiing"
+  },
+  {
+    "q": "What _______ at 8 o'clock last night? I called you, but there was no answer.",
+    "options": [
+      "did you do",
+      "were you doing",
+      "do you do",
+      "are you doing"
+    ],
+    "a": "were you doing"
+  },
+  {
+    "q": "The teacher _______ into the classroom while the students were talking loudly.",
+    "options": [
+      "walked",
+      "was walking",
+      "walks",
+      "has walked"
+    ],
+    "a": "walked"
+  },
+  {
+    "q": "She _______ to the party because she felt very tired.",
+    "options": [
+      "doesn't go",
+      "wasn't going",
+      "didn't go",
+      "hasn't gone"
+    ],
+    "a": "didn't go"
+  },
+  {
+    "q": "As we _______ across the street, we saw a terrible accident.",
+    "options": [
+      "walked",
+      "were walking",
+      "walk",
+      "are walking"
+    ],
+    "a": "were walking"
+  },
+  {
+    "q": "Tom was doing his homework while his sister _______ to music.",
+    "options": [
+      "listened",
+      "listens",
+      "was listening",
+      "is listening"
+    ],
+    "a": "was listening"
+  },
+  {
+    "q": "I _______ my old friend at the supermarket two days ago.",
+    "options": [
+      "met",
+      "was meeting",
+      "meet",
+      "have met"
+    ],
+    "a": "met"
+  },
+  {
+    "q": "When the phone rang, Anna _______ a shower.",
+    "options": [
+      "took",
+      "takes",
+      "was taking",
+      "has taken"
+    ],
+    "a": "was taking"
+  },
+  {
+    "q": "The sun _______ brightly when we left the hotel this morning.",
+    "options": [
+      "shone",
+      "was shining",
+      "shines",
+      "is shining"
+    ],
+    "a": "was shining"
+  },
+  {
+    "q": "_______ you finish the report before the meeting started?",
+    "options": [
+      "Were",
+      "Do",
+      "Did",
+      "Have"
+    ],
+    "a": "Did"
+  },
+  {
+    "q": "My father _______ the car all morning yesterday.",
+    "options": [
+      "washed",
+      "was washing",
+      "washes",
+      "is washing"
+    ],
+    "a": "was washing"
+  },
+  {
+    "q": "While I was waiting for the bus, it _______ to rain heavily.",
+    "options": [
+      "started",
+      "was starting",
+      "starts",
+      "start"
+    ],
+    "a": "started"
+  },
+  {
+    "q": "She _______ her keys, so she couldn't open the door.",
+    "options": [
+      "was losing",
+      "loses",
+      "lost",
+      "is losing"
+    ],
+    "a": "lost"
+  },
+  {
+    "q": "They _______ TV when the earthquake hit the city.",
+    "options": [
+      "watched",
+      "were watching",
+      "watch",
+      "are watching"
+    ],
+    "a": "were watching"
+  },
+  {
+    "q": "He opened the window, looked outside, and _______ deeply.",
+    "options": [
+      "breathed",
+      "was breathing",
+      "breathes",
+      "breathe"
+    ],
+    "a": "breathed"
+  },
+  {
+    "q": "Where _______ when I saw you near the station yesterday?",
+    "options": [
+      "did you go",
+      "were you going",
+      "do you go",
+      "have you gone"
+    ],
+    "a": "were you going"
+  },
+  {
+    "q": "I _______ very well last night because the neighbors were making noise.",
+    "options": [
+      "didn't sleep",
+      "wasn't sleeping",
+      "don't sleep",
+      "haven't slept"
+    ],
+    "a": "didn't sleep"
+  },
+  {
+    "q": "While the chef was preparing the soup, he accidentally _______ his finger.",
+    "options": [
+      "was cutting",
+      "cuts",
+      "cut",
+      "has cut"
+    ],
+    "a": "cut"
+  },
+  {
+    "q": "Jane _______ a new laptop last week for her online classes.",
+    "options": [
+      "buys",
+      "was buying",
+      "bought",
+      "has bought"
+    ],
+    "a": "bought"
+  },
+  {
+    "q": "At this time last year, we _______ for our final exams.",
+    "options": [
+      "studied",
+      "were studying",
+      "study",
+      "are studying"
+    ],
+    "a": "were studying"
+  },
+  {
+    "q": "The baby _______ quietly when I checked the bedroom.",
+    "options": [
+      "slept",
+      "sleeps",
+      "was sleeping",
+      "is sleeping"
+    ],
+    "a": "was sleeping"
+  }
+]

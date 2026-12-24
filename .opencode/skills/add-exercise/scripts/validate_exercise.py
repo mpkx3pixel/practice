@@ -17,11 +17,11 @@ from collections import Counter
 from pathlib import Path
 
 REQUIRED_ENTRY = ("id", "hidden", "subject", "title", "short_description", "sections", "total_questions")
-TF_Q_KEYS = {"title", "items", "img", "code", "codeLang"}
+TF_Q_KEYS = {"title", "items", "img", "audio", "code", "codeLang"}
 TF_ITEM_KEYS = {"t", "a"}
-MCQ_KEYS = {"q", "options", "a", "img"}
-QA_KEYS = {"q", "a", "img"}
-SQL_KEYS = {"type", "q", "setupSql", "answer", "answerSql", "img", "code", "codeLang"}
+MCQ_KEYS = {"q", "options", "a", "img", "audio"}
+QA_KEYS = {"q", "a", "img", "audio"}
+SQL_KEYS = {"type", "q", "setupSql", "answer", "answerSql", "img", "audio", "code", "codeLang"}
 
 
 def find_root() -> Path:
@@ -92,6 +92,28 @@ def is_true_bool(v) -> bool:
     return isinstance(v, bool)
 
 
+def check_audio(value, root: Path, rep: Report, ctx: str) -> None:
+    refs = [value] if isinstance(value, str) else value
+    if not isinstance(refs, list) or not refs:
+        rep.error(f"{ctx}: 'audio' phải là chuỗi hoặc mảng chuỗi khác rỗng")
+        return
+    for ref in refs:
+        if not isinstance(ref, str) or not ref.strip():
+            rep.error(f"{ctx}: đường dẫn audio rỗng/không phải chuỗi")
+            continue
+        ref = ref.strip()
+        if ref.startswith(("http://", "https://", "data:", "//")):
+            continue
+        p = (root / ref).resolve()
+        try:
+            p.relative_to(root)
+        except ValueError:
+            rep.error(f"{ctx}: audio nằm ngoài project: {ref}")
+            continue
+        if not p.is_file():
+            rep.error(f"{ctx}: không tìm thấy file audio {ref}")
+
+
 def validate_mcq(item: dict, root: Path, rep: Report, where: str, referenced: set[str]) -> None:
     extra = set(item) - MCQ_KEYS
     if extra:
@@ -113,6 +135,8 @@ def validate_mcq(item: dict, root: Path, rep: Report, where: str, referenced: se
         rep.error(f"{where}: 'a' rỗng")
     if "img" in item:
         check_image(item["img"], root, rep, where + ".img", referenced)
+    if "audio" in item:
+        check_audio(item["audio"], root, rep, where + ".audio")
     for idx, opt in enumerate(opts):
         check_img_prefix(opt, root, rep, f"{where}.options[{idx}]", referenced)
 
@@ -125,6 +149,8 @@ def validate_tf(item: dict, root: Path, rep: Report, where: str, referenced: set
         rep.error(f"{where}: 'title' phải là chuỗi khác rỗng")
     if "img" in item:
         check_image(item["img"], root, rep, where + ".img", referenced)
+    if "audio" in item:
+        check_audio(item["audio"], root, rep, where + ".audio")
     if "code" in item and (not isinstance(item["code"], str) or not item["code"].strip()):
         rep.error(f"{where}: 'code' phải là chuỗi khác rỗng")
     if "codeLang" in item and not isinstance(item["codeLang"], str):
@@ -168,6 +194,8 @@ def validate_qa(item: dict, root: Path, rep: Report, where: str, referenced: set
             rep.warn(f"{where}: 'a' chứa xuống dòng — người dùng khó nhập chính xác")
     if "img" in item:
         check_image(item["img"], root, rep, where + ".img", referenced)
+    if "audio" in item:
+        check_audio(item["audio"], root, rep, where + ".audio")
 
 
 def validate_sql(item: dict, root: Path, rep: Report, where: str, referenced: set[str]) -> None:
@@ -184,6 +212,8 @@ def validate_sql(item: dict, root: Path, rep: Report, where: str, referenced: se
         rep.error(f"{where}: cần 'answer' (hoặc 'answerSql') khác rỗng")
     if "img" in item:
         check_image(item["img"], root, rep, where + ".img", referenced)
+    if "audio" in item:
+        check_audio(item["audio"], root, rep, where + ".audio")
     if "code" in item and (not isinstance(item["code"], str) or not item["code"].strip()):
         rep.error(f"{where}: 'code' phải là chuỗi khác rỗng")
 

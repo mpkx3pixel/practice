@@ -1,0 +1,47 @@
+[
+  {
+    "q": "In many Western nations, the New Year begins after midnight on December 31st.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "a": "True",
+    "audio": "exercises/022/audio/listening-1.mp3"
+  },
+  {
+    "q": "The New Year in some Asian countries begins on January 21st and finishes on February 21st.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "a": "False",
+    "audio": "exercises/022/audio/listening-1.mp3"
+  },
+  {
+    "q": "In Asian countries, people get together with family to welcome the new year.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "a": "True",
+    "audio": "exercises/022/audio/listening-1.mp3"
+  },
+  {
+    "q": "People in Asian countries believe that red clothes bring good luck.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "a": "True",
+    "audio": "exercises/022/audio/listening-1.mp3"
+  },
+  {
+    "q": "Japanese people hold a year-end party to chase away bad luck of the past year.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "a": "False",
+    "audio": "exercises/022/audio/listening-1.mp3"
+  }
+]

@@ -58,6 +58,7 @@
           </p>
           <ul class="info-list">
             <li>Trộn <strong>trắc nghiệm</strong> và <strong>đúng/sai</strong>; mỗi câu có 15–30 giây để trả lời (câu có ảnh được thêm thời gian).</li>
+            <li><strong>Câu hỏi có audio không áp dụng</strong> ở chế độ này.</li>
             <li>Trả lời đúng thì câu đó bớt được ưu tiên; <strong>câu sai hoặc hết giờ sẽ được hỏi lại nhiều hơn</strong> trong các phiên sau.</li>
             <li>Tiến độ được lưu <strong>ngay trên máy này</strong> (localStorage), không cần tài khoản. Nếu trình duyệt chặn lưu, bạn vẫn học bình thường từ đầu.</li>
             <li>Chọn thời lượng phiên <strong>10, 15, 25 hoặc 30 phút</strong>; phiên kết thúc khi hết giờ hoặc khi bạn đã trả lời đúng hết các câu.</li>
@@ -114,6 +115,7 @@
   </div>
 
   <script src="snow.js"></script>
+  <script src="audio.js"></script>
   <script src="outline.js"></script>
   <script src="sql-engine.js"></script>
   <script src="practice.js"></script>
@@ -143,7 +145,7 @@
         id: 'reinforce',
         icon: '🔁',
         name: 'Học tăng cường',
-        desc: 'Trộn câu trắc nghiệm và đúng/sai, trả lời trong 15–30 giây, câu sai quay lại nhiều hơn.',
+        desc: 'Trộn câu trắc nghiệm và đúng/sai (bỏ câu có audio), trả lời trong 15–30 giây, câu sai quay lại nhiều hơn.',
       },
     ];
 
@@ -273,6 +275,7 @@
 
     async function route() {
       if (window.Reinforce && Reinforce.destroy) Reinforce.destroy();
+      if (window.QuestionAudio && QuestionAudio.stopAll) QuestionAudio.stopAll();
       const [exID, mode] = decodeURIComponent(location.hash.slice(1)).split('/');
 
       if (!exID) {

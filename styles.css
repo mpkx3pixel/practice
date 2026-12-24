@@ -1132,6 +1132,166 @@ header p {
   opacity: 0.7;
 }
 
+/* Audio câu hỏi (trường audio) */
+.q-audio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+
+.q-audio-player {
+  margin: 8px 0;
+}
+
+.q-audio-custom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 8px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+}
+
+.q-audio-custom audio {
+  display: none;
+}
+
+.q-audio-btn {
+  flex: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: var(--surface-hover);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 0.9rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.q-audio-btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.q-audio-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.q-audio-time {
+  flex: 0 0 auto;
+  min-width: 74px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.q-audio-progress {
+  flex: 1 1 auto;
+  height: 6px;
+  background: var(--surface-hover);
+  border-radius: 999px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.q-audio-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 999px;
+}
+
+.q-audio-seek {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 6px;
+  margin: 0;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  background: linear-gradient(
+    to right,
+    var(--accent) 0,
+    var(--accent) var(--q-audio-pct, 0%),
+    var(--surface-hover) var(--q-audio-pct, 0%),
+    var(--surface-hover) 100%
+  );
+  border-radius: 999px;
+  cursor: pointer;
+  accent-color: var(--accent);
+}
+
+.q-audio-seek:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.q-audio-seek::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: transparent;
+}
+
+.q-audio-seek::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -4px;
+  background: var(--accent);
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.q-audio-seek::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: transparent;
+}
+
+.q-audio-seek::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: var(--accent);
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.q-audio-group-label {
+  margin-bottom: 4px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.q-audio-group-wrap .q-audio-group {
+  margin-top: 0;
+}
+
+.question-audio-host {
+  position: sticky;
+  top: 8px;
+  z-index: 20;
+  margin-bottom: 8px;
+}
+
+.question-audio-host:empty {
+  display: none;
+}
+
 /* Ảnh minh họa câu hỏi (trường img) */
 .q-image {
   margin: 12px 0 4px;

@@ -1,0 +1,252 @@
+[
+  {
+    "q": "I _______ in this city for ten years.",
+    "options": [
+      "live",
+      "lived",
+      "have lived",
+      "am living"
+    ],
+    "a": "have lived"
+  },
+  {
+    "q": "She has _______ finished her science project.",
+    "options": [
+      "yet",
+      "already",
+      "since",
+      "for"
+    ],
+    "a": "already"
+  },
+  {
+    "q": "Have you _______ been to Ha Long Bay?",
+    "options": [
+      "ever",
+      "never",
+      "yet",
+      "since"
+    ],
+    "a": "ever"
+  },
+  {
+    "q": "They haven't seen their cousin _______ last Christmas.",
+    "options": [
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    "a": "since"
+  },
+  {
+    "q": "We haven't received the package _______.",
+    "options": [
+      "just",
+      "already",
+      "yet",
+      "ever"
+    ],
+    "a": "yet"
+  },
+  {
+    "q": "My sister _______ her homework, so she can watch TV now.",
+    "options": [
+      "has done",
+      "did",
+      "does",
+      "is doing"
+    ],
+    "a": "has done"
+  },
+  {
+    "q": "He has worked at that hospital _______ 2018.",
+    "options": [
+      "for",
+      "in",
+      "since",
+      "at"
+    ],
+    "a": "since"
+  },
+  {
+    "q": "_______ you read the new book by that author yet?",
+    "options": [
+      "Do",
+      "Did",
+      "Have",
+      "Are"
+    ],
+    "a": "Have"
+  },
+  {
+    "q": "I have known Minh _______ nearly five years.",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "in"
+    ],
+    "a": "for"
+  },
+  {
+    "q": "She _______ never eaten sushi before.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "did"
+    ],
+    "a": "has"
+  },
+  {
+    "q": "Look! Someone _______ the window. There is glass on the floor.",
+    "options": [
+      "breaks",
+      "broke",
+      "has broken",
+      "is breaking"
+    ],
+    "a": "has broken"
+  },
+  {
+    "q": "This is the second time I _______ this museum.",
+    "options": [
+      "visit",
+      "visited",
+      "have visited",
+      "am visiting"
+    ],
+    "a": "have visited"
+  },
+  {
+    "q": "How long _______ English?",
+    "options": [
+      "do you learn",
+      "did you learn",
+      "have you learned",
+      "are you learning"
+    ],
+    "a": "have you learned"
+  },
+  {
+    "q": "The bus has _______ left, so we have to wait for the next one.",
+    "options": [
+      "yet",
+      "just",
+      "ever",
+      "since"
+    ],
+    "a": "just"
+  },
+  {
+    "q": "My parents _______ to Paris three times so far.",
+    "options": [
+      "go",
+      "went",
+      "have been",
+      "are going"
+    ],
+    "a": "have been"
+  },
+  {
+    "q": "He _______ his phone, so he can't call anyone right now.",
+    "options": [
+      "loses",
+      "lost",
+      "has lost",
+      "is losing"
+    ],
+    "a": "has lost"
+  },
+  {
+    "q": "We _______ many new friends since we joined the club.",
+    "options": [
+      "made",
+      "have made",
+      "make",
+      "are making"
+    ],
+    "a": "have made"
+  },
+  {
+    "q": "Has the mail _______ today?",
+    "options": [
+      "arrive",
+      "arrived",
+      "arriving",
+      "arrives"
+    ],
+    "a": "arrived"
+  },
+  {
+    "q": "They _______ in that neighborhood since they were children.",
+    "options": [
+      "lived",
+      "live",
+      "have lived",
+      "are living"
+    ],
+    "a": "have lived"
+  },
+  {
+    "q": "I am not hungry because I have _______ had lunch.",
+    "options": [
+      "already",
+      "yet",
+      "ever",
+      "for"
+    ],
+    "a": "already"
+  },
+  {
+    "q": "She _______ a letter to her pen pal yet.",
+    "options": [
+      "didn't write",
+      "doesn't write",
+      "hasn't written",
+      "isn't writing"
+    ],
+    "a": "hasn't written"
+  },
+  {
+    "q": "Everything _______ a lot since my last visit to this town.",
+    "options": [
+      "changed",
+      "has changed",
+      "changes",
+      "is changing"
+    ],
+    "a": "has changed"
+  },
+  {
+    "q": "Have you spoken to the manager _______?",
+    "options": [
+      "yet",
+      "already",
+      "just",
+      "never"
+    ],
+    "a": "yet"
+  },
+  {
+    "q": "John _______ for the company for more than a decade.",
+    "options": [
+      "works",
+      "worked",
+      "has worked",
+      "is working"
+    ],
+    "a": "has worked"
+  },
+  {
+    "q": "We have _______ seen that movie twice this week.",
+    "options": [
+      "yet",
+      "since",
+      "already",
+      "ever"
+    ],
+    "a": "already"
+  }
+]

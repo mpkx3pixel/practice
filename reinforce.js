@@ -33,6 +33,15 @@
     return 'qa';
   }
 
+  function hasAudio(item) {
+    const value = item && item.audio;
+    const raw = Array.isArray(value) ? value : [value];
+    for (const part of raw) {
+      if (typeof part === 'string' && part.trim()) return true;
+    }
+    return false;
+  }
+
   function timerSeconds(entry) {
     const base = Math.round(12 + (Number(entry && entry.length) || 0) / 30);
     const withImage = base + (entry && entry.hasImage ? 5 : 0);
@@ -70,6 +79,7 @@
       const title = (section && section.title) || '';
       for (const item of list || []) {
         if (!item) continue;
+        if (hasAudio(item)) continue;
         const type = detectType(item, title);
         if (type === 'mcq') {
           const options = item.options || [];
@@ -360,7 +370,7 @@
     status.remove();
     if (entries.length === 0) {
       const empty = el('p', 'outline-status');
-      empty.textContent = 'Đề này không có câu trắc nghiệm / đúng sai để học tăng cường.';
+      empty.textContent = 'Đề này không có câu trắc nghiệm / đúng sai nào không dùng audio để học tăng cường.';
       container.appendChild(empty);
       return;
     }
@@ -938,6 +948,7 @@
     normalizeText,
     hashText,
     detectType,
+    hasAudio,
     timerSeconds,
     buildPool,
     emptyProgress,

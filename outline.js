@@ -2,6 +2,7 @@ const Outline = {
   cache: {},
 
   async render(container, exercise) {
+    if (typeof QuestionAudio !== 'undefined' && QuestionAudio.stopAll) QuestionAudio.stopAll();
     container.innerHTML = '';
 
     const status = document.createElement('p');
@@ -55,9 +56,28 @@ const Outline = {
     const list = document.createElement('div');
     list.className = 'questions';
 
-    questions.forEach((item, index) => {
-      list.appendChild(this.renderQuestion(item, index));
-    });
+    const groups = QuestionAudio.groupConsecutive(questions);
+    let index = 0;
+    for (const group of groups) {
+      const start = index;
+      index += group.length;
+
+      if (QuestionAudio.groupKey(group[0])) {
+        const audioWrap = el('div', 'q-audio-group-wrap');
+        if (group.length > 1) {
+          const caption = el('div', 'q-audio-group-label');
+          caption.textContent = `Audio dùng chung cho câu ${start + 1}–${index}`;
+          audioWrap.appendChild(caption);
+        }
+        const player = QuestionAudio.create(group[0], { seek: true });
+        if (player) audioWrap.appendChild(player);
+        list.appendChild(audioWrap);
+      }
+
+      group.forEach((item, offset) => {
+        list.appendChild(this.renderQuestion(item, start + offset));
+      });
+    }
 
     block.appendChild(list);
     return block;

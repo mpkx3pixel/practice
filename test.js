@@ -3,6 +3,7 @@ const Test = {
   cache: {},
 
   async render(container, exercise) {
+    QuestionAudio.stopAll();
     container.innerHTML = '';
 
     const status = el('p', 'outline-status');
@@ -15,17 +16,21 @@ const Test = {
       // Làm phẳng theo thứ tự section; mỗi section đảo thứ tự câu hỏi bên trong
       const questions = [];
       sections.forEach(({ section, list }, sectionIndex) => {
-        const shuffled = shuffle([...list]);
-        shuffled.forEach((item) => {
-          let qItem = item;
-          if (Array.isArray(item.options) && item.options.length > 0) {
-            qItem = Object.assign({}, item, { options: shuffle([...item.options]) });
-          }
-          questions.push({
-            type: Practice.detectType(qItem, section.title),
-            sectionTitle: section.title || '',
-            sectionIndex,
-            item: qItem,
+        // Trộn theo khối: các câu cùng nhóm audio dùng chung đi liền nhau và
+        // giữ nguyên thứ tự trong nhóm; câu không audio vẫn là khối 1 câu.
+        const shuffledBlocks = shuffle(QuestionAudio.groupConsecutive([...list]));
+        shuffledBlocks.forEach((block) => {
+          block.forEach((item) => {
+            let qItem = item;
+            if (Array.isArray(item.options) && item.options.length > 0) {
+              qItem = Object.assign({}, item, { options: shuffle([...item.options]) });
+            }
+            questions.push({
+              type: Practice.detectType(qItem, section.title),
+              sectionTitle: section.title || '',
+              sectionIndex,
+              item: qItem,
+            });
           });
         });
       });
@@ -83,14 +88,17 @@ const Test = {
   buildLayout(container) {
     const s = this.state;
 
+    QuestionAudio.stopAll();
     container.innerHTML = '';
+    const audioHost = el('div', 'question-audio-host');
     const wrap = el('div', 'practice-wrap');
     const main = el('div', 'practice-main');
     const side = el('div', 'practice-side');
     wrap.append(main, side);
+    container.appendChild(audioHost);
     container.appendChild(wrap);
 
-    this.refs = { container, main, side };
+    this.refs = { container, main, side, audioHost };
     this.renderMain();
     this.renderSide();
   },
@@ -134,6 +142,7 @@ const Test = {
 
     const i = s.current;
     const q = s.questions[i];
+    QuestionAudio.show(this.refs.audioHost, q.item, { seek: false, scope: q.sectionIndex });
 
     const top = el('div', 'practice-top');
     const label = el('span', 'practice-section-label');
@@ -479,6 +488,7 @@ const Test = {
   renderResults() {
     const s = this.state;
     const c = this.refs.container;
+    QuestionAudio.stopAll();
     c.innerHTML = '';
 
     const back = el('button', 'back-btn');
@@ -525,13 +535,26 @@ const Test = {
     c.appendChild(filters);
 
     const list = el('div', 'test-results');
+    let seenSection = -1;
     let lastSection = -1;
+    let lastAudioKey = '';
 
     s.questions.forEach((q, i) => {
-      if (s.filter === 'correct' && s.results[i] !== 'correct') return;
-      if (s.filter === 'wrong' && s.results[i] !== 'wrong') return;
-      if (s.filter === 'skipped' && s.results[i] !== 'skipped') return;
+      if (q.sectionIndex !== seenSection) {
+        seenSection = q.sectionIndex;
+        lastAudioKey = '';
+      }
+
+      const hidden =
+        (s.filter === 'correct' && s.results[i] !== 'correct') ||
+        (s.filter === 'wrong' && s.results[i] !== 'wrong') ||
+        (s.filter === 'skipped' && s.results[i] !== 'skipped');
       // câu tự luận chỉ hiện trong tab "Tất cả"
+      if (hidden) {
+        // Câu không audio bị ẩn vẫn là ranh giới nhóm audio.
+        if (QuestionAudio.groupKey(q.item) === '') lastAudioKey = '';
+        return;
+      }
 
       if (q.sectionIndex !== lastSection) {
         lastSection = q.sectionIndex;
@@ -540,17 +563,22 @@ const Test = {
         list.appendChild(h);
       }
 
-      list.appendChild(this.renderResultQuestion(q, i));
+      const audioStep = QuestionAudio.resultAudioStep(lastAudioKey, q.item);
+      lastAudioKey = audioStep.key;
+      list.appendChild(this.renderResultQuestion(q, i, audioStep.show));
     });
 
     c.appendChild(list);
   },
 
-  renderResultQuestion(q, i) {
+  renderResultQuestion(q, i, withAudio) {
     const s = this.state;
     const r = s.results[i];
 
     const card = el('article', 'question');
+    const addAudio = () => {
+      if (withAudio) QuestionAudio.append(card, q.item, { seek: false });
+    };
 
     const head = el('div', 'res-qhead');
     const num = el('span', 'res-qnum');
@@ -573,6 +601,7 @@ const Test = {
       card.appendChild(qt);
 
       appendQuestionImage(card, q.item);
+      addAudio();
 
       const answerIndex = q.item.options.indexOf(q.item.a);
       q.item.options.forEach((text, li) => {
@@ -596,6 +625,7 @@ const Test = {
       card.appendChild(passage);
 
       appendQuestionImage(card, q.item);
+      addAudio();
 
       q.item.items.forEach((it, yi) => {
         const user = s.answers[i]?.choices?.[yi] ?? null;
@@ -626,6 +656,7 @@ const Test = {
       card.appendChild(qt);
 
       appendQuestionImage(card, q.item);
+      addAudio();
 
       const ua = el('p', 'res-user');
       const userValue = String(s.answers[i]?.value ?? '').trim();
@@ -652,6 +683,7 @@ const Test = {
     card.appendChild(qt);
 
     appendQuestionImage(card, q.item);
+    addAudio();
 
     const ua = el('p', 'res-user');
     const userValue = String(s.answers[i]?.value ?? '').trim();

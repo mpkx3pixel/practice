@@ -26,7 +26,7 @@ Biến một đề nguồn thành exercise mới đúng schema của frontend (`
 ### 2. Chọn ID và tạo thư mục
 
 - Đọc `exercises/index.json`, lấy `max(int(e["id"])) + 1`, format 3 chữ số (ví dụ `014`). Không dùng lại ID cũ.
-- Tạo `exercises/<id>/` và `exercises/<id>/images/` nếu có ảnh. Các section của một đề tách thành `section-1.json`, `section-2.json`, ... theo thứ tự phần.
+- Tạo `exercises/<id>/`, `exercises/<id>/images/` nếu có ảnh và `exercises/<id>/audio/` nếu có audio. Các section của một đề tách thành `section-1.json`, `section-2.json`, ... theo thứ tự phần.
 
 ### 3. Chuyển nội dung sang JSON
 
@@ -39,6 +39,7 @@ Mỗi file section là **mảng JSON** các câu. Chọn đúng dạng theo nộ
 - `options`: 4 phương án, đã bỏ nhãn `A.`/`B.`; xoá khoảng trắng thừa.
 - `a`: phải **copy chính xác từng ký tự** một phần tử trong `options` (kể cả dấu câu, khoảng trắng). Frontend dùng `options.indexOf(a)`; lệch một ký tự là mất đáp án.
 - `img` (tuỳ chọn): đường dẫn ảnh câu hỏi.
+- `audio` (tuỳ chọn): đường dẫn file âm thanh của câu hỏi (hoặc mảng đường dẫn nếu có nhiều file).
 
 **Trắc nghiệm đúng sai (TF)**
 ```json
@@ -54,7 +55,7 @@ Mỗi file section là **mảng JSON** các câu. Chọn đúng dạng theo nộ
 ```
 - `items`: 4 ý. `a` là boolean `true`/`false` (không phải chuỗi `"Đúng"`/`"Sai"`).
 - Giữ nhãn `a.` `b.`... trong `t` theo cách hiện có. `title` nên bắt đầu bằng `Câu N.` + đoạn dẫn.
-- Tuỳ chọn ở cấp câu: `img`, `code`, `codeLang` (mặc định `html`).
+- Tuỳ chọn ở cấp câu: `img`, `audio`, `code`, `codeLang` (mặc định `html`).
 
 **Trả lời ngắn (QA)**
 ```json
@@ -76,6 +77,10 @@ Frontend nhận `type: "sql"`; cần `setupSql` và `answer` (hoặc `answerSql`
   - Ảnh của cả câu: trường `img`.
   - Ảnh là một phương án/ý: chuỗi bắt đầu bằng `img:` + đường dẫn (ví dụ `"img:exercises/<id>/images/x.png"`). Không để text thường vô tình bắt đầu bằng `img:`.
   - Chỉ giữ ảnh được tham chiếu; xoá ảnh thừa sau khi rà soát.
+- Audio: copy file thật vào `exercises/<id>/audio/<tên-mô-tả>.<ext>`, đường dẫn trong JSON tính từ gốc project, ví dụ `"audio": "exercises/<id>/audio/listening-1.mp3"`.
+  - Audio gắn ở cấp câu (cùng chỗ với `img`), nhận chuỗi hoặc mảng chuỗi; áp dụng cho mọi dạng câu, kể cả đoạn dẫn đúng/sai.
+  - Nhiều câu **liền nhau trong cùng section** dùng chung một audio (ví dụ câu 1–5 nghe cùng một file): ghi **lặp lại cùng giá trị `audio`** cho từng câu trong nhóm. Các câu liền nhau có cùng `audio` được coi là một nhóm, audio phát tiếp không ngắt khi chuyển giữa các câu trong nhóm; gặp câu không có `audio` hoặc giá trị khác thì nhóm kết thúc.
+  - Chế độ Đề cương/Ôn tập cho tua; Kiểm tra thử không cho tua và khi trộn đề giữ các câu cùng nhóm audio liền kề, đúng thứ tự trong nhóm; Học tăng cường bỏ qua mọi câu có `audio`.
 - Xoá ký tự trang trí/kí hiệu lạ khỏi đề; giữ tên chất/công thức như trong đề (H2O, Cu(OH)2...).
 - Tiêu đề section theo phần của đề:
   - `Phần I: Trắc nghiệm nhiều phương án lựa chọn`
@@ -143,7 +148,8 @@ python verify.py
 ## Checklist trước khi xong
 
 - [ ] ID mới, đúng thư mục `exercises/<id>/`, section đánh số liên tiếp.
-- [ ] Nội dung đủ mọi phần/câu; bảng, ảnh đúng câu; không còn marker `[[IMAGE:...]]` trong JSON.
+- [ ] Nội dung đủ mọi phần/câu; bảng, ảnh, audio đúng câu; không còn marker `[[IMAGE:...]]` trong JSON.
+- [ ] Audio dùng chung cho nhóm câu liền nhau được ghi lặp cùng giá trị `audio` trên từng câu trong nhóm.
 - [ ] Đáp án đã giải xong (hoặc giữ của đề), `a` MCQ khớp chuỗi `options`, TF boolean, QA đúng một chuỗi chuẩn.
 - [ ] Entry index có `hidden: false` (nếu hiển thị), đúng `subject`, `total_questions`, `file_path`.
 - [ ] `validate_exercise.py <id>`, `check.py`, `verify.py` đều pass 0 lỗi.

@@ -1,0 +1,22 @@
+[
+  {
+    "q": "Mark the letter A, B, C, or D to indicate the word whose underlined part (the letter “a”) differs from the other three in pronunciation.",
+    "options": [
+      "battle",
+      "staple",
+      "anxiety",
+      "captivate"
+    ],
+    "a": "staple"
+  },
+  {
+    "q": "Mark the letter A, B, C, or D to indicate the word whose underlined part (the letter “o”) differs from the other three in pronunciation.",
+    "options": [
+      "decompose",
+      "eco-friendly",
+      "confusion",
+      "globalisation"
+    ],
+    "a": "confusion"
+  }
+]

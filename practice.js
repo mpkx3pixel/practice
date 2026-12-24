@@ -6,6 +6,7 @@ const Practice = {
   refs: null,
 
   async render(container, exercise) {
+    if (typeof QuestionAudio !== 'undefined' && QuestionAudio.stopAll) QuestionAudio.stopAll();
     container.innerHTML = '';
 
     const status = el('p', 'outline-status');
@@ -16,11 +17,12 @@ const Practice = {
       const sections = await this.loadSections(exercise);
 
       const questions = [];
-      for (const { section, list } of sections) {
+      for (const [sectionIndex, { section, list }] of sections.entries()) {
         for (const item of list) {
           questions.push({
             type: this.detectType(item, section.title),
             sectionTitle: section.title || '',
+            sectionIndex,
             item,
           });
         }
@@ -47,10 +49,12 @@ const Practice = {
       const wrap = el('div', 'practice-wrap');
       const main = el('div', 'practice-main');
       const side = el('div', 'practice-side');
+      const audioHost = el('div', 'question-audio-host');
       wrap.append(main, side);
+      container.appendChild(audioHost);
       container.appendChild(wrap);
 
-      this.refs = { main, side };
+      this.refs = { main, side, audioHost };
       this.renderMain();
       this.renderSide();
     } catch (err) {
@@ -121,6 +125,7 @@ const Practice = {
 
     const q = s.questions[s.current];
     const answered = s.results.filter(Boolean).length;
+    QuestionAudio.show(this.refs.audioHost, q.item, { seek: true, scope: q.sectionIndex });
 
     const top = el('div', 'practice-top');
     const label = el('span', 'practice-section-label');

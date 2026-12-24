@@ -801,3 +801,33 @@ test('phím tắt đúng/sai: mũi tên di chuyển qua lại, Enter xác nhận
     h.restore();
   }
 });
+
+test('hasAudio nhận chuỗi hoặc mảng, bỏ rỗng', () => {
+  assert.strictEqual(R.hasAudio({ audio: 'a.mp3' }), true);
+  assert.strictEqual(R.hasAudio({ audio: [' ', 'a.mp3'] }), true);
+  assert.strictEqual(R.hasAudio({ audio: ['', '  '] }), false);
+  assert.strictEqual(R.hasAudio({}), false);
+});
+
+test('buildPool loại câu mcq và cả câu tf có audio', () => {
+  const pool = R.buildPool([
+    {
+      section: { title: 'Phần 1: Trắc nghiệm' },
+      list: [
+        { q: 'Có audio', options: ['A', 'B'], a: 'A', audio: 'x.mp3' },
+        { q: 'Không audio', options: ['A', 'B'], a: 'A' },
+      ],
+    },
+    {
+      section: { title: 'Phần 2: Đúng sai' },
+      list: [
+        { title: 'Đoạn có audio', audio: 'y.mp3', items: [{ t: 'Ý 1', a: true }, { t: 'Ý 2', a: false }] },
+        { title: 'Đoạn thường', items: [{ t: 'Ý 3', a: true }] },
+      ],
+    },
+  ]);
+  assert.strictEqual(pool.length, 2);
+  assert.ok(pool.some((e) => e.kind === 'mcq' && e.text === 'Không audio'));
+  assert.ok(pool.some((e) => e.kind === 'tf' && e.text.includes('Ý 3')));
+  assert.ok(!pool.some((e) => e.text === 'Có audio' || /Ý [12]/.test(e.text)));
+});
