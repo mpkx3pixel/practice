@@ -629,6 +629,32 @@
           "file_path": "exercises/023/section-3.json"
         }
       ]
+    },
+    {
+      "id": "024",
+      "hidden": false,
+      "subject": "Tiếng Anh",
+      "title": "Bộ đề 150 câu Vocabulary in Context (Từ vựng theo ngữ cảnh)",
+      "short_description": "150 câu trắc nghiệm chọn từ đúng theo ngữ cảnh và sắc thái nghĩa, có đáp án",
+      "note": "Đề có sử dụng trí tuệ nhân tạo, vui lòng feedback nếu có sai sót. Xin trân trọng cảm ơn!",
+      "total_questions": 150,
+      "sections": [
+        {
+          "title": "Phần 1: Câu 1 – 50 (Ngữ cảnh cơ bản & Từ vựng đời sống)",
+          "number_of_questions": 50,
+          "file_path": "exercises/024/section-1.json"
+        },
+        {
+          "title": "Phần 2: Câu 51 – 100 (Từ dễ nhầm lẫn & Sắc thái nghĩa)",
+          "number_of_questions": 50,
+          "file_path": "exercises/024/section-2.json"
+        },
+        {
+          "title": "Phần 3: Câu 101 – 150 (Nâng cao & Tư duy ngữ cảnh)",
+          "number_of_questions": 50,
+          "file_path": "exercises/024/section-3.json"
+        }
+      ]
     }
   ]
 }
