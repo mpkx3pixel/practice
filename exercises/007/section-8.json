@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Câu 19: Trong quá trình tìm hiểu về hệ thống điện quốc gia, học sinh nghiên cứu các thành phần cơ bản và chức năng của từng bộ phận trong hệ thống. Dựa vào nội dung tìm hiểu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Hệ thống điện quốc gia gồm ba thành phần chính nguồn điện, lưới điện và tải tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới điện có chức năng truyền tải và phân phối điện năng từ nguồn đến nơi tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "c) Nhà máy điện thuộc nhóm tải tiêu thụ điện năng.",
+        "a": false
+      },
+      {
+        "t": "d) Trạm biến áp có chức năng trực tiếp sản xuất điện năng.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 20: Khi quan sát sơ đồ lưới điện quốc gia, học sinh nhận thấy điện năng được truyền tải và phân phối qua nhiều cấp điện áp khác nhau trước khi đến các hộ tiêu thụ. Dựa vào kiến thức đã học, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Điện áp 0,4 kV thuộc lưới điện hạ áp.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới điện trung áp thường có cấp điện áp từ trên 1 kV đến 35 kV.",
+        "a": true
+      },
+      {
+        "t": "c) Lưới điện cao áp có cấp điện áp từ trên 35 kV đến 220 kV.",
+        "a": true
+      },
+      {
+        "t": "d) Siêu cao áp là các cấp điện áp nhỏ hơn 1 kV",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 21: Một trung tâm điều độ hệ thống điện quốc gia đang tối ưu hóa việc vận hành lưới điện nhằm giảm tổn thất điện năng và bảo đảm hệ thống hoạt động ổn định khi phụ tải tăng cao vào giờ cao điểm. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tăng điện áp truyền tải giúp giảm tổn thất công suất trên đường dây.",
+        "a": true
+      },
+      {
+        "t": "b) Trạm biến áp giúp điều chỉnh điện áp phù hợp giữa các cấp lưới điện.",
+        "a": true
+      },
+      {
+        "t": "c) Không cần cân bằng giữa công suất phát và phụ tải trong vận hành hệ thống điện.",
+        "a": false
+      },
+      {
+        "t": "d) Trung tâm điều độ có vai trò giám sát và điều khiển đảm bảo vận hành ổn định hệ thống điện.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 22: Trong buổi tham quan một trạm biến áp, kỹ sư ngành điện giới thiệu chức năng của từng thành phần trong hệ thống điện quốc gia, từ khâu sản xuất, truyền tải đến sử dụng điện năng. Dựa vào nội dung được giới thiệu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Nguồn điện có chức năng biến đổi các dạng năng lượng khác thành điện năng.",
+        "a": true
+      },
+      {
+        "t": "b) Tải tiêu thụ là nơi biến đổi điện năng thành các dạng năng lượng có ích.",
+        "a": true
+      },
+      {
+        "t": "c) Lưới điện chỉ có chức năng lưu trữ điện năng.",
+        "a": false
+      },
+      {
+        "t": "d) Trạm biến áp chỉ được sử dụng trong hộ gia đình.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 23: Để đáp ứng nhu cầu sử dụng điện ngày càng tăng, ngành điện triển khai lưới điện thông minh với các công nghệ số cho phép giám sát, điều khiển và tối ưu hóa việc truyền tải, phân phối điện năng theo thời gian thực. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Ứng dụng công nghệ số giúp tối ưu hóa vận hành hệ thống điện quốc gia.",
+        "a": true
+      },
+      {
+        "t": "b) Hệ thống điện quốc gia có thể tích hợp nhiều nguồn điện khác nhau như thủy điện, nhiệt điện, năng lượng tái tạo.",
+        "a": true
+      },
+      {
+        "t": "c) Việc vận hành hệ thống điện không cần đến trung tâm điều độ.",
+        "a": false
+      },
+      {
+        "t": "d) Dữ liệu vận hành giúp dự báo phụ tải và điều chỉnh cung cấp điện hiệu quả.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 24: Sau khi rời nhà máy điện, điện năng được truyền qua các đường dây điện áp cao, các trạm biến áp và mạng lưới phân phối trước khi đến các hộ gia đình và cơ sở sản xuất. Dựa vào quá trình cung cấp điện này, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Lưới truyền tải sử dụng điện áp cao để truyền điện đi xa.",
+        "a": true
+      },
+      {
+        "t": "b) Lưới phân phối có nhiệm vụ đưa điện trực tiếp đến người tiêu dùng.",
+        "a": true
+      },
+      {
+        "t": "c) Lưới truyền tải sử dụng điện áp thấp để đảm bảo an toàn.",
+        "a": false
+      },
+      {
+        "t": "d) Lưới phân phối không cần trạm biến áp để hạ áp.",
+        "a": false
+      }
+    ]
+  }
+]

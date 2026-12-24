@@ -123,14 +123,104 @@
       "total_questions": 356,
       "sections": [
         {
-          "title": "Phần 1: Trắc nghiệm nhiều lựa chọn",
-          "number_of_questions": 296,
+          "title": "Bài 1: Giới thiệu tổng quan về kĩ thuật điện – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
           "file_path": "exercises/007/section-1.json"
         },
         {
-          "title  ": "Phần 2: Trắc nghiệm đúng sai",
-          "number_of_questions": 60,
+          "title": "Bài 1: Giới thiệu tổng quan về kĩ thuật điện – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
           "file_path": "exercises/007/section-2.json"
+        },
+        {
+          "title": "Bài 2: Ngành nghề trong lĩnh vực kĩ thuật điện – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 28,
+          "file_path": "exercises/007/section-3.json"
+        },
+        {
+          "title": "Bài 2: Ngành nghề trong lĩnh vực kĩ thuật điện – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-4.json"
+        },
+        {
+          "title": "Bài 3: Mạch điện xoay chiều ba pha – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/007/section-5.json"
+        },
+        {
+          "title": "Bài 3: Mạch điện xoay chiều ba pha – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-6.json"
+        },
+        {
+          "title": "Bài 4: Hệ thống điện quốc gia – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/007/section-7.json"
+        },
+        {
+          "title": "Bài 4: Hệ thống điện quốc gia – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-8.json"
+        },
+        {
+          "title": "Bài 5: Sản xuất điện năng – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/007/section-9.json"
+        },
+        {
+          "title": "Bài 5: Sản xuất điện năng – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-10.json"
+        },
+        {
+          "title": "Bài 6: Mạng điện sản xuất quy mô nhỏ – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/007/section-11.json"
+        },
+        {
+          "title": "Bài 6: Mạng điện sản xuất quy mô nhỏ – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-12.json"
+        },
+        {
+          "title": "Bài 7: Mạng điện hạ áp dùng trong sinh hoạt – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/007/section-13.json"
+        },
+        {
+          "title": "Bài 7: Mạng điện hạ áp dùng trong sinh hoạt – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-14.json"
+        },
+        {
+          "title": "Bài 8: Hệ thống điện trong gia đình – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 28,
+          "file_path": "exercises/007/section-15.json"
+        },
+        {
+          "title": "Bài 8: Hệ thống điện trong gia đình – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-16.json"
+        },
+        {
+          "title": "Bài 9: Thiết bị điện trong hệ thống điện gia đình – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/007/section-17.json"
+        },
+        {
+          "title": "Bài 9: Thiết bị điện trong hệ thống điện gia đình – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-18.json"
+        },
+        {
+          "title": "Bài 10: Thiết kế và lắp đặt mạch điện điều khiển – Phần 1: Trắc nghiệm nhiều lựa chọn",
+          "number_of_questions": 30,
+          "file_path": "exercises/007/section-19.json"
+        },
+        {
+          "title": "Bài 10: Thiết kế và lắp đặt mạch điện điều khiển – Phần 2: Trắc nghiệm đúng sai",
+          "number_of_questions": 6,
+          "file_path": "exercises/007/section-20.json"
         }
       ]
     },

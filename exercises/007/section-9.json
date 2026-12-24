@@ -1,0 +1,303 @@
+[
+  {
+    "q": "Sản xuất điện năng là quá trình",
+    "options": [
+      "biến đổi điện năng thành cơ năng.",
+      "biến đổi các dạng năng lượng khác thành điện năng.",
+      "truyền tải điện năng đi xa.",
+      "lưu trữ điện năng trong pin."
+    ],
+    "a": "biến đổi các dạng năng lượng khác thành điện năng."
+  },
+  {
+    "q": "Thiết bị chính tạo ra điện năng trong nhà máy điện là",
+    "options": [
+      "máy biến áp.",
+      "động cơ điện.",
+      "máy phát điện.",
+      "tụ điện."
+    ],
+    "a": "máy phát điện."
+  },
+  {
+    "q": "Nguồn năng lượng nào sau đây là tái tạo?",
+    "options": [
+      "Than đá.",
+      "Dầu mỏ.",
+      "Khí tự nhiên.",
+      "Năng lượng gió."
+    ],
+    "a": "Năng lượng gió."
+  },
+  {
+    "q": "Nhà máy thủy điện sử dụng năng lượng của",
+    "options": [
+      "nhiệt độ nước.",
+      "áp suất không khí.",
+      "thế năng của nước.",
+      "hóa năng của nước."
+    ],
+    "a": "thế năng của nước."
+  },
+  {
+    "q": "Nhà máy nhiệt điện chủ yếu sử dụng",
+    "options": [
+      "gió.",
+      "nhiên liệu hóa thạch.",
+      "ánh sáng mặt trời.",
+      "nước biển."
+    ],
+    "a": "nhiên liệu hóa thạch."
+  },
+  {
+    "q": "Điện hạt nhân được tạo ra từ",
+    "options": [
+      "phản ứng hóa học.",
+      "phản ứng phân hạch.",
+      "phản ứng cháy.",
+      "phản ứng bay hơi."
+    ],
+    "a": "phản ứng phân hạch."
+  },
+  {
+    "q": "Điện gió hoạt động dựa trên việc",
+    "options": [
+      "gió làm quay turbine.",
+      "nước làm quay rotor.",
+      "nhiệt làm quay trục.",
+      "áp suất khí nén."
+    ],
+    "a": "gió làm quay turbine."
+  },
+  {
+    "q": "Điện mặt trời được tạo ra nhờ",
+    "options": [
+      "hiệu ứng nhiệt.",
+      "hiệu ứng từ trường.",
+      "hiệu ứng quang điện.",
+      "hiệu ứng cơ học."
+    ],
+    "a": "hiệu ứng quang điện."
+  },
+  {
+    "q": "Trong hệ thống điện, máy biến áp có chức năng",
+    "options": [
+      "tạo điện năng.",
+      "tăng giảm điện áp.",
+      "lưu trữ điện năng.",
+      "phát điện."
+    ],
+    "a": "tăng giảm điện áp."
+  },
+  {
+    "q": "Điện năng được truyền tải chủ yếu dưới dạng",
+    "options": [
+      "cơ năng.",
+      "nhiệt năng.",
+      "điện xoay chiều.",
+      "hóa năng."
+    ],
+    "a": "điện xoay chiều."
+  },
+  {
+    "q": "Trong thủy điện, vai trò của turbine là",
+    "options": [
+      "tạo nước áp lực cao.",
+      "biến cơ năng nước thành cơ năng quay.",
+      "biến điện năng thành cơ năng.",
+      "tăng điện áp."
+    ],
+    "a": "biến cơ năng nước thành cơ năng quay."
+  },
+  {
+    "q": "Ưu điểm lớn nhất của điện gió là",
+    "options": [
+      "công suất ổn định.",
+      "không phụ thuộc môi trường.",
+      "không phát thải khí nhà kính.",
+      "chi phí đầu tư thấp."
+    ],
+    "a": "không phát thải khí nhà kính."
+  },
+  {
+    "q": "Điện mặt trời thường không ổn định vì",
+    "options": [
+      "Thiếu thiết bị.",
+      "Phụ thuộc ánh sáng mặt trời.",
+      "Thiếu nước làm mát.",
+      "Thiếu nhiên liệu."
+    ],
+    "a": "Phụ thuộc ánh sáng mặt trời."
+  },
+  {
+    "q": "Nhiệt điện gây ô nhiễm chủ yếu do",
+    "options": [
+      "dùng nước.",
+      "phát thải khí đốt nhiên liệu hóa thạch.",
+      "không có turbine.",
+      "không có máy phát điện."
+    ],
+    "a": "phát thải khí đốt nhiên liệu hóa thạch."
+  },
+  {
+    "q": "Trong điện hạt nhân, năng lượng được sinh ra từ",
+    "options": [
+      "phân hạch hạt nhân.",
+      "đốt than.",
+      "gió.",
+      "ánh sáng."
+    ],
+    "a": "phân hạch hạt nhân."
+  },
+  {
+    "q": "Nhà máy thủy điện chuyển hóa năng lượng theo chuỗi đúng là",
+    "img": "exercises/007/images/C154.png",
+    "options": [
+      "điện năng → cơ năng → thế năng.",
+      "thế năng nước → cơ năng → điện năng.",
+      "hóa năng → điện năng → cơ năng.",
+      "nhiệt năng → điện năng → cơ năng."
+    ],
+    "a": "thế năng nước → cơ năng → điện năng."
+  },
+  {
+    "q": "Điện gió thường không ổn định vì",
+    "options": [
+      "gió thay đổi theo thời gian.",
+      "thiếu pin.",
+      "thiếu nước.",
+      "thiếu nhiên liệu."
+    ],
+    "a": "gió thay đổi theo thời gian."
+  },
+  {
+    "q": "Để giảm lượng khí thải gây ô nhiễm môi trường và đa dạng hóa nguồn cung điện năng, hệ thống điện quốc gia ngày càng tăng cường sử dụng các nguồn năng lượng tái tạo. Trong các loại nhà máy điện dưới đây, loại nào không sử dụng nhiên liệu hóa thạch để phát điện?",
+    "options": [
+      "Nhà máy nhiệt điện than.",
+      "Nhà máy nhiệt điện khí.",
+      "Nhà máy điện gió.",
+      "Nhà máy nhiệt điện dầu."
+    ],
+    "a": "Nhà máy điện gió."
+  },
+  {
+    "q": "Điện mặt trời cần biến đổi DC sang AC vì",
+    "options": [
+      "để tăng công suất.",
+      "để hòa lưới điện.",
+      "để giảm nhiệt.",
+      "để tạo pin."
+    ],
+    "a": "để hòa lưới điện."
+  },
+  {
+    "q": "Điện hạt nhân có ưu điểm là",
+    "options": [
+      "không cần nhiên liệu.",
+      "công suất lớn, ổn định.",
+      "không cần nhà máy.",
+      "không cần turbine."
+    ],
+    "a": "công suất lớn, ổn định."
+  },
+  {
+    "q": "Một khu vực ven biển có gió mạnh quanh năm, giải pháp phù hợp nhất là",
+    "options": [
+      "nhiệt điện.",
+      "thủy điện.",
+      "điện gió.",
+      "điện hạt nhân."
+    ],
+    "a": "điện gió."
+  },
+  {
+    "q": "Gia đình muốn tiết kiệm điện và tận dụng mái nhà, nên dùng",
+    "options": [
+      "điện gió.",
+      "điện mặt trời.",
+      "nhiệt điện.",
+      "thủy điện"
+    ],
+    "a": "điện mặt trời."
+  },
+  {
+    "q": "Nhà máy cần hoạt động ổn định 24/24 nên ưu tiên",
+    "options": [
+      "điện mặt trời.",
+      "điện gió.",
+      "nhiệt điện.",
+      "pin mặt trời."
+    ],
+    "a": "nhiệt điện."
+  },
+  {
+    "q": "Một khu vực miền núi có sông lớn, giải pháp phù hợp là",
+    "options": [
+      "điện gió.",
+      "thủy điện.",
+      "điện mặt trời.",
+      "nhiệt điện dầu."
+    ],
+    "a": "thủy điện."
+  },
+  {
+    "q": "Một quốc gia muốn giảm phát thải CO₂ nhưng vẫn đảm bảo điện nền ổn định, giải pháp tối ưu là",
+    "options": [
+      "chỉ dùng điện gió.",
+      "chỉ dùng điện mặt trời.",
+      "kết hợp điện hạt nhân và năng lượng tái tạo.",
+      "chỉ dùng pin lưu trữ."
+    ],
+    "a": "kết hợp điện hạt nhân và năng lượng tái tạo."
+  },
+  {
+    "q": "Một hệ thống điện mặt trời ở vùng núi thường xuyên mất nắng cần giải pháp phù hợp nhất là",
+    "options": [
+      "tăng số lượng pin mặt trời.",
+      "bỏ hệ thống lưu trữ.",
+      "kết hợp pin lưu trữ năng lượng.",
+      "giảm công suất inverter."
+    ],
+    "a": "kết hợp pin lưu trữ năng lượng."
+  },
+  {
+    "q": "Một nhà máy muốn giảm chi phí nhiên liệu lâu dài nên chọn",
+    "options": [
+      "nhiệt điện than.",
+      "điện mặt trời.",
+      "diesel.",
+      "khí hóa lỏng."
+    ],
+    "a": "điện mặt trời."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện gió, yếu tố quan trọng nhất là",
+    "options": [
+      "màu turbine.",
+      "tốc độ gió trung bình.",
+      "chiều cao nhà dân.",
+      "độ ẩm đất."
+    ],
+    "a": "tốc độ gió trung bình."
+  },
+  {
+    "q": "Điện hạt nhân ít được triển khai rộng vì",
+    "options": [
+      "không tạo điện.",
+      "nguy cơ phóng xạ cao.",
+      "không cần công nghệ.",
+      "công suất thấp."
+    ],
+    "a": "nguy cơ phóng xạ cao."
+  },
+  {
+    "q": "Một hệ thống điện tái tạo muốn ổn định cung cấp điện cần",
+    "options": [
+      "giảm thiết bị.",
+      "không dùng pin.",
+      "hệ thống lưu trữ năng lượng.",
+      "giảm công suất phát."
+    ],
+    "a": "hệ thống lưu trữ năng lượng."
+  }
+]

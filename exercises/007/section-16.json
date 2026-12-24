@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Câu 43: Trong quá trình khảo sát hệ thống điện của một căn hộ, nhóm học sinh nhận thấy điện năng được cấp qua nhiều cấp phân phối từ trạm biến áp đến các tủ điện trong nhà. Theo em, các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Trạm biến áp có nhiệm vụ hạ điện áp từ lưới trung áp xuống điện áp sinh hoạt.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện tổng chỉ có chức năng đo điện năng tiêu thụ của hộ gia đình.",
+        "a": false
+      },
+      {
+        "t": "c) Mạng điện gia đình thuộc hệ thống điện hạ áp.",
+        "a": true
+      },
+      {
+        "t": "d) Đường dây dẫn có nhiệm vụ truyền tải điện giữa các thành phần trong hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 44: Trong quá trình tìm hiểu về cấu trúc mạng điện trong nhà, học sinh nghiên cứu chức năng của các thiết bị chính trong hệ thống cấp điện gia đình. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Công tơ điện được lắp trong tủ điện tổng để đo điện năng tiêu thụ.",
+        "a": false
+      },
+      {
+        "t": "b) Tủ điện nhánh cấp điện trực tiếp cho các thiết bị trong phòng.",
+        "a": true
+      },
+      {
+        "t": "c) Aptomat có chức năng bảo vệ quá tải hoặc ngắn mạch.",
+        "a": true
+      },
+      {
+        "t": "d) Thiết bị đóng cắt không có vai trò trong an toàn điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 45: Trong quá trình thiết kế hệ thống điện cho một ngôi nhà thông minh, đơn vị thi công lựa chọn phương án phân chia nhiều tủ điện nhánh kết hợp các thiết bị đóng cắt tự động để nâng cao độ an toàn và thuận tiện trong quản lý, vận hành. Dựa vào tình huống trên, theo em các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Việc phân chia nhiều tủ điện nhánh giúp cô lập sự cố nhanh hơn.",
+        "a": true
+      },
+      {
+        "t": "b) Nếu một nhánh gặp sự cố, toàn bộ hệ thống bắt buộc mất điện.",
+        "a": false
+      },
+      {
+        "t": "c) Tủ điện tổng có vai trò phân phối điện cho các nhánh phía sau.",
+        "a": true
+      },
+      {
+        "t": "d) Hệ thống không cần thiết bị bảo vệ vì đã có trạm biến áp.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 46: Trước khi lắp đặt hệ thống điện cho một ngôi nhà, kỹ thuật viên phân tích sơ đồ nguyên lí để xác định mối liên hệ giữa các thiết bị và kiểm tra tính hợp lí của phương án cấp điện. Theo em các phân tích sau đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Sơ đồ nguyên lí chỉ thể hiện mối liên hệ điện giữa các thiết bị.",
+        "a": true
+      },
+      {
+        "t": "b) Sơ đồ nguyên lí luôn thể hiện vị trí lắp đặt thực tế trong nhà.",
+        "a": false
+      },
+      {
+        "t": "c) Aptomat dùng để bảo vệ sự cố quá tải hoặc ngắn mạch trong mạch điện.",
+        "a": true
+      },
+      {
+        "t": "d) Công tơ điện nằm trong tủ điện tổng.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 47: Một kỹ sư điện được mời kiểm tra hệ thống điện của một ngôi nhà sau khi chủ nhà phản ánh aptomat thường xuyên ngắt vào giờ cao điểm. Sau khi đánh giá phụ tải, khả năng chịu tải của đường dây và thiết bị bảo vệ, kỹ sư đưa ra các giải pháp nhằm bảo đảm hệ thống điện vận hành an toàn và tin cậy. Theo em, các giải pháp sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Nguyên nhân có thể do quá tải trên một nhánh điện.",
+        "a": true
+      },
+      {
+        "t": "b) Aptomat hoạt động để bảo vệ mạch khi quá dòng.",
+        "a": true
+      },
+      {
+        "t": "c) Việc tăng tiết diện dây dẫn có thể cải thiện tình trạng này.",
+        "a": true
+      },
+      {
+        "t": "d) Đây là hiện tượng bình thường, không cần xử lý.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 48: Trong quá trình thiết kế hệ thống điện cho một ngôi nhà hai tầng, kỹ sư cần bố trí các thiết bị và đường dây điện nhằm bảo đảm hệ thống vận hành an toàn, thuận tiện và đáp ứng nhu cầu sử dụng. Theo em cách bố trí sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tủ điện nhánh thường đặt gần khu vực sử dụng để thuận tiện điều khiển.",
+        "a": true
+      },
+      {
+        "t": "b) Đường dây điện không cần đi theo sơ đồ thiết kế.",
+        "a": false
+      },
+      {
+        "t": "c) Thiết bị đóng cắt giúp đảm bảo an toàn khi vận hành.",
+        "a": true
+      },
+      {
+        "t": "d) Công tơ điện chỉ dùng để bảo vệ quá tải.",
+        "a": false
+      }
+    ]
+  }
+]

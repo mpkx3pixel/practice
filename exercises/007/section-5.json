@@ -1,0 +1,306 @@
+[
+  {
+    "q": "Hệ thống điện xoay chiều ba pha gồm bao nhiêu dòng điện xoay chiều một pha?",
+    "options": [
+      "1 dòng.",
+      "2 dòng.",
+      "3 dòng.",
+      "4 dòng."
+    ],
+    "a": "3 dòng."
+  },
+  {
+    "q": "Góc lệch pha giữa các pha trong hệ thống ba pha là",
+    "options": [
+      "60°.",
+      "90°.",
+      "120°.",
+      "180°."
+    ],
+    "a": "120°."
+  },
+  {
+    "q": "Trong hệ thống ba pha đối xứng, các pha có đặc điểm nào?",
+    "options": [
+      "Cùng biên độ, cùng pha.",
+      "Khác biên độ, cùng pha.",
+      "Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°.",
+      "Khác tần số."
+    ],
+    "a": "Cùng biên độ, cùng tần số, lệch pha nhau từng đôi một 120°."
+  },
+  {
+    "q": "Máy phát điện xoay chiều ba pha có phần quay gọi là",
+    "options": [
+      "stato.",
+      "rôto.",
+      "cuộn dây.",
+      "lõi thép."
+    ],
+    "a": "rôto."
+  },
+  {
+    "q": "Trong hệ thống điện ba pha, số dây trung tính trong nối hình sao có thể là",
+    "options": [
+      "0 hoặc 1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "a": "0 hoặc 1."
+  },
+  {
+    "q": "Trong sơ đồ máy phát điện ba pha, cuộn dây AX, BY, CZ lệch nhau bao nhiêu độ?",
+    "options": [
+      "90°.",
+      "60°.",
+      "120°.",
+      "180°."
+    ],
+    "a": "120°."
+  },
+  {
+    "q": "Đơn vị của tần số dòng điện xoay chiều là",
+    "options": [
+      "Volt (V).",
+      "Ampe (A).",
+      "Hertz (Hz).",
+      "Ohm (Ω)."
+    ],
+    "a": "Hertz (Hz)."
+  },
+  {
+    "q": "Trong mạch điện xoay chiều ba pha, tải có thể đấu nối theo kiểu",
+    "options": [
+      "hình tròn.",
+      "hình vuông.",
+      "hình sao hoặc tam giác.",
+      "hình chữ nhật."
+    ],
+    "a": "hình sao hoặc tam giác."
+  },
+  {
+    "q": "Dòng điện pha trong mạch ba pha đối xứng có quan hệ với dòng điện dây trong nối sao là",
+    "options": [
+      "Id = Ip.",
+      "Id = 2Ip.",
+      "Id = Ip/2.",
+      "Id = √3 Ip."
+    ],
+    "a": "Id = Ip."
+  },
+  {
+    "q": "Điện áp dây trong mạch ba pha nối sao được tính theo biểu thức",
+    "options": [
+      "Ud = Up",
+      "Ud = √3 Up.",
+      "Ud = 2Up.",
+      "Ud = Up/√3."
+    ],
+    "a": "Ud = √3 Up."
+  },
+  {
+    "q": "Vì sao hệ thống điện ba pha được sử dụng phổ biến trong truyền tải điện?",
+    "options": [
+      "Vì rẻ tiền.",
+      "Vì dễ chế tạo.",
+      "Vì hiệu suất cao và tiết kiệm dây dẫn.",
+      "Vì không cần biến áp."
+    ],
+    "a": "Vì hiệu suất cao và tiết kiệm dây dẫn."
+  },
+  {
+    "q": "Trong máy phát điện ba pha, vì sao các cuộn dây đặt lệch nhau 120°?",
+    "options": [
+      "Để giảm kích thước máy.",
+      "Để tạo ra dòng điện một chiều.",
+      "Để tạo ba sức điện động lệch pha nhau.",
+      "Để tăng điện trở."
+    ],
+    "a": "Để tạo ba sức điện động lệch pha nhau."
+  },
+  {
+    "q": "Khi nối tải hình tam giác, đặc điểm điện áp pha là",
+    "options": [
+      "Ud = Up.",
+      "Ud = 2Up.",
+      "Ud = Up/2.",
+      "Ud = √3 Up."
+    ],
+    "a": "Ud = Up."
+  },
+  {
+    "q": "Trong thực tế, động cơ điện ba pha được sử dụng vì",
+    "options": [
+      "giá rẻ.",
+      "hoạt động không cần điện.",
+      "công suất lớn, vận hành ổn định.",
+      "không cần bảo trì."
+    ],
+    "a": "công suất lớn, vận hành ổn định."
+  },
+  {
+    "q": "Một tải ba pha đối xứng nối hình sao có điện áp pha Up = 127 V, dòng điện pha Ip = 5A. Xác định dòng điện dây và điện áp dây của tải.",
+    "options": [
+      "Id = 5 A; Ud = 220 V.",
+      "Id = 8,66 A; Ud = 220 V.",
+      "Id = 5 A; Ud = 380 V.",
+      "Id = 8,66 A; Ud = 127 V."
+    ],
+    "a": "Id = 5 A; Ud = 220 V."
+  },
+  {
+    "q": "Cho sơ đồ mạch điện ba pha như hình dưới đây, biết rằng điện áp trên các tải điện là Up = 220V. Hãy cho biết cách nối tải ba pha và xác định điện áp dây đặt lên các tải điện?",
+    "img": "exercises/007/images/CNB3.png",
+    "options": [
+      "Tải ba pha nối hình tam giác, Ud = 380 V.",
+      "Tải ba pha nối hình sao, Ud = 380 V.",
+      "Tải ba pha nối hình sao có dây trung tính, Ud = 220 V.",
+      "Tải ba pha nối hình sao có dây trung tính, Ud = 380 V."
+    ],
+    "a": "Tải ba pha nối hình sao có dây trung tính, Ud = 380 V."
+  },
+  {
+    "q": "Một tải ba pha đối xứng gồm 3 điện trở R = 15 Ω , nối hình tam giác, đấu vào nguồn điện ba pha có điện áp dây Ud = 380V. Dòng điện pha và dòng điện dây của tải là:",
+    "options": [
+      "Ip = 25,33 A; Id = 43,9A.",
+      "Ip =10 A; Id = 17,3A.",
+      "Ip =19 A; Id = 19A.",
+      "Ip =43,9 A; Id = 25,33A."
+    ],
+    "a": "Ip = 25,33 A; Id = 43,9A."
+  },
+  {
+    "q": "Tần số dòng điện xoay chiều công nghiệp ở Việt Nam là",
+    "options": [
+      "25 Hz.",
+      "50 Hz.",
+      "60 Hz.",
+      "100 Hz."
+    ],
+    "a": "50 Hz."
+  },
+  {
+    "q": "Trong hệ thống ba pha, ưu điểm quan trọng của nối hình sao có dây trung tính là",
+    "options": [
+      "tăng điện áp.",
+      "cân bằng tải.",
+      "cung cấp điện cho tải một pha.",
+      "giảm tần số."
+    ],
+    "a": "cung cấp điện cho tải một pha."
+  },
+  {
+    "q": "Máy phát điện ba pha hoạt động dựa trên nguyên lí",
+    "options": [
+      "quang điện.",
+      "cảm ứng điện từ.",
+      "hóa học.",
+      "nhiệt điện."
+    ],
+    "a": "cảm ứng điện từ."
+  },
+  {
+    "q": "Một xưởng sản xuất sử dụng động cơ ba pha thay vì một pha vì",
+    "options": [
+      "tiết kiệm diện tích.",
+      "giảm tiếng ồn.",
+      "công suất lớn và ổn định hơn.",
+      "không cần điện áp."
+    ],
+    "a": "công suất lớn và ổn định hơn."
+  },
+  {
+    "q": "Một nhà máy cần truyền tải công suất lớn đi xa. Giải pháp tối ưu là",
+    "options": [
+      "dùng điện một chiều.",
+      "dùng điện ba pha và tăng điện áp truyền tải.",
+      "dùng pin dự phòng.",
+      "giảm điện áp truyền tải."
+    ],
+    "a": "dùng điện ba pha và tăng điện áp truyền tải."
+  },
+  {
+    "q": "Một tải ba pha gồm ba điện trở R=50 Ω, mạch nối hình tam giác, được cấp bởi nguồn điện ba pha có điện áp dây Ud = 380V. Dòng điện pha của tải gần bằng giá trị nào sau đây?",
+    "options": [
+      "10,4 A.",
+      "5,2 A.",
+      "3,8 A.",
+      "7,6 A."
+    ],
+    "a": "7,6 A."
+  },
+  {
+    "q": "Đâu là hình đúng khi giới thiệu cách nối tải 3 pha hình tam giác?",
+    "img": "exercises/007/images/CNB3-24.png",
+    "options": [
+      "Hình 1.",
+      "Hình 2.",
+      "Hình 3.",
+      "Hình 4."
+    ],
+    "a": "Hình 4."
+  },
+  {
+    "q": "Một tải ba pha nối tam giác bị đo điện áp dây bằng 380V. Điện áp pha là",
+    "options": [
+      "220V.",
+      "380V.",
+      "110V.",
+      "660V."
+    ],
+    "a": "380V."
+  },
+  {
+    "q": "Một khu công nghiệp dùng hệ thống ba pha cân bằng để",
+    "options": [
+      "tăng hao phí điện.",
+      "giảm hiệu suất.",
+      "tối ưu truyền tải điện năng.",
+      "giảm công suất thiết bị."
+    ],
+    "a": "tối ưu truyền tải điện năng."
+  },
+  {
+    "q": "Đâu là hình đúng khi giới thiệu cách nối nguồn 3 pha hình sao không có dây trung tính ?",
+    "img": "exercises/007/images/CNB3-27.png",
+    "options": [
+      "Hình 1.",
+      "Hình 2.",
+      "Hình 3.",
+      "Hình 4."
+    ],
+    "a": "Hình 1."
+  },
+  {
+    "q": "Trong lưới điện thông minh, việc giám sát pha giúp",
+    "options": [
+      "tăng chi phí.",
+      "phát hiện mất cân bằng tải.",
+      "giảm điện áp.",
+      "tăng tần số."
+    ],
+    "a": "phát hiện mất cân bằng tải."
+  },
+  {
+    "q": "Đây là cách đấu nối nguồn và tải kiểu",
+    "img": "exercises/007/images/CNB3-29.png",
+    "options": [
+      "nối 4 dây song song.",
+      "nối sao - sao.",
+      "nối hình sao có dây trung tính.",
+      "nối tam giác và tam giác."
+    ],
+    "a": "nối hình sao có dây trung tính."
+  },
+  {
+    "q": "Một hệ thống điện ba pha cung cấp cho tải gồm: Một tải thuần trở ba pha R=50 Ω, mạch nối tam giác, nguồn điện có điện áp dây Ud = 380V. Biết rằng dòng điện dây của tải thuần trở được tính theo công thức mạch ba pha đối xứng và hệ thống hoạt động ổn định. Hãy cho biết dòng điện dây của hệ thống gần bằng giá trị nào sau đây?",
+    "options": [
+      "8,8 A.",
+      "13,1 A.",
+      "22,0 A.",
+      "15,2 A."
+    ],
+    "a": "13,1 A."
+  }
+]

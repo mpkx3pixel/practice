@@ -1,0 +1,302 @@
+[
+  {
+    "q": "Công tắc thường dùng trong mạch điều khiển đèn hai vị trí trong gia đình là loại",
+    "options": [
+      "công tắc ba cực.",
+      "công tắc hai cực.",
+      "công tắc hành trình.",
+      "cầu dao tự động."
+    ],
+    "a": "công tắc ba cực."
+  },
+  {
+    "q": "Mạch điện điều khiển đèn hai vị trí được dùng phổ biến cho mục đích nào?",
+    "options": [
+      "Điều khiển động cơ.",
+      "Điều khiển từ nhiều nguồn điện.",
+      "Điều khiển bật tắt đèn từ hai vị trí.",
+      "Điều chỉnh điện áp."
+    ],
+    "a": "Điều khiển bật tắt đèn từ hai vị trí."
+  },
+  {
+    "q": "Trong sơ đồ nguyên lí, công tắc ba cực có bao nhiêu cực chính?",
+    "options": [
+      "1 cực.",
+      "2 cực.",
+      "3 cực.",
+      "4 cực."
+    ],
+    "a": "3 cực."
+  },
+  {
+    "q": "Trong mạch điện điều khiển đèn từ hai vị trí, phần tử dùng để chuyển mạch là loại nào?",
+    "options": [
+      "Dây dẫn.",
+      "Công tắc ba cực.",
+      "Bảng mạch in.",
+      "Pin dự phòng."
+    ],
+    "a": "Công tắc ba cực."
+  },
+  {
+    "q": "Sơ đồ nào thể hiện vị trí lắp đặt thực tế của thiết bị?",
+    "options": [
+      "Sơ đồ nguyên lí.",
+      "Sơ đồ khối.",
+      "Sơ đồ tư duy.",
+      "Sơ đồ lắp đặt."
+    ],
+    "a": "Sơ đồ lắp đặt."
+  },
+  {
+    "q": "Thiết bị nào dùng để đóng/cắt mạch điện bằng tay?",
+    "options": [
+      "Công tắc.",
+      "Biến áp.",
+      "Điện trở.",
+      "Tụ điện."
+    ],
+    "a": "Công tắc."
+  },
+  {
+    "q": "Mục tiêu của sơ đồ nguyên lí là gì?",
+    "options": [
+      "Trang trí mạch điện.",
+      "Thể hiện vị trí thực tế thiết bị.",
+      "Thể hiện mối liên hệ giữa các phần tử.",
+      "Tăng công suất điện."
+    ],
+    "a": "Thể hiện mối liên hệ giữa các phần tử."
+  },
+  {
+    "q": "Khi lắp đặt mạch điện, yếu tố quan trọng nhất là gì?",
+    "options": [
+      "Màu dây.",
+      "An toàn điện.",
+      "Giá thành.",
+      "Kích thước phòng."
+    ],
+    "a": "An toàn điện."
+  },
+  {
+    "q": "Công tắc ba cực thường dùng trong mạch nào?",
+    "options": [
+      "Mạch điều khiển từ hai vị trí.",
+      "Mạch sạc điện thoại.",
+      "Mạch chỉnh lưu.",
+      "Mạch khuếch đại."
+    ],
+    "a": "Mạch điều khiển từ hai vị trí."
+  },
+  {
+    "q": "Thiết bị nào thường được điều khiển trong mạch bài học?",
+    "options": [
+      "Máy bơm.",
+      "Đèn chiếu sáng.",
+      "Máy phát điện.",
+      "Máy nén khí"
+    ],
+    "a": "Đèn chiếu sáng."
+  },
+  {
+    "q": "Vì sao cần sử dụng hai công tắc trong mạch điều khiển đèn hai vị trí?",
+    "options": [
+      "Để tăng điện áp.",
+      "Để điều khiển từ hai vị trí khác nhau.",
+      "Để giảm dòng điện.",
+      "Để tiết kiệm dây dẫn."
+    ],
+    "a": "Để điều khiển từ hai vị trí khác nhau."
+  },
+  {
+    "q": "Trong thực tế, sơ đồ lắp đặt khác sơ đồ nguyên lí ở điểm nào?",
+    "options": [
+      "Không có dây dẫn.",
+      "Có màu sắc khác nhau.",
+      "Thể hiện vị trí thực tế thiết bị.",
+      "Không có công tắc."
+    ],
+    "a": "Thể hiện vị trí thực tế thiết bị."
+  },
+  {
+    "q": "Nếu đấu sai cực công tắc ba cực thì điều gì xảy ra?",
+    "options": [
+      "Mạch hoạt động tốt hơn.",
+      "Không ảnh hưởng gì.",
+      "Mạch không hoạt động đúng chức năng.",
+      "Tăng công suất."
+    ],
+    "a": "Mạch không hoạt động đúng chức năng."
+  },
+  {
+    "q": "Trong gia đình, mạch điều khiển đèn hai vị trí thường lắp ở đâu?",
+    "options": [
+      "Trong động cơ.",
+      "Sân, cầu thang.",
+      "Máy phát điện.",
+      "Tủ lạnh."
+    ],
+    "a": "Sân, cầu thang."
+  },
+  {
+    "q": "Mục đích của việc thiết kế sơ đồ nguyên lí là gì?",
+    "options": [
+      "Xác định vị trí lắp đặt.",
+      "Thể hiện mối quan hệ điện giữa các thiết bị.",
+      "Trang trí bản vẽ.",
+      "Tăng độ sáng đèn."
+    ],
+    "a": "Thể hiện mối quan hệ điện giữa các thiết bị."
+  },
+  {
+    "q": "Khi chuyển từ sơ đồ nguyên lí sang sơ đồ lắp đặt cần đảm bảo điều gì?",
+    "options": [
+      "Thay đổi chức năng mạch.",
+      "Giữ nguyên quan hệ điện.",
+      "Bỏ công tắc.",
+      "Thay đổi điện áp."
+    ],
+    "a": "Giữ nguyên quan hệ điện."
+  },
+  {
+    "q": "Tại sao cần tuân thủ sơ đồ khi lắp đặt?",
+    "options": [
+      "Để đẹp hơn.",
+      "Để tiết kiệm điện.",
+      "Để đảm bảo mạch hoạt động đúng và an toàn.",
+      "Để tăng công suất."
+    ],
+    "a": "Để đảm bảo mạch hoạt động đúng và an toàn."
+  },
+  {
+    "q": "Công tắc ba cực hoạt động theo nguyên lí nào?",
+    "options": [
+      "Tăng áp.",
+      "Chuyển mạch giữa hai trạng thái.",
+      "Phát điện.",
+      "Biến đổi dòng xoay chiều."
+    ],
+    "a": "Chuyển mạch giữa hai trạng thái."
+  },
+  {
+    "q": "Dây dẫn trong mạch điện có vai trò gì?",
+    "options": [
+      "Cách điện.",
+      "Dẫn điện giữa các thiết bị.",
+      "Tạo ánh sáng.",
+      "Giảm điện áp."
+    ],
+    "a": "Dẫn điện giữa các thiết bị."
+  },
+  {
+    "q": "Trong thực tế, lỗi thường gặp khi lắp mạch là gì?",
+    "options": [
+      "Dùng bóng LED.",
+      "Đấu sai dây công tắc.",
+      "Dùng sơ đồ.",
+      "Có nhiều đèn."
+    ],
+    "a": "Đấu sai dây công tắc."
+  },
+  {
+    "q": "Một gia đình muốn điều khiển đèn sân từ phòng khách và cổng. Giải pháp phù hợp là",
+    "options": [
+      "Dùng công tắc đơn.",
+      "Dùng cầu chì.",
+      "Dùng công tắc ba cực.",
+      "Dùng biến áp."
+    ],
+    "a": "Dùng công tắc ba cực."
+  },
+  {
+    "q": "Khi lắp mạch, đèn không sáng do đấu sai công tắc. Cách xử lí đúng là",
+    "options": [
+      "thay đèn mới.",
+      "kiểm tra lại sơ đồ đấu dây.",
+      "tăng điện áp.",
+      "bỏ công tắc."
+    ],
+    "a": "kiểm tra lại sơ đồ đấu dây."
+  },
+  {
+    "q": "Một học sinh muốn làm mạch điện để điều khiển đèn chiếu sáng sân nhà từ 3 vị trí khác nhau. Giải pháp hợp lí là",
+    "options": [
+      "dùng một công tắc đơn.",
+      "dùng công tắc ba cực kết hợp công tắc trung gian.",
+      "dùng cầu dao cơ.",
+      "dùng pin độc lập."
+    ],
+    "a": "dùng công tắc ba cực kết hợp công tắc trung gian."
+  },
+  {
+    "q": "Trong quá trình thi công, để đảm bảo an toàn cần",
+    "options": [
+      "lắp khi có điện.",
+      "ngắt nguồn điện trước khi lắp đặt.",
+      "dùng dây bất kì.",
+      "bỏ sơ đồ."
+    ],
+    "a": "ngắt nguồn điện trước khi lắp đặt."
+  },
+  {
+    "q": "Khi muốn mở rộng thêm vị trí điều khiển đèn, cần",
+    "options": [
+      "thay bóng đèn.",
+      "thêm công tắc theo đúng sơ đồ nguyên lí.",
+      "giảm dây dẫn.",
+      "giảm điện áp."
+    ],
+    "a": "thêm công tắc theo đúng sơ đồ nguyên lí."
+  },
+  {
+    "q": "Một hệ thống chiếu sáng hành lang khách sạn cần điều khiển từ nhiều vị trí và đảm bảo an toàn cao. Giải pháp tối ưu là",
+    "options": [
+      "dùng công tắc đơn toàn bộ.",
+      "thiết kế hệ thống nhiều công tắc ba cực + công tắc trung gian theo sơ đồ chuẩn.",
+      "dùng pin rời.",
+      "dùng một công tắc tổng."
+    ],
+    "a": "thiết kế hệ thống nhiều công tắc ba cực + công tắc trung gian theo sơ đồ chuẩn."
+  },
+  {
+    "q": "Nếu mạch hoạt động không ổn định, bước đầu tiên cần làm là",
+    "options": [
+      "thay toàn bộ thiết bị.",
+      "kiểm tra sơ đồ và đấu nối.",
+      "tăng điện áp.",
+      "thêm bóng đèn."
+    ],
+    "a": "kiểm tra sơ đồ và đấu nối."
+  },
+  {
+    "q": "Trong thực tế, việc lắp đặt sai sơ đồ có thể gây",
+    "options": [
+      "tiết kiệm điện hơn.",
+      "mạch hoạt động tốt hơn.",
+      "mạch không hoạt động hoặc mất an toàn.",
+      "tăng độ sáng."
+    ],
+    "a": "mạch không hoạt động hoặc mất an toàn."
+  },
+  {
+    "q": "Khi thiết kế mạch điều khiển đèn cầu thang, yêu cầu quan trọng nhất là",
+    "options": [
+      "tính thẩm mỹ.",
+      "điều khiển từ hai vị trí và an toàn điện.",
+      "giá thành thấp.",
+      "màu dây đẹp."
+    ],
+    "a": "điều khiển từ hai vị trí và an toàn điện."
+  },
+  {
+    "q": "Trong thực tế, ưu điểm lớn nhất của mạch điều khiển hai vị trí là",
+    "options": [
+      "tăng điện áp.",
+      "tiết kiệm dây.",
+      "thuận tiện khi sử dụng.",
+      "giảm công suất."
+    ],
+    "a": "thuận tiện khi sử dụng."
+  }
+]

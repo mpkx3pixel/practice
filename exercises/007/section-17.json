@@ -1,0 +1,303 @@
+[
+  {
+    "q": "Công tơ điện trong hệ thống điện gia đình có chức năng chính là gì?",
+    "options": [
+      "Đóng cắt mạch điện.",
+      "Đo điện năng tiêu thụ.",
+      "Bảo vệ quá tải.",
+      "Điều chỉnh điện áp."
+    ],
+    "a": "Đo điện năng tiêu thụ."
+  },
+  {
+    "q": "Thiết bị nào có chức năng tự động ngắt mạch khi quá tải hoặc ngắn mạch?",
+    "options": [
+      "Công tơ điện.",
+      "Cầu dao.",
+      "Aptomat.",
+      "Ổ cắm điện."
+    ],
+    "a": "Aptomat."
+  },
+  {
+    "q": "Cầu dao trong hệ thống điện có chức năng chính là gì?",
+    "options": [
+      "Đo dòng điện.",
+      "Tự động bảo vệ mạch.",
+      "Đóng cắt thủ công nguồn điện.",
+      "Tăng công suất tải."
+    ],
+    "a": "Đóng cắt thủ công nguồn điện."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, thiết bị nào dưới đây có nhiệm vụ lấy điện từ hệ thống cấp cho tải?",
+    "options": [
+      "Vôn kế.",
+      "Ổ cắm.",
+      "Công tơ điện.",
+      "Cầu chì."
+    ],
+    "a": "Ổ cắm."
+  },
+  {
+    "q": "Ổ cắm điện dùng để làm gì?",
+    "options": [
+      "đo điện năng.",
+      "kết nối thiết bị điện với nguồn.",
+      "bảo vệ quá tải.",
+      "tăng điện áp."
+    ],
+    "a": "kết nối thiết bị điện với nguồn."
+  },
+  {
+    "q": "Công tắc điện có chức năng gì?",
+    "options": [
+      "Đóng cắt mạch điện.",
+      "Đo điện năng.",
+      "Bảo vệ ngắn mạch.",
+      "Tăng dòng điện."
+    ],
+    "a": "Đóng cắt mạch điện."
+  },
+  {
+    "q": "Đơn vị tính của điện năng tiêu thụ trên công tơ điện là gì?",
+    "options": [
+      "W.",
+      "V.",
+      "A.",
+      "kWh."
+    ],
+    "a": "kWh."
+  },
+  {
+    "q": "Thiết bị nào thường được lắp đặt trong tủ điện gia đình để bảo vệ mạch?",
+    "options": [
+      "Ổ cắm.",
+      "Đèn LED.",
+      "Công tơ điện.",
+      "Aptomat."
+    ],
+    "a": "Aptomat."
+  },
+  {
+    "q": "Công tơ điện dùng trong hệ thống điện gia đình có cấp chính xác là cấp 2. Sai số của công tơ là",
+    "options": [
+      "0,5 %.",
+      "1 %.",
+      "1,5 %.",
+      "2 %."
+    ],
+    "a": "2 %."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, thiết bị nào không có chức năng đóng - cắt điện?",
+    "options": [
+      "Aptomat.",
+      "Cầu dao.",
+      "Công tắc.",
+      "Công tơ điện."
+    ],
+    "a": "Công tơ điện."
+  },
+  {
+    "q": "Trong gia đình, khi sử dụng nhiều thiết bị cùng lúc gây quá tải, hiện tượng nào xảy ra?",
+    "options": [
+      "Công tơ quay chậm lại.",
+      "Aptomat tự động ngắt.",
+      "Điện áp tăng đột ngột.",
+      "Dây dẫn tự tăng tiết diện."
+    ],
+    "a": "Aptomat tự động ngắt."
+  },
+  {
+    "q": "Vì sao dây dẫn có tiết diện lớn lại chịu được dòng điện lớn hơn?",
+    "options": [
+      "Do điện trở nhỏ hơn.",
+      "Do chiều dài tăng.",
+      "Do điện áp tăng.",
+      "Do vật liệu khác biệt."
+    ],
+    "a": "Do điện trở nhỏ hơn."
+  },
+  {
+    "q": "Một máy bơm nước gia đình có công suất 1320 W, điện áp 220 V, hệ số công suất cosφ = 0,8. Dây dẫn sử dụng bằng đồng với mật độ dòng điện cho phép J = 6 A/mm². Chọn dây dẫn có tiết diện là",
+    "options": [
+      "0,5 mm².",
+      "0,75 mm².",
+      "1,5 mm².",
+      "2,5 mm²."
+    ],
+    "a": "1,5 mm²."
+  },
+  {
+    "q": "Khi chọn dây dẫn cho bếp điện công suất lớn, cần ưu tiên yếu tố nào?",
+    "options": [
+      "Màu sắc dây.",
+      "Tiết diện dây dẫn.",
+      "Chiều dài dây.",
+      "Kiểu dáng dây."
+    ],
+    "a": "Tiết diện dây dẫn."
+  },
+  {
+    "q": "Ổ cắm điện có dòng định mức 10 A nghĩa là gì?",
+    "options": [
+      "Dòng điện tối đa mà ổ cắm có thể chịu đựng là 10 A.",
+      "Ổ cắm tạo ra dòng điện 10 A.",
+      "Dòng điện qua ổ cắm luôn bằng 10 A.",
+      "Điện áp tối đa của ổ cắm là 10 V."
+    ],
+    "a": "Dòng điện tối đa mà ổ cắm có thể chịu đựng là 10 A."
+  },
+  {
+    "q": "Trên một công tơ điện một pha có ghi thông số 220 V – 10(40) A. Ý nghĩa của thông số 10(40) A là",
+    "options": [
+      "dòng điện định mức của công tơ là 40 A, dòng điện quá tải cho phép là 10 A.",
+      "công tơ chỉ hoạt động khi dòng điện nằm trong khoảng từ 10 A đến 40 A.",
+      "dòng điện định mức của công tơ là 10 A, dòng điện quá tải cho phép tối đa là 40 A.",
+      "điện áp định mức của công tơ là 10 V, dòng điện định mức là 40 A."
+    ],
+    "a": "dòng điện định mức của công tơ là 10 A, dòng điện quá tải cho phép tối đa là 40 A."
+  },
+  {
+    "q": "Một gia đình lắp đặt bình nước nóng 2200 W, sử dụng điện áp 220 V, hệ số công suất cosφ = 1. Để lựa chọn dây dẫn phù hợp, người thợ điện cần xác định dòng điện chạy qua dây dẫn. Giá trị dòng điện là",
+    "options": [
+      "8 A.",
+      "10 A.",
+      "12 A.",
+      "15 A."
+    ],
+    "a": "10 A."
+  },
+  {
+    "q": "Dây dẫn bị quá tải lâu ngày có thể gây hiện tượng gì?",
+    "options": [
+      "Tăng điện áp.",
+      "Giảm công suất.",
+      "Nóng chảy cách điện.",
+      "Tăng điện năng."
+    ],
+    "a": "Nóng chảy cách điện."
+  },
+  {
+    "q": "Ổ cắm kéo dài thường được sử dụng khi",
+    "options": [
+      "cần di chuyển ổ lấy điện tới vị trí thuận lợi cho tải tiêu thụ điện.",
+      "tăng điện áp.",
+      "đo điện năng.",
+      "bảo vệ quá tải."
+    ],
+    "a": "cần di chuyển ổ lấy điện tới vị trí thuận lợi cho tải tiêu thụ điện."
+  },
+  {
+    "q": "Một máy bơm nước có công suất 880 W, điện áp 220 V, hệ số công suất cosφ = 0,8. Theo hướng dẫn trong SGK, hệ số an toàn đối với tải có động cơ là hₐₜ = 2. Chọn aptomat có dòng điện định mức là",
+    "options": [
+      "4 A.",
+      "8 A.",
+      "10 A.",
+      "16 A."
+    ],
+    "a": "10 A."
+  },
+  {
+    "q": "Gia đình sử dụng máy lạnh và bếp từ cùng lúc, aptomat tự ngắt. Nguyên nhân hợp lý nhất là",
+    "options": [
+      "điện áp quá thấp.",
+      "quá tải hệ thống.",
+      "công tơ hỏng.",
+      "dây dẫn quá dài."
+    ],
+    "a": "quá tải hệ thống."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện cho phòng học, để đảm bảo an toàn cần",
+    "options": [
+      "dùng dây nhỏ để tiết kiệm.",
+      "bỏ aptomat để đơn giản.",
+      "dùng một ổ cắm cho tất cả thiết bị.",
+      "phân chia mạch điện hợp lý."
+    ],
+    "a": "phân chia mạch điện hợp lý."
+  },
+  {
+    "q": "Một thiết bị 220 V – 2000 W cần dây dẫn phù hợp. Yếu tố quan trọng nhất là",
+    "options": [
+      "tiết diện dây dẫn.",
+      "màu dây.",
+      "chiều dài dây.",
+      "kiểu ổ cắm."
+    ],
+    "a": "tiết diện dây dẫn."
+  },
+  {
+    "q": "Một hộ gia đình lắp đặt đồng thời các thiết bị trên cùng một nhánh điện gồm: Điều hòa: 1800 W; cosφ = 0,8; Tủ lạnh: 400 W, cosφ = 0,8 ; Tivi: 200 W, cosφ = 1. Điện áp nguồn 220 V. Chọn dây đồng có mật độ dòng điện cho phép J = 5 A/mm². Chọn tiết diện dây dẫn là",
+    "options": [
+      "1,5 mm².",
+      "2,5 mm².",
+      "4,0 mm².",
+      "6,0 mm²."
+    ],
+    "a": "4,0 mm²."
+  },
+  {
+    "q": "Một gia đình lắp thêm điều hòa và bình nước nóng trên cùng một nhánh điện, từ đó thường xuyên nhảy aptomat. Giải pháp phù hợp nhất là",
+    "options": [
+      "bỏ aptomat.",
+      "tính toán lại công suất tiêu thụ, chọn lại tiết diện dây dẫn và aptomat phù hợp.",
+      "giảm số ổ cắm.",
+      "giảm điện áp hệ thống."
+    ],
+    "a": "tính toán lại công suất tiêu thụ, chọn lại tiết diện dây dẫn và aptomat phù hợp."
+  },
+  {
+    "q": "Khi thiết kế nhà thông minh, hệ thống điện cần ưu tiên yếu tố nào?",
+    "options": [
+      "Thẩm mỹ thiết bị.",
+      "An toàn và phân tải hợp lý.",
+      "Chi phí thấp nhất.",
+      "Dây ngắn nhất."
+    ],
+    "a": "An toàn và phân tải hợp lý."
+  },
+  {
+    "q": "Một căn hộ sử dụng bếp từ công suất 2400 W, điện áp 220 V, cosφ = 1. Chủ nhà yêu cầu lựa chọn aptomat phù hợp. Biết hệ số an toàn hₐₜ = 1,2. Aptomat nào sau đây phù hợp nhất?",
+    "options": [
+      "10 A.",
+      "16 A.",
+      "20 A.",
+      "32 A."
+    ],
+    "a": "16 A."
+  },
+  {
+    "q": "Để tăng độ an toàn điện trong gia đình, biện pháp tốt nhất là",
+    "options": [
+      "dùng dây nhỏ hơn.",
+      "lắp aptomat bảo vệ.",
+      "bỏ cầu dao.",
+      "dùng ổ cắm đơn giản."
+    ],
+    "a": "lắp aptomat bảo vệ."
+  },
+  {
+    "q": "Khi chọn công tắc điện cho phòng ngủ, cần quan tâm nhất đến",
+    "options": [
+      "màu sắc.",
+      "dòng điện định mức.",
+      "giá thành.",
+      "kích thước."
+    ],
+    "a": "dòng điện định mức."
+  },
+  {
+    "q": "Một hộ gia đình sử dụng chung một nhánh điện cho các thiết bị sau:",
+    "img": "exercises/007/images/C286.png",
+    "options": [
+      "Dây 2,5 mm²; aptomat 20 A.",
+      "Dây 4,0 mm²; aptomat 32 A.",
+      "Dây 6,0 mm²; aptomat 20 A.",
+      "Dây 4,0 mm²; aptomat 25 A"
+    ],
+    "a": "Dây 4,0 mm²; aptomat 32 A."
+  }
+]

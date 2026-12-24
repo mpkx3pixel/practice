@@ -1,0 +1,306 @@
+[
+  {
+    "q": "Mạng điện hạ áp trong sinh hoạt ở Việt Nam thường có điện áp định mức là",
+    "options": [
+      "110 V.",
+      "220 V.",
+      "3800 V.",
+      "35 kV."
+    ],
+    "a": "220 V."
+  },
+  {
+    "q": "Tần số điện lưới sinh hoạt tại Việt Nam là",
+    "options": [
+      "60 Hz.",
+      "25 Hz.",
+      "50 Hz.",
+      "100 Hz."
+    ],
+    "a": "50 Hz."
+  },
+  {
+    "q": "Mạng điện hạ áp sinh hoạt thuộc",
+    "options": [
+      "lưới điện truyền tải.",
+      "lưới điện cao áp.",
+      "lưới điện siêu cao áp.",
+      "lưới điện phân phối."
+    ],
+    "a": "lưới điện phân phối."
+  },
+  {
+    "q": "Trạm biến áp trong mạng điện sinh hoạt có chức năng chính là",
+    "options": [
+      "tăng điện áp lên siêu cao áp.",
+      "phát điện trực tiếp cho hộ gia đình.",
+      "hạ điện áp xuống mức sử dụng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "hạ điện áp xuống mức sử dụng."
+  },
+  {
+    "q": "Công suất tiêu thụ của tải điện trong mạng điện hạ áp dùng trong sinh hoạt của cụm dân cư từ",
+    "options": [
+      "50 kW đến 1000 kW.",
+      "50 kW đến 2500 kW.",
+      "200 kW đến 3500 kW.",
+      "200 kW đến 2500 kW."
+    ],
+    "a": "50 kW đến 2500 kW."
+  },
+  {
+    "q": "Tủ phân phối tổng có nhiệm vụ",
+    "options": [
+      "cấp điện trực tiếp cho từng thiết bị gia dụng.",
+      "nhận điện từ trạm biến áp và phân phối đi các khu vực.",
+      "tăng điện áp cho hệ thống.",
+      "phát điện cho mạng lưới."
+    ],
+    "a": "nhận điện từ trạm biến áp và phân phối đi các khu vực."
+  },
+  {
+    "q": "Thiết bị bảo vệ thường dùng trong tủ điện khu vực là",
+    "options": [
+      "động cơ điện.",
+      "máy phát điện.",
+      "MCB/MCCB.",
+      "máy biến áp."
+    ],
+    "a": "MCB/MCCB."
+  },
+  {
+    "q": "Trong sơ đồ mạng điện sinh hoạt, thiết bị nằm ngay sau lưới điện phân phối là",
+    "img": "exercises/007/images/C206.png",
+    "options": [
+      "trạm biến áp.",
+      "công tơ điện.",
+      "tủ phân phối khu vực.",
+      "thiết bị gia dụng."
+    ],
+    "a": "trạm biến áp."
+  },
+  {
+    "q": "Mạng điện hạ áp dùng trong sinh hoạt thông thường được cấp bằng một máy biến áp từ lưới điện phân phối có điện áp",
+    "options": [
+      "22 kV hoặc 33 kV.",
+      "0,4 kV hoặc 22 kV.",
+      "22 kV hoặc 35 kV.",
+      "0,4 kV hoặc 35 kV."
+    ],
+    "a": "22 kV hoặc 35 kV."
+  },
+  {
+    "q": "Hình dưới đây là thiết bị có khả năng bảo vệ quá tải và ngắn mạch trong mạng điện. Đó là thiết bị nào?",
+    "img": "exercises/007/images/C208.png",
+    "options": [
+      "Công tơ điện.",
+      "Aptomat (MCB/MCCB/ACB).",
+      "Máy phát điện.",
+      "Biến áp đo lường"
+    ],
+    "a": "Aptomat (MCB/MCCB/ACB)."
+  },
+  {
+    "q": "Mạng điện hạ áp sinh hoạt có đặc điểm chính là",
+    "options": [
+      "công suất tiêu thụ lớn, tập trung.",
+      "tải điện nhỏ và phân tán.",
+      "điện áp siêu cao.",
+      "không cần trạm biến áp."
+    ],
+    "a": "tải điện nhỏ và phân tán."
+  },
+  {
+    "q": "Vị trí số (1) trong sơ đồ mạng điện hạ áp dùng trong sinh hoạt là",
+    "img": "exercises/007/images/C210.png",
+    "options": [
+      "các hộ gia đình sử dụng điện.",
+      "trạm biến điện.",
+      "lưới điện phân phối.",
+      "tủ điện phân phối khu vực."
+    ],
+    "a": "lưới điện phân phối."
+  },
+  {
+    "q": "Từ sơ đồ mạng điện hạ áp dùng trong sinh hoạt, thì điện năng từ trạm biến áp được cấp cho hộ gia đình sẽ thông qua",
+    "img": "exercises/007/images/C211.png",
+    "options": [
+      "tủ phân phối khu vực.",
+      "máy phát điện.",
+      "pin mặt trời.",
+      "lưới truyền tải cao áp."
+    ],
+    "a": "tủ phân phối khu vực."
+  },
+  {
+    "q": "Vai trò của tủ phân phối khu vực là",
+    "options": [
+      "cấp điện trực tiếp từ nhà máy điện.",
+      "tăng điện áp hệ thống.",
+      "tạo điện năng.",
+      "phân phối điện đến từng hộ gia đình."
+    ],
+    "a": "phân phối điện đến từng hộ gia đình."
+  },
+  {
+    "q": "Trong thực tế, mạng điện sinh hoạt cần phân cấp vì",
+    "options": [
+      "để tăng điện áp.",
+      "để giảm tổn thất và dễ quản lý.",
+      "để phát điện nhiều hơn.",
+      "để loại bỏ trạm biến áp."
+    ],
+    "a": "để giảm tổn thất và dễ quản lý."
+  },
+  {
+    "q": "Tủ phân phối tổng thường được đặt ở",
+    "options": [
+      "nhà máy điện.",
+      "trạm biến áp.",
+      "hộ gia đình.",
+      "thiết bị tiêu thụ."
+    ],
+    "a": "trạm biến áp."
+  },
+  {
+    "q": "Trong thực tế, khi một khu dân cư mất điện cục bộ, khả năng cao sự cố nằm ở",
+    "options": [
+      "tủ phân phối khu vực.",
+      "nhà máy điện.",
+      "trạm truyền tải quốc gia.",
+      "lưới điện siêu cao áp."
+    ],
+    "a": "tủ phân phối khu vực."
+  },
+  {
+    "q": "Việc dùng MCB trong tủ điện giúp",
+    "options": [
+      "tăng điện áp.",
+      "lưu trữ điện.",
+      "bảo vệ quá tải, ngắn mạch.",
+      "phát điện."
+    ],
+    "a": "bảo vệ quá tải, ngắn mạch."
+  },
+  {
+    "q": "Trong hệ thống điện sinh hoạt, điện áp giữa pha và trung tính thường là",
+    "options": [
+      "110 V.",
+      "220 V.",
+      "35 kV.",
+      "500 kV."
+    ],
+    "a": "220 V."
+  },
+  {
+    "q": "Mạng điện sinh hoạt có cấu trúc phân cấp nhằm",
+    "options": [
+      "làm tăng công suất phát điện.",
+      "loại bỏ thiết bị bảo vệ.",
+      "giảm số hộ sử dụng điện.",
+      "đảm bảo an toàn và hiệu quả cung cấp điện."
+    ],
+    "a": "đảm bảo an toàn và hiệu quả cung cấp điện."
+  },
+  {
+    "q": "Trong một khu chung cư, điện bị mất toàn bộ một tầng nhưng các tầng khác vẫn hoạt động. Nguyên nhân hợp lý nhất là",
+    "options": [
+      "lưới truyền tải quốc gia sự cố.",
+      "tủ phân phối khu vực tầng đó bị lỗi.",
+      "nhà máy điện ngừng hoạt động.",
+      "trạm phát điện bị hỏng."
+    ],
+    "a": "tủ phân phối khu vực tầng đó bị lỗi."
+  },
+  {
+    "q": "Một gia đình sử dụng nhiều thiết bị công suất lớn cùng lúc gây nhảy aptomat. Biện pháp hợp lý là",
+    "options": [
+      "tăng điện áp nguồn.",
+      "thay aptomat bằng dây đồng.",
+      "phân chia tải hoặc nâng cấp thiết bị bảo vệ.",
+      "bỏ qua hệ thống bảo vệ."
+    ],
+    "a": "phân chia tải hoặc nâng cấp thiết bị bảo vệ."
+  },
+  {
+    "q": "Một kỹ sư thiết kế hệ thống điện cho khu đô thị thông minh đề xuất dùng nhiều tủ phân phối khu vực thay vì một tủ tổng duy nhất. Mục tiêu chính là",
+    "options": [
+      "tăng điện áp sử dụng.",
+      "giảm chi phí phát điện.",
+      "loại bỏ trạm biến áp.",
+      "tăng độ tin cậy và dễ cô lập sự cố."
+    ],
+    "a": "tăng độ tin cậy và dễ cô lập sự cố."
+  },
+  {
+    "q": "Khi thiết kế mạng điện cho khu dân cư nhỏ, lựa chọn hợp lý nhất là",
+    "options": [
+      "không cần tủ phân phối.",
+      "dùng trực tiếp từ trạm biến áp.",
+      "có tủ phân phối tổng và tủ khu vực.",
+      "chỉ dùng pin mặt trời."
+    ],
+    "a": "có tủ phân phối tổng và tủ khu vực."
+  },
+  {
+    "q": "Trong trường hợp quá tải, thiết bị nào sẽ tự động ngắt mạch?",
+    "options": [
+      "Aptomat.",
+      "Công tơ điện.",
+      "Máy biến áp.",
+      "Dây dẫn."
+    ],
+    "a": "Aptomat."
+  },
+  {
+    "q": "Một khu dân cư mới thường xuyên bị sụt áp khi dùng nhiều thiết bị cùng lúc. Giải pháp hợp lý là",
+    "options": [
+      "giảm số hộ dân.",
+      "tăng tiết diện dây dẫn hoặc phân tải hợp lý.",
+      "bỏ trạm biến áp.",
+      "giảm điện áp định mức."
+    ],
+    "a": "tăng tiết diện dây dẫn hoặc phân tải hợp lý."
+  },
+  {
+    "q": "Một kỹ sư đề xuất giám sát tải điện theo thời gian thực trong tủ phân phối khu vực. Lợi ích lớn nhất là",
+    "options": [
+      "tăng điện áp hệ thống.",
+      "giảm số thiết bị điện.",
+      "loại bỏ aptomat.",
+      "tối ưu vận hành và phòng ngừa quá tải."
+    ],
+    "a": "tối ưu vận hành và phòng ngừa quá tải."
+  },
+  {
+    "q": "Khi một thiết bị trong gia đình bị chập điện, thiết bị bảo vệ ngắt đầu tiên là",
+    "options": [
+      "máy biến áp.",
+      "công tơ điện.",
+      "aptomat (MCB).",
+      "dây dẫn."
+    ],
+    "a": "aptomat (MCB)."
+  },
+  {
+    "q": "Trong hệ thống điện sinh hoạt, nếu không có phân cấp tủ điện sẽ gây",
+    "options": [
+      "giảm an toàn và khó xử lý sự cố.",
+      "tăng độ ổn định.",
+      "tăng hiệu suất phát điện.",
+      "giảm điện áp tiêu thụ."
+    ],
+    "a": "giảm an toàn và khó xử lý sự cố."
+  },
+  {
+    "q": "Khi thiết kế mạng điện cho khu dân cư lớn, yếu tố quan trọng nhất là",
+    "options": [
+      "giảm số lượng hộ gia đình.",
+      "đảm bảo phân phối hợp lý và an toàn điện.",
+      "tăng điện áp lên 500 kV.",
+      "loại bỏ tủ phân phối."
+    ],
+    "a": "đảm bảo phân phối hợp lý và an toàn điện."
+  }
+]

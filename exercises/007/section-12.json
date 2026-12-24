@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Câu 31: Trong quá trình tìm hiểu về mạng điện sản xuất quy mô nhỏ, học sinh nghiên cứu cấu trúc, nguồn cung cấp điện và các loại phụ tải thường gặp trong hệ thống. Các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Mạng điện sản xuất quy mô nhỏ thường lấy điện từ lưới điện phân phối qua trạm biến áp riêng hoặc lưới hạ áp 380/220 V.",
+        "a": true
+      },
+      {
+        "t": "b) Tải trong mạng điện sản xuất quy mô nhỏ chỉ gồm thiết bị chiếu sáng.",
+        "a": false
+      },
+      {
+        "t": "c) Mạng điện này có thể cung cấp điện cho động cơ, thiết bị sản xuất và chiếu sáng.",
+        "a": true
+      },
+      {
+        "t": "d) Mạng điện sản xuất quy mô nhỏ luôn sử dụng điện áp một chiều.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 32: Trong quá trình tìm hiểu cấu trúc mạng điện sản xuất quy mô nhỏ, học sinh quan sát sơ đồ cấp điện và nghiên cứu chức năng của các thành phần trong hệ thống. Các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Trạm biến áp có nhiệm vụ hạ áp từ trung áp xuống hạ áp để cấp cho mạng điện xưởng.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện phân phối tổng chỉ có nhiệm vụ lưu trữ điện năng.",
+        "a": false
+      },
+      {
+        "t": "c) Tủ điện phân phối nhánh cấp điện cho các tủ động lực và tủ chiếu sáng của từng phân xưởng sản xuất.",
+        "a": true
+      },
+      {
+        "t": "d) Dây cáp điện chỉ dùng để truyền tín hiệu điều khiển.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 33: Một kỹ sư điện được giao nhiệm vụ nghiệm thu hệ thống cấp điện của một xưởng sản xuất mới trước khi bàn giao đưa vào sử dụng. Trong quá trình đánh giá, kỹ sư kiểm tra chức năng của các tủ điện và hệ thống cáp điện để bảo đảm việc phân phối và bảo vệ nguồn điện đúng yêu cầu thiết kế. Theo em, các phát biểu dưới đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tủ điện động lực cung cấp điện trực tiếp cho máy móc sản xuất.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện chiếu sáng có thể hoạt động độc lập với tủ động lực.",
+        "a": true
+      },
+      {
+        "t": "c) Tủ điện phân phối tổng không có chức năng bảo vệ quá tải.",
+        "a": false
+      },
+      {
+        "t": "d) Dây cáp điện là thành phần kết nối các thiết bị trong toàn hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 34: Một xưởng may quy mô nhỏ thường xuyên xảy ra tình trạng quá tải điện khi nhiều máy được vận hành đồng thời. Kỹ thuật viên tiến hành đánh giá hệ thống và đề xuất các giải pháp nhằm bảo đảm mạng điện hoạt động an toàn, ổn định. Theo em, đâu là đề xuất đúng?",
+    "items": [
+      {
+        "t": "a) Lắp thêm tủ điện phân phối nhánh để chia tải hợp lý.",
+        "a": true
+      },
+      {
+        "t": "b) Loại bỏ hoàn toàn tủ điện phân phối tổng để giảm chi phí.",
+        "a": false
+      },
+      {
+        "t": "c) Sử dụng dây cáp điện có tiết diện phù hợp để đảm bảo an toàn.",
+        "a": true
+      },
+      {
+        "t": "d) Gộp toàn bộ tải về một tủ điện động lực duy nhất để đơn giản hệ thống.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 35: Trong tiết thực hành, giáo viên cho nhóm học sinh lập phương án thiết kế mạng điện cho một xưởng sản xuất quy mô nhỏ. Trước khi hoàn thiện bản vẽ, nhóm học sinh tiến hành đánh giá vị trí lắp đặt các tủ điện và phương án phân phối điện cho từng khu vực trong xưởng. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Tủ điện phân phối tổng thường đặt gần trạm biến áp.",
+        "a": true
+      },
+      {
+        "t": "b) Tủ điện chiếu sáng chỉ dùng cho thiết bị công suất lớn.",
+        "a": false
+      },
+      {
+        "t": "c) Tủ điện động lực cần có thiết bị bảo vệ quá tải và ngắn mạch.",
+        "a": true
+      },
+      {
+        "t": "d) Mạng điện chiếu sáng và mạng điện sản xuất hoạt động độc lập.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 36: Sau khi khảo sát hiện trạng hệ thống cấp điện cho khu xưởng thực hành của nhà trường để chuẩn bị mở rộng quy mô, nhóm kỹ sư nhận thấy cần cải tạo mạng điện nhằm đáp ứng nhu cầu sử dụng điện ngày càng tăng và bảo đảm an toàn trong vận hành. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Tăng số lượng tủ điện phân phối nhánh để giảm tải từng khu vực.",
+        "a": true
+      },
+      {
+        "t": "b) Bỏ qua trạm biến áp và lấy trực tiếp điện cao áp vào xưởng.",
+        "a": false
+      },
+      {
+        "t": "c) Phân tách hệ thống chiếu sáng và hệ thống động lực.",
+        "a": true
+      },
+      {
+        "t": "d) Sử dụng dây cáp điện không có bảo vệ để tiết kiệm chi phí.",
+        "a": false
+      }
+    ]
+  }
+]

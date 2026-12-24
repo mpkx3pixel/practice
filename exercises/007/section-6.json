@@ -1,0 +1,131 @@
+[
+  {
+    "title": "Câu 13: Từ việc quan sát đồ thị biểu diễn ba dòng điện xoay chiều trong hệ thống điện ba pha, học sinh tiến hành phân tích các đặc trưng về tần số, độ lệch pha và cấu tạo nguồn phát của hệ thống. Các phát biểu dưới đây là đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Dòng điện xoay chiều ba pha gồm ba dòng điện có cùng tần số.",
+        "a": true
+      },
+      {
+        "t": "b) Ba dòng điện ba pha luôn cùng pha nhau trong mọi trường hợp.",
+        "a": false
+      },
+      {
+        "t": "c) Ba dòng điện ba pha lệch nhau một góc 120°.",
+        "a": true
+      },
+      {
+        "t": "d) Hệ ba pha được tạo ra từ một nguồn duy nhất nhưng có ba cuộn dây.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 14: Trong quá trình học bài “Mạch điện xoay chiều ba pha”, học sinh quan sát mô hình cấu tạo máy phát điện và thảo luận về vai trò của stato, roto và các cuộn dây trong quá trình tạo ra dòng điện. Dựa trên nội dung đó, hãy xác định tính đúng hoặc sai của các nhận định sau:",
+    "items": [
+      {
+        "t": "a) Stato gồm ba cuộn dây AX, BY, CZ đặt lệch nhau 120°.",
+        "a": true
+      },
+      {
+        "t": "b) Roto là phần đứng yên của máy phát.",
+        "a": false
+      },
+      {
+        "t": "c) Dòng điện ba pha được tạo ra do hiện tượng cảm ứng điện từ.",
+        "a": true
+      },
+      {
+        "t": "d) Ba cuộn dây trong stato hoàn toàn giống nhau về kích thước và số vòng dây.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 15: Quan sát nhãn thông số được gắn trên thân vỏ của động cơ điện xoay chiều ba pha, trong nhãn có kí hiệu Y/Δ - 380/220 V; 10,16/17,6 A. Động cơ sử dụng điện lưới có điện áp dây là 220 V. Đâu là câu trả lời đúng trong các gợi ý bên dưới?",
+    "img": "exercises/007/images/CNB3-15DS.png",
+    "items": [
+      {
+        "t": "a) Các pha của động cơ phải nối hình tam giác; dòng điện dây Id = 17,6 A và dòng điện pha Ip = 10,16 A.",
+        "a": true
+      },
+      {
+        "t": "b) Các pha của động cơ phải nối hình sao; dòng điện dây Id = 17,6 A và dòng điện pha Ip = 10,16 A.",
+        "a": false
+      },
+      {
+        "t": "c) Với ký hiệu Y/Δ - 380/220 V, các pha (cuộn dây) của động cơ chỉ được nối hình sao khi điện áp lưới có điện áp dây là 380 V.",
+        "a": true
+      },
+      {
+        "t": "d) Ký hiệu 10,16/17,6 A dùng để chỉ giá trị dòng pha và dòng điện dây tương ứng của động cơ khi các pha của động cơ nối hình sao.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 16: Một nguồn điện xoay chiều ba pha, bốn dây có điện áp dây/pha là 380/220 V; 2,2 kW – 380 V. Để các thiết bị hoạt động bình thường và hệ thống làm việc ở chế độ ba pha đối xứng, hãy xác định các phát biểu sau là đúng hay sai.",
+    "items": [
+      {
+        "t": "a) Sáu bóng đèn nên được chia đều thành ba nhóm, mỗi nhóm gồm hai bóng mắc song song giữa một dây pha và dây trung tính để mỗi bóng làm việc đúng với điện áp định mức 220 V.",
+        "a": true
+      },
+      {
+        "t": "b) Máy bơm nước ba pha phải được nối vào ba dây pha của nguồn điện 380 V, không cần nối với dây trung tính.",
+        "a": true
+      },
+      {
+        "t": "c) Dòng điện chạy qua mỗi pha của nhóm bóng đèn có giá trị khoảng 0,55 A.",
+        "a": true
+      },
+      {
+        "t": "d) Để máy bơm hoạt động đúng điện áp định mức 380 V, cần mắc mỗi pha của động cơ giữa một dây pha và dây trung tính.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 17: Một mạch điện ba pha có sơ đồ như hình dưới đây. Mạch gồm: nguồn điện ba pha bốn dây; điện áp dây Ud = 380 ; tải là một lò điện trở ba pha, điện trở mỗi pha R=19 Ω. Dưới đây là một số nhận định về mạch điện.",
+    "img": "exercises/007/images/CNB3-17DS.png",
+    "items": [
+      {
+        "t": "a) Tải được nối hình sao có dây trung tính.",
+        "a": true
+      },
+      {
+        "t": "b) Điện áp pha được xác định bằng công thức: Up = Ud / √3.",
+        "a": true
+      },
+      {
+        "t": "c) Khi lò điện trở hoạt động, dòng điện pha là 20 A.",
+        "a": false
+      },
+      {
+        "t": "d) Khi tải làm việc với cách nối hình tam giác, dòng điện dây là 40 A.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 18: Một phân xưởng sản xuất quy mô nhỏ được cấp điện từ nguồn ba pha bốn dây đối xứng có điện áp dây/pha là 380/220 V. Phân xưởng có một tải điện ba pha đối xứng là lò sấy có điện áp pha định mức 220 V và điện trở mỗi pha R = 80 Ω, được mắc như sơ đồ hình dưới đây. Sau đây là một số nhận định về mạch điện.",
+    "img": "exercises/007/images/CNB3-18DS.png",
+    "items": [
+      {
+        "t": "a) Tải được nối hình sao.",
+        "a": true
+      },
+      {
+        "t": "b) Quan hệ giữa dòng điện dây và dòng điện pha là Id = √3 Ip.",
+        "a": false
+      },
+      {
+        "t": "c) Khi lò sấy hoạt động, dòng điện pha là 2,75 A.",
+        "a": true
+      },
+      {
+        "t": "d) Khi tải nối hình tam giác, mạch điện vẫn hoạt động bình thường.",
+        "a": false
+      }
+    ]
+  }
+]

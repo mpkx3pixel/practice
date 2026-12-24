@@ -1,0 +1,130 @@
+[
+  {
+    "title": "Câu 55: Hình dưới đây là sơ đồ mạch điện phòng khách của một gia đình.",
+    "img": "exercises/007/images/C55.png",
+    "items": [
+      {
+        "t": "a) Đây là sơ đồ lắp đặt của mạch điện.",
+        "a": false
+      },
+      {
+        "t": "b) Aptomat Ap1 được dùng để đóng cắt và bảo vệ cho toàn mạch điện.",
+        "a": true
+      },
+      {
+        "t": "c) Khi máy máy lạnh hoạt động đồng thời với tivi và đèn, tổng công suất tiêu thụ của mạch là 1860 W.",
+        "a": false
+      },
+      {
+        "t": "d) Chọn dây dẫn cho mạch nhánh máy lạnh có tiết diện phù hợp là 2,0 mm².",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 56: Trong giờ thực hành môn Công nghệ, học sinh tìm hiểu mạch điện có sơ đồ như hình dưới đây.",
+    "img": "exercises/007/images/C56.png",
+    "items": [
+      {
+        "t": "a) Đây là sơ đồ lắp đặt mạch điện.",
+        "a": false
+      },
+      {
+        "t": "b) CT3 là công tắc bật, tắt đèn D2.",
+        "a": true
+      },
+      {
+        "t": "c) Khi đèn D1 sáng, dòng điện qua đèn là 0,09 A.",
+        "a": false
+      },
+      {
+        "t": "d) Chọn aptomat Ap có dòng điện định mức phù hợp là 6 A.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 57: Trong quá trình lắp đặt mạng điện trong nhà, thợ điện phát hiện công tắc được đấu nhầm dây pha và dây trung tính nhưng mạch điện vẫn hoạt động khi đóng điện thử. Hệ thống cần được kiểm tra lại để bảo đảm đúng yêu cầu kỹ thuật và an toàn. Theo em, nhận định nào đúng?",
+    "items": [
+      {
+        "t": "a) đấu sai dây có thể gây nguy cơ mất an toàn điện.",
+        "a": true
+      },
+      {
+        "t": "b) sơ đồ lắp đặt không cần tuân thủ sơ đồ nguyên lí nếu mạch vẫn chạy.",
+        "a": false
+      },
+      {
+        "t": "c) việc đấu nhầm có thể gây nguy hiểm khi sửa chữa hoặc chạm vào thiết bị.",
+        "a": true
+      },
+      {
+        "t": "d) công tắc vẫn hoạt động nên không cần kiểm tra lại hệ thống.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 58: Khi học sinh thực hành thiết kế mạch điện điều khiển đèn ngoài sân, nhóm sử dụng sơ đồ nguyên lí nhưng chưa xác định đúng vị trí thiết bị trong không gian thực tế. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Sơ đồ nguyên lí không phụ thuộc vị trí lắp đặt thực tế của thiết bị.",
+        "a": true
+      },
+      {
+        "t": "b) Sơ đồ lắp đặt thể hiện vị trí thực tế các thiết bị trong không gian.",
+        "a": true
+      },
+      {
+        "t": "c) Khi chuyển từ sơ đồ nguyên lí sang sơ đồ lắp đặt cần giữ nguyên logic mạch điện.",
+        "a": true
+      },
+      {
+        "t": "d) Sơ đồ lắp đặt có thể thay đổi nguyên lí hoạt động để phù hợp không gian.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 59: Bạn được giao kiểm tra một mạch điện điều khiển đèn cầu thang sử dụng hai công tắc ba cực. Mạch điện không hoạt động đúng như thiết kế nên cần xác định nguyên nhân từ việc đấu nối các công tắc. Bạn hãy xác định lại các phát biểu đúng dưới đây trước khi tiến hành kiểm tra mạch điện.",
+    "items": [
+      {
+        "t": "a) Đấu sai công tắc có thể làm mạch không hoạt động.",
+        "a": true
+      },
+      {
+        "t": "b) Công tắc ba cực có 3 tiếp điểm và 1 cần gạt chuyển mạch.",
+        "a": true
+      },
+      {
+        "t": "c) Việc đấu sai vẫn đảm bảo an toàn nhưng không ảnh hưởng đến hoạt động mạch.",
+        "a": false
+      },
+      {
+        "t": "d) Khi đấu đúng, hai công tắc có thể điều khiển bật/tắt đèn từ hai vị trí khác nhau.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 60: Với vai trò là kỹ sư thiết kế cho hệ thống chiếu sáng cho một khu biệt thự thông minh với điều kiện của chủ đầu tư yêu cầu có thể điều khiển cùng một đèn từ nhiều vị trí khác nhau để thuận tiện trong quá trình sử dụng. Bạn hãy xác định kỹ lại các kiến thức đúng dưới trước khi bắt tay thiết kế.",
+    "items": [
+      {
+        "t": "a) Có thể mở rộng điều khiển nhiều vị trí bằng cách bổ sung công tắc trung gian.",
+        "a": true
+      },
+      {
+        "t": "b) Công tắc ba cực chỉ dùng được tối đa hai vị trí điều khiển.",
+        "a": true
+      },
+      {
+        "t": "c) Khi thiết kế phải đảm bảo nguyên lí hoạt động thống nhất toàn mạch.",
+        "a": true
+      },
+      {
+        "t": "d) Việc thêm vị trí điều khiển không ảnh hưởng đến cấu trúc mạch điện",
+        "a": false
+      }
+    ]
+  }
+]

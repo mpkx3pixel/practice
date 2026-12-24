@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Câu 7: Trong buổi học định hướng nghề nghiệp, học sinh được tìm hiểu về cơ cấu các nhóm nghề trong lĩnh vực kĩ thuật điện, bao gồm thiết kế hệ thống điện, sản xuất thiết bị điện và lắp đặt – vận hành hệ thống điện. Theo em các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Thiết kế điện là một trong các nhóm nghề thuộc lĩnh vực kĩ thuật điện.",
+        "a": true
+      },
+      {
+        "t": "b) Sản xuất thiết bị điện thuộc lĩnh vực công nghiệp chế tạo.",
+        "a": true
+      },
+      {
+        "t": "c) Có trình độ trung cấp hoặc cao đẳng nghề kĩ thuật điện đối với ngành sản xuất, chế tạo thiết bị điện với vị trí kĩ thuật viên",
+        "a": false
+      },
+      {
+        "t": "d) Lắp đặt điện là công việc không liên quan đến hệ thống điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 8: Trong quá trình tìm hiểu về nghề thiết kế điện, học sinh được giới thiệu về yêu cầu kiến thức, kỹ năng và công cụ hỗ trợ của công việc trong lĩnh vực này. Theo em các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Người làm nghề thiết kế điện cần có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện.",
+        "a": true
+      },
+      {
+        "t": "b) Công việc thiết kế điện chỉ cần kinh nghiệm thực tế, không cần kiến thức chuyên môn.",
+        "a": false
+      },
+      {
+        "t": "c) Thiết kế điện có thể sử dụng phần mềm hỗ trợ mô phỏng và thiết kế.",
+        "a": true
+      },
+      {
+        "t": "d) Thiết kế điện không liên quan đến an toàn hệ thống điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 9: Trong quá trình tìm hiểu về công việc lắp đặt điện, học sinh được giới thiệu về đặc điểm môi trường làm việc, yêu cầu kỹ thuật và quy trình thực hiện công việc trong thực tế. Theo em các giới thiệu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Lắp đặt điện chỉ thực hiện trong phòng thí nghiệm.",
+        "a": false
+      },
+      {
+        "t": "b) Người làm nghề lắp đặt điện phải có kĩ năng đọc hiểu sơ đồ thiết kế điện, các quy chuẩn kĩ thuật và an toàn.",
+        "a": true
+      },
+      {
+        "t": "c) Người là nghề lắp đặt điện chỉ làm việc trong công ti điện lực.",
+        "a": false
+      },
+      {
+        "t": "d) Lắp đặt điện không cần tuân thủ các quy trình an toàn điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 10: Trong quá trình tìm hiểu về công việc lắp đặt điện, học sinh thảo luận và đưa ra ý kiến. Theo em các ý kiến sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Lắp đặt điện là việc thi công, lắp đặt, kết nối đường dây điện và thiết bị điện cho các hệ thống điện, công trình điện theo hồ sơ thiết kế và quy chuẩn an toàn.",
+        "a": true
+      },
+      {
+        "t": "b) Người làm nghề lắp đặt điện ở vị trí thợ điện yêu cầu phải có trình độ đại học ngành kĩ thuật điện.",
+        "a": false
+      },
+      {
+        "t": "c) Kĩ sư thi công điện có nhiệm vụ chỉ huy và giám sát thi công lắp đặt điện.",
+        "a": true
+      },
+      {
+        "t": "d) Người làm nghề lắp đặt điện cần có kĩ năng đọc hiểu sơ đồ thiết kế điện và sử dụng các công cụ, thiết bị đo lường, kiểm tra mạch điện.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 11: Trong quá trình tìm hiểu về công việc vận hành và Bảo dưỡng, sửa chữa điện, học sinh thảo luận và đưa ra ý kiền. Theo em các ý kiến sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Vận hành thiết bị điện là các hoạt động nhằm duy trì chế độ làm việc bình thường của hệ thống điện đáp ứng yêu cầu chất lượng, độ tin cậy và kinh tế.",
+        "a": true
+      },
+      {
+        "t": "b) Bảo dưỡng điện là hoạt động thực hiện đột xuất khi có sự cố nghiêm trọng xảy ra nhằm khôi phục lại trạng thái ban đầu của hệ thống.",
+        "a": false
+      },
+      {
+        "t": "c) Sửa chữa điện là hoạt động thực hiện khi có sự cố nhằm phục hồi hệ thống điện, thiết bị điện trở lại trạng thái hoạt động bình thường.",
+        "a": true
+      },
+      {
+        "t": "d) Người làm nghề bảo dưỡng và sửa chữa điện cần có kĩ năng sử dụng thành thạo các thiết bị đo, thiết bị chẩn đoán lỗi trên hệ thống điện và thiết bị điện.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 12: Trong quá trình tìm hiểu về nhu cầu nhân lực cho hệ thống điện đô thị thông minh, học sinh được giới thiệu các yêu cầu đối với từng vị trí nghề nghiệp trong lĩnh vực kĩ thuật điện. Các nhận định sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Kỹ sư thiết kế điện cần kiến thức về hệ thống điện và điều khiển tự động.",
+        "a": true
+      },
+      {
+        "t": "b) Kĩ thuật viên thiết kế điện thực hiện các nhiệm vụ kĩ thuật hỗ trợ nghiên cứu và phát triển các thiết bị điện, thiết kế hệ thống điện và mạch điện có độ phức tạp thấp.",
+        "a": true
+      },
+      {
+        "t": "c) Người vận hành hệ thống không cần kỹ năng giám sát thời gian thực.",
+        "a": false
+      },
+      {
+        "t": "d) Vận hành hệ thống điện thông minh yêu cầu theo dõi và xử lý dữ liệu liên tục.",
+        "a": true
+      }
+    ]
+  }
+]

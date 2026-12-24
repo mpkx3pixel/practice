@@ -1,0 +1,282 @@
+[
+  {
+    "q": "Nghề nghiệp trong lĩnh vực kĩ thuật điện gắn với các công việc chủ yếu là",
+    "options": [
+      "thiết kế điện; kinh doanh điện năng; lắp đặt điện; kiểm toán năng lượng.",
+      "thiết kế điện; lập trình phần mềm; lắp đặt điện; kinh doanh thiết bị điện.",
+      "thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện.",
+      "sản xuất, chế tạo thiết bị điện; lắp đặt điện; tiếp thị sản phẩm điện; kế toán điện lực."
+    ],
+    "a": "thiết kế điện; sản xuất, chế tạo thiết bị điện; lắp đặt điện; vận hành điện; bảo dưỡng, sửa chữa điện."
+  },
+  {
+    "q": "Người làm nghề thiết kế điện ở vị trí kĩ sư phải có trình độ",
+    "options": [
+      "sơ cấp nghề điện.",
+      "trung cấp nghề kĩ thuật điện.",
+      "đại học ngành kĩ thuật điện.",
+      "cao đẳng nghề kĩ thuật điện."
+    ],
+    "a": "đại học ngành kĩ thuật điện."
+  },
+  {
+    "q": "Công việc sản xuất thiết bị điện chủ yếu diễn ra ở",
+    "options": [
+      "văn phòng hành chính.",
+      "nhà máy, xưởng sản xuất, chế tạo thiết bị điện.",
+      "trường học.",
+      "khu dân cư."
+    ],
+    "a": "nhà máy, xưởng sản xuất, chế tạo thiết bị điện."
+  },
+  {
+    "q": "Lắp đặt điện là công việc",
+    "options": [
+      "thiết kế mạch điện trên giấy.",
+      "thi công, lắp đặt, đấu nối hệ thống điện.",
+      "quản lí tài chính điện lực.",
+      "Sản xuất thiết bị điện."
+    ],
+    "a": "thi công, lắp đặt, đấu nối hệ thống điện."
+  },
+  {
+    "q": "Vận hành điện nhằm",
+    "options": [
+      "tạo ra thiết bị điện mới.",
+      "duy trì hệ thống điện hoạt động ổn định.",
+      "thiết kế nhà máy điện.",
+      "chế tạo máy móc cơ khí."
+    ],
+    "a": "duy trì hệ thống điện hoạt động ổn định."
+  },
+  {
+    "q": "Bảo dưỡng và sửa chữa điện là công việc nhằm",
+    "options": [
+      "tạo ra điện năng.",
+      "duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện.",
+      "duy trì hệ thống điện và thiết bị điện hoạt động bình thường.",
+      "khắc phục sự cố hệ thống điện, thiết bị điện."
+    ],
+    "a": "duy trì hệ thống điện, thiết bị điện hoạt động bình thường và khắc phục sự cố hệ thống điện, thiết bị điện."
+  },
+  {
+    "q": "Một nghề thuộc lĩnh vực kĩ thuật điện là",
+    "options": [
+      "thợ điện.",
+      "nhà văn.",
+      "kế toán.",
+      "luật sư."
+    ],
+    "a": "thợ điện."
+  },
+  {
+    "q": "Việc lập bản vẽ và tính toán sơ bộ thiết bị cho hệ thống điện gia đình thuộc ngành nghề nào dưới đây?",
+    "options": [
+      "Thiết kế điện.",
+      "Vận hành điện.",
+      "Sản xuất, chế tạo thiết bị điện.",
+      "Bảo dưỡng, sửa chữa điện."
+    ],
+    "a": "Thiết kế điện."
+  },
+  {
+    "q": "Công việc vận hành điện thường diễn ra ở",
+    "options": [
+      "phòng điều hành và quản lí điện.",
+      "xưởng may.",
+      "phòng học.",
+      "cửa hàng bán lẻ."
+    ],
+    "a": "phòng điều hành và quản lí điện."
+  },
+  {
+    "q": "Mục tiêu chính của ngành kĩ thuật điện là",
+    "options": [
+      "tạo ra điện năng và thiết bị điện phục vụ sản xuất và đời sống.",
+      "nghiên cứu văn học.",
+      "thiết kế thời trang.",
+      "sản xuất nông nghiệp."
+    ],
+    "a": "tạo ra điện năng và thiết bị điện phục vụ sản xuất và đời sống."
+  },
+  {
+    "q": "Nghề thiết kế điện yêu cầu người lao động",
+    "options": [
+      "không cần kiến thức chuyên môn.",
+      "chỉ cần kinh nghiệm thực tế.",
+      "có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện.",
+      "chỉ cần kỹ năng giao tiếp."
+    ],
+    "a": "có kiến thức chuyên môn về kĩ thuật điện, hệ thống điện và thiết bị điện."
+  },
+  {
+    "q": "Trong sản xuất thiết bị điện, vai trò của thợ điện là người",
+    "options": [
+      "quản lí chiến lược.",
+      "thiết kế hệ thống điện.",
+      "trực tiếp vận hành dây chuyền sản xuất.",
+      "nghiên cứu khoa học cơ bản."
+    ],
+    "a": "trực tiếp vận hành dây chuyền sản xuất."
+  },
+  {
+    "q": "Lắp đặt điện đòi hỏi người thực hiện phải",
+    "options": [
+      "hiểu bản vẽ, kĩ năng lắp đặt và quy chuẩn kỹ thuật.",
+      "có kĩ năng đọc hiểu sơ đồ thiết kế điện, kĩ năng lắp đặt điện, các quy chuẩn kỹ thuật và an toàn điện..",
+      "không cần đào tạo.",
+      "làm việc theo cảm tính."
+    ],
+    "a": "có kĩ năng đọc hiểu sơ đồ thiết kế điện, kĩ năng lắp đặt điện, các quy chuẩn kỹ thuật và an toàn điện.."
+  },
+  {
+    "q": "Nhóm công việc vận hành điện gồm các vị trí việc làm nào sau đậy?",
+    "options": [
+      "Kĩ sư và kĩ thuật viên.",
+      "Kĩ sư, kĩ thuật viên và thợ điện.",
+      "Kĩ thuật viên và thợ điện.",
+      "Kĩ sư và thợ điện."
+    ],
+    "a": "Kĩ sư và kĩ thuật viên."
+  },
+  {
+    "q": "Điểm khác nhau cơ bản giữa bảo dưỡng và sửa chữa điện là",
+    "options": [
+      "bảo dưỡng được thực hiện khi có sự cố, còn sửa chữa được thực hiện thường kì.",
+      "bảo dưỡng chỉ do kĩ sư thực hiện, còn sửa chữa chỉ do thợ điện thực hiện.",
+      "bảo dưỡng được thực hiện thường kì để tránh hỏng hóc, còn sửa chữa được thực hiện khi có sự cố để phục hồi trạng thái hoạt động bình thường.",
+      "bảo dưỡng chỉ áp dụng cho thiết bị điện, còn sửa chữa chỉ áp dụng cho hệ thống điện."
+    ],
+    "a": "bảo dưỡng được thực hiện thường kì để tránh hỏng hóc, còn sửa chữa được thực hiện khi có sự cố để phục hồi trạng thái hoạt động bình thường."
+  },
+  {
+    "q": "Có trình độ trung cấp hoặc cao đẳng nghề kĩ thuật điện đối với ngành sản xuất, chế tạo thiết bị điện với vị trí",
+    "options": [
+      "kĩ thuật viên.",
+      "thợ điện.",
+      "kĩ sư điện.",
+      "kĩ thuật viên, thợ điện."
+    ],
+    "a": "thợ điện."
+  },
+  {
+    "q": "Người làm nghề thiết kế điện thường làm việc tại",
+    "options": [
+      "phòng kĩ thuật của các công ty cung cấp dịch vụ tư vấn, thiết kế điện.",
+      "hiện trường thi công, lắp đặt đường dây điện.",
+      "xưởng sản xuất mô tơ, máy phát điện.",
+      "dây chuyền lắp ráp, hàn linh kiện đèn LED."
+    ],
+    "a": "phòng kĩ thuật của các công ty cung cấp dịch vụ tư vấn, thiết kế điện."
+  },
+  {
+    "q": "Trong nhóm công việc sản xuất, chế tạo thiết bị điện, vị trí việc làm chịu trách nhiệm kiểm soát chất lượng sản phẩm là",
+    "options": [
+      "kĩ sư quản lí chất lượng.",
+      "kĩ sư sản xuất.",
+      "thợ sản xuất, chế tạo.",
+      "kĩ thuật viên lắp đặt điện. VẬN DỤNG"
+    ],
+    "a": "kĩ sư quản lí chất lượng."
+  },
+  {
+    "q": "Một kỹ sư thiết kế hệ thống điện cho nhà máy, xí nghiệp cần ưu tiên",
+    "options": [
+      "thẩm mỹ công trình.",
+      "chi phí thấp nhất mà không cần an toàn.",
+      "an toàn và hiệu quả vận hành.",
+      "an toàn."
+    ],
+    "a": "an toàn và hiệu quả vận hành."
+  },
+  {
+    "q": "Trong thực tế, việc lắp đặt điện sai kỹ thuật có thể gây",
+    "options": [
+      "tăng hiệu quả sản xuất.",
+      "tiết kiệm điện năng.",
+      "nguy cơ chập cháy điện.",
+      "giảm chi phí bảo trì."
+    ],
+    "a": "nguy cơ chập cháy điện."
+  },
+  {
+    "q": "Một nhà máy muốn tăng năng suất và chất lượng sản phẩm nên",
+    "options": [
+      "giảm tự động hóa.",
+      "sử dụng thiết bị điện hiện đại, và tự động hóa.",
+      "dùng hoàn toàn thủ công.",
+      "Sản xuất tự động hóa."
+    ],
+    "a": "sử dụng thiết bị điện hiện đại, và tự động hóa."
+  },
+  {
+    "q": "Trong hệ thống điện thông minh, dữ liệu được dùng để",
+    "options": [
+      "điều khiển và tối ưu vận hành.",
+      "trang trí giao diện.",
+      "in tài liệu.",
+      "thay thế con người hoàn toàn."
+    ],
+    "a": "điều khiển và tối ưu vận hành."
+  },
+  {
+    "q": "Một khu công nghiệp muốn giảm sự cố điện, giải pháp phù hợp nhất là",
+    "options": [
+      "bỏ hệ thống giám sát.",
+      "tăng số lượng công nhân thủ công.",
+      "áp dụng hệ thống giám sát và bảo trì thông minh.",
+      "giảm kiểm tra thiết bị."
+    ],
+    "a": "áp dụng hệ thống giám sát và bảo trì thông minh."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện cho đô thị thông minh, yếu tố quan trọng nhất là",
+    "options": [
+      "màu sắc thiết bị.",
+      "độ an toàn và khả năng mở rộng hệ thống.",
+      "giá trị thẩm mỹ.",
+      "số lượng dây điện."
+    ],
+    "a": "độ an toàn và khả năng mở rộng hệ thống."
+  },
+  {
+    "q": "Trong sản xuất thiết bị điện, tự động hóa giúp",
+    "options": [
+      "tăng chất lượng sản phẩm.",
+      "tăng sai sót.",
+      "tăng số lượng sản phẩm, hạ giá thành.",
+      "tăng số lượng, chất lượng sản phẩm, hạ giá thành."
+    ],
+    "a": "tăng số lượng, chất lượng sản phẩm, hạ giá thành."
+  },
+  {
+    "q": "Bạn An đã hoàn thành khoá đào tạo trình độ sơ cấp nghề điện. Theo vị trí việc làm phù hợp với trình độ của An là",
+    "options": [
+      "thợ điện lắp đặt điện hoặc bảo dưỡng, sửa chữa điện.",
+      "kĩ sư thi công điện.",
+      "kĩ thuật viên vận hành hệ thống điện.",
+      "kĩ sư thiết kế điện."
+    ],
+    "a": "thợ điện lắp đặt điện hoặc bảo dưỡng, sửa chữa điện."
+  },
+  {
+    "q": "Định kì 6 tháng, kĩ thuật viên của một toà nhà kiểm tra, vệ sinh và siết lại các đầu nối trong tủ điện dù hệ thống vẫn đang hoạt động bình thường. Hoạt động này thuộc công việc",
+    "options": [
+      "sửa chữa điện, nhằm phục hồi hệ thống điện sau khi có sự cố.",
+      "bảo dưỡng điện, nhằm duy trì hệ thống điện hoạt động bình thường, tránh hỏng hóc.",
+      "lắp đặt điện, nhằm kết nối đường dây và thiết bị điện theo hồ sơ thiết kế.",
+      "thiết kế điện, nhằm lựa chọn vật liệu, thiết bị điện cho hệ thống điện."
+    ],
+    "a": "bảo dưỡng điện, nhằm duy trì hệ thống điện hoạt động bình thường, tránh hỏng hóc."
+  },
+  {
+    "q": "Xu hướng phát triển nghề điện hiện nay là",
+    "options": [
+      "giảm ứng dụng công nghệ.",
+      "quay lại thủ công.",
+      "tăng tự động hóa và số hóa.",
+      "giảm an toàn lao động."
+    ],
+    "a": "tăng tự động hóa và số hóa."
+  }
+]

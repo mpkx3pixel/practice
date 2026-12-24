@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Câu 49: Một gia đình lắp đặt bình nước nóng có công suất 2200 W, điện áp 220 V, hệ số công suất cosφ = 1. Người thợ điện cần tính toán dòng điện chạy qua dây dẫn để lựa chọn dây dẫn và aptomat phù hợp với hệ thống điện trong gia đình. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "img:exercises/007/images/Q1a.png",
+        "a": true
+      },
+      {
+        "t": "b) Với tải không có động cơ như bình nước nóng, có thể lấy cosφ = 1 khi tính dòng điện.",
+        "a": true
+      },
+      {
+        "t": "img:exercises/007/images/Q1c.png",
+        "a": false
+      },
+      {
+        "t": "d) Khi lựa chọn aptomat cho bình nước nóng, dòng điện định mức của aptomat nên lớn hơn dòng điện tính toán.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 50: Trong quá trình bảo trì hệ thống điện của một ngôi nhà, kỹ sư điện kiểm tra tình trạng hoạt động của các thiết bị đóng cắt và bảo vệ nhằm bảo đảm hệ thống có khả năng cô lập sự cố, bảo vệ đường dây và thiết bị khi xảy ra quá tải hoặc ngắn mạch. Kỹ sư đưa ra các phân tích cho chủ nhà, theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Cầu dao có chức năng tự động ngắt khi có sự cố quá tải.",
+        "a": false
+      },
+      {
+        "t": "b) Aptomat vừa có chức năng đóng cắt vừa có chức năng bảo vệ mạch điện.",
+        "a": true
+      },
+      {
+        "t": "c) Cầu dao thường dùng để đóng cắt thủ công nguồn điện.",
+        "a": true
+      },
+      {
+        "t": "d) Aptomat không có khả năng bảo vệ ngắn mạch.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 51: Trong quá trình thiết kế hệ thống điện cho một căn hộ mới, kỹ sư điện tính toán phụ tải và lựa chọn dây dẫn phù hợp nhằm bảo đảm hệ thống vận hành an toàn và đáp ứng nhu cầu sử dụng. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Dây dẫn điện có nhiệm vụ truyền tải điện năng từ nguồn đến các thiết bị tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "b) Tiết diện dây dẫn không ảnh hưởng đến khả năng tải dòng điện.",
+        "a": false
+      },
+      {
+        "t": "c) Dây dẫn có tiết diện lớn thì khả năng chịu dòng điện càng cao.",
+        "a": true
+      },
+      {
+        "t": "d) Trong thực tế, chọn dây dẫn phải phù hợp với công suất tải của thiết bị.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 52: Một mạch điện trong gia đình cấp điện cho máy lạnh có công suất 2640 W, điện áp 220V, hệ số công suất cosφ = 0,8. Dây dẫn bằng đồng có mật độ dòng điện cho phép J = 6 A/mm². Khi lựa chọn dây dẫn và aptomat cho mạch điện này, theo em các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Dòng điện tính toán của mạch điện xấp xỉ 15 A.",
+        "a": true
+      },
+      {
+        "t": "b) Tiết diện dây dẫn tính toán gần đúng là 2,5 mm².",
+        "a": true
+      },
+      {
+        "t": "c) Nếu chọn hệ số an toàn hₐₜ = 2, aptomat có dòng điện định mức 30 A là phù hợp.",
+        "a": true
+      },
+      {
+        "t": "d) Aptomat 20 A vẫn đáp ứng yêu cầu bảo vệ cho mạch điện này",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 53: Một khu nhà thông minh được trang bị nhiều thiết bị IoT và hệ thống chiếu sáng tự động. Khi thiết kế hệ thống điện, kỹ sư cần tính toán phụ tải và lựa chọn dây dẫn, thiết bị bảo vệ phù hợp để bảo đảm vận hành an toàn. Theo em, các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Khi số lượng thiết bị tăng, cần tính toán lại công suất tổng của hệ thống điện.",
+        "a": true
+      },
+      {
+        "t": "b) Không cần quan tâm đến aptomat nếu sử dụng thiết bị hiện đại.",
+        "a": false
+      },
+      {
+        "t": "c) Việc chia tải theo các nhánh điện giúp hệ thống vận hành ổn định hơn.",
+        "a": true
+      },
+      {
+        "t": "d) Trong thiết kế, dây dẫn luôn có thể dùng chung một tiết diện cho mọi nhánh.",
+        "a": false
+      }
+    ]
+  },
+  {
+    "title": "Câu 54: Một nhánh điện trong hộ gia đình cấp điện đồng thời cho các thiết bị, gồm: Bếp từ: 2200 W, cosφ = 1; Bình nước nóng: 2000 W, cosφ = 1. Nguồn điện 220 V, dây dẫn bằng đồng có J = 5 A/mm². Khi tính toán lựa chọn dây dẫn và aptomat, theo em các phát biểu sau đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Tổng công suất của nhánh điện là 4200 W.",
+        "a": true
+      },
+      {
+        "t": "b) Dòng điện tính toán của nhánh điện xấp xỉ 19 A.",
+        "a": true
+      },
+      {
+        "t": "c) Tiết diện dây dẫn tính toán gần đúng là 3,8 mm².",
+        "a": true
+      },
+      {
+        "t": "d) Nếu chọn aptomat 16 A thì vẫn bảo đảm vận hành an toàn.",
+        "a": false
+      }
+    ]
+  }
+]

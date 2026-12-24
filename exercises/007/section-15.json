@@ -1,0 +1,286 @@
+[
+  {
+    "q": "Hệ thống điện trong gia đình thuộc loại mạng điện nào?",
+    "options": [
+      "Cao áp.",
+      "Siêu cao áp.",
+      "Trung áp.",
+      "Hạ áp."
+    ],
+    "a": "Hạ áp."
+  },
+  {
+    "q": "Thiết bị dùng để đo điện năng tiêu thụ trong gia đình là",
+    "options": [
+      "aptomat.",
+      "công tơ điện.",
+      "tụ điện.",
+      "biến áp."
+    ],
+    "a": "công tơ điện."
+  },
+  {
+    "q": "Aptomat trong hệ thống điện có chức năng chính là",
+    "options": [
+      "đo điện năng.",
+      "phát điện.",
+      "bảo vệ mạch điện.",
+      "tăng điện áp."
+    ],
+    "a": "bảo vệ mạch điện."
+  },
+  {
+    "q": "Thành phần nào không thuộc hệ thống điện gia đình?",
+    "options": [
+      "tủ điện.",
+      "công tơ điện.",
+      "máy biến áp điện lực.",
+      "dây dẫn điện."
+    ],
+    "a": "máy biến áp điện lực."
+  },
+  {
+    "q": "Tủ điện tổng trong gia đình có nhiệm vụ chính là",
+    "options": [
+      "phân phối điện cho các tủ điện nhánh.",
+      "phát điện cho hộ gia đình.",
+      "tạo điện áp cao.",
+      "lưu trữ điện năng."
+    ],
+    "a": "phân phối điện cho các tủ điện nhánh."
+  },
+  {
+    "q": "Trong sơ đồ hệ thống điện, vai trò của dây dẫn điện dùng để",
+    "options": [
+      "truyền tải điện năng từ nguồn đến tải tiêu thụ.",
+      "tăng công suất.",
+      "đo dòng điện.",
+      "điều khiển điện áp."
+    ],
+    "a": "truyền tải điện năng từ nguồn đến tải tiêu thụ."
+  },
+  {
+    "q": "Thông số dòng điện được ghi trên một công tơ điện là 5 (20) A có nghĩa là gì?",
+    "options": [
+      "Dòng điện định mức của công tơ là 5 A, dòng điện cho phép quá tải tối đa của công tơ là 20 A.",
+      "Điện áp định mức của công tơ điện là 5 A, điện áp cho phép quá tải tối đa của công tơ là 20 A.",
+      "Dòng điện định mức của công tơ là 20 A, dòng điện tối thiểu của công tơ là 5 A.",
+      "Điện áp định mức của công tơ điện là 20 A, dòng điện cho phép quá tải tối đa của công tơ là 5 A. điện áp tối thiểu của công tơ là 5 A."
+    ],
+    "a": "Dòng điện định mức của công tơ là 5 A, dòng điện cho phép quá tải tối đa của công tơ là 20 A."
+  },
+  {
+    "q": "Aptomat còn được gọi là",
+    "options": [
+      "cầu dao tự động.",
+      "biến trở.",
+      "máy phát.",
+      "điện trở."
+    ],
+    "a": "cầu dao tự động."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, điện áp có giá trị là",
+    "options": [
+      "110 V.",
+      "220 V.",
+      "500 V.",
+      "1000 V."
+    ],
+    "a": "220 V."
+  },
+  {
+    "q": "Aptomat được sử dụng trong gia đình nhằm mục đích",
+    "options": [
+      "tăng công suất thiết bị.",
+      "bảo vệ khi quá tải hoặc ngắn mạch.",
+      "tích điện.",
+      "đo điện năng tiêu thụ."
+    ],
+    "a": "bảo vệ khi quá tải hoặc ngắn mạch."
+  },
+  {
+    "q": "Trong thực tế, khi nhiều thiết bị hoạt động cùng lúc gây nhảy aptomat, nguyên nhân thường là",
+    "options": [
+      "Điện áp quá thấp.",
+      "Mạch bị quá tải.",
+      "Dây dẫn quá dài.",
+      "Công tơ bị hỏng."
+    ],
+    "a": "Mạch bị quá tải."
+  },
+  {
+    "q": "Sơ đồ nguyên lí khác sơ đồ lắp đặt ở điểm",
+    "options": [
+      "có vị trí thiết bị thực tế.",
+      "không thể hiện mối liên hệ điện.",
+      "chỉ thể hiện quan hệ điện giữa các phần tử.",
+      "không dùng trong kỹ thuật."
+    ],
+    "a": "chỉ thể hiện quan hệ điện giữa các phần tử."
+  },
+  {
+    "q": "Công tơ điện được lắp ở vị trí",
+    "options": [
+      "sau tủ điện nhánh.",
+      "trước tủ điện tổng.",
+      "trước hệ thống điện gia đình.",
+      "trong từng phòng."
+    ],
+    "a": "trước hệ thống điện gia đình."
+  },
+  {
+    "q": "Quan sát sơ đồ hệ thống điện gia đình cho thấy vai trò của tủ điện tổng là",
+    "img": "exercises/007/images/C242.png",
+    "options": [
+      "điều khiển thiết bị.",
+      "phân phối điện cho các nhánh.",
+      "đo điện năng.",
+      "phát điện."
+    ],
+    "a": "phân phối điện cho các nhánh."
+  },
+  {
+    "q": "Trên cầu dao ở hình bên dưới có ghi “30A - 600V). Ý nghĩa của các thông số kĩ thuật này là",
+    "img": "exercises/007/images/C243.png",
+    "options": [
+      "Điện áp định mức của cầu dao là 30 A, dòng điện định mức của cầu dao là 600 V.",
+      "Điện áp định mức của cầu dao là 600 V, dòng điện định mức của cầu dao là 30 A.",
+      "Công suất định mức của cầu dao là 30 A, điện áp định mức của cầu dao là 600 V.",
+      "Công suất định mức của cầu dao là 600 V, dòng điện định mức của cầu dao là 30 A."
+    ],
+    "a": "Điện áp định mức của cầu dao là 600 V, dòng điện định mức của cầu dao là 30 A."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện gia đình, việc phân tách tủ điện nhánh giúp",
+    "options": [
+      "giảm chi phí điện.",
+      "dễ quản lí và an toàn hơn.",
+      "tăng điện áp.",
+      "không cần bảo vệ."
+    ],
+    "a": "dễ quản lí và an toàn hơn."
+  },
+  {
+    "q": "Trong hệ thống điện gia đình, thiết bị đóng vai trò bảo vệ chính là",
+    "options": [
+      "công tơ điện.",
+      "aptomat.",
+      "dây dẫn.",
+      "ổ cắm."
+    ],
+    "a": "aptomat."
+  },
+  {
+    "q": "Trong sơ đồ nguyên lí hệ thống điện dưới đây, thì aptomat aptomat tổng (trong tủ điện tổng) có chức năng",
+    "img": "exercises/007/images/C246.png",
+    "options": [
+      "lấy điện trực tiếp từ lưới hạ áp và cấp điện cho công tơ điện.",
+      "lấy điện từ công tơ điện, cấp cho 2 aptomat nhánh tương ứng với 2 phòng.",
+      "lấy điện từ tủ điện nhánh 1 và cấp cho điều hoà.",
+      "chỉ cấp điện trực tiếp cho đèn và ổ cắm của phòng."
+    ],
+    "a": "lấy điện từ công tơ điện, cấp cho 2 aptomat nhánh tương ứng với 2 phòng."
+  },
+  {
+    "q": "Khi sử dụng nhiều thiết bị công suất lớn cùng lúc, hiện tượng dễ xảy ra là",
+    "options": [
+      "điện áp tăng.",
+      "aptomat nhảy.",
+      "công tơ quay ngược.",
+      "không thay đổi gì."
+    ],
+    "a": "aptomat nhảy."
+  },
+  {
+    "q": "Trong một gia đình mới xây, kỹ sư khuyến nghị chia tủ điện nhánh vì",
+    "options": [
+      "tăng điện áp sử dụng.",
+      "giảm số thiết bị điện.",
+      "dễ bảo trì và an toàn.",
+      "giảm công suất điện."
+    ],
+    "a": "dễ bảo trì và an toàn."
+  },
+  {
+    "q": "Một hộ gia đình muốn mở rộng phòng và thêm thiết bị điện, giải pháp hợp lí nhất được đề nghị là",
+    "options": [
+      "giữ nguyên hệ thống cũ.",
+      "thêm nhánh điện mới có bảo vệ riêng.",
+      "bỏ aptomat tổng.",
+      "dùng dây nhỏ hơn."
+    ],
+    "a": "thêm nhánh điện mới có bảo vệ riêng."
+  },
+  {
+    "q": "Nếu aptomat nhánh liên tục ngắt, nguyên nhân hợp lí nhất là",
+    "img": "exercises/007/images/C250.png",
+    "options": [
+      "thiếu điện áp nguồn.",
+      "quá tải hoặc ngắn mạch nhánh đó.",
+      "công tơ sai số.",
+      "dây trung tính hỏng toàn hệ thống."
+    ],
+    "a": "quá tải hoặc ngắn mạch nhánh đó."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện, việc đặt công tơ điện trước tủ điện nhằm mục đích",
+    "options": [
+      "bảo vệ mạch.",
+      "xác định lượng điện năng tiêu thụ.",
+      "tăng công suất.",
+      "giảm hao phí."
+    ],
+    "a": "xác định lượng điện năng tiêu thụ."
+  },
+  {
+    "q": "Một gia đình thường xuyên mất điện cục bộ một phòng, sau khi tìm hiểu thì nguyên nhân hợp lí nhất là",
+    "options": [
+      "lỗi công tơ điện.",
+      "aptomat nhánh bị ngắt.",
+      "máy phát điện hỏng.",
+      "trạm biến áp quá tải."
+    ],
+    "a": "aptomat nhánh bị ngắt."
+  },
+  {
+    "q": "Một nhà thông minh sử dụng nhiều thiết bị IoT gây quá tải cục bộ. Giải pháp kỹ thuật phù hợp là",
+    "options": [
+      "bỏ toàn bộ aptomat.",
+      "tăng tiết diện dây và phân tải nhánh.",
+      "giảm điện áp nguồn.",
+      "ngắt công tơ."
+    ],
+    "a": "tăng tiết diện dây và phân tải nhánh."
+  },
+  {
+    "q": "Trong quá trình thiết kế lại hệ thống điện cho chung cư, yêu cầu quan trọng nhất cần phải chú ý là",
+    "options": [
+      "giảm số ổ cắm.",
+      "đảm bảo phân cấp bảo vệ và phân nhánh hợp lí.",
+      "dùng dây nhỏ để tiết kiệm.",
+      "bỏ tủ điện nhánh."
+    ],
+    "a": "đảm bảo phân cấp bảo vệ và phân nhánh hợp lí."
+  },
+  {
+    "q": "Khi nâng cấp hệ thống điện, việc thay aptomat cũ bằng loại có dòng định mức phù hợp nhằm",
+    "options": [
+      "tăng điện áp.",
+      "bảo vệ an toàn cho mạng điện.",
+      "giảm công suất.",
+      "tăng điện trở."
+    ],
+    "a": "bảo vệ an toàn cho mạng điện."
+  },
+  {
+    "q": "Trong thực tế, việc lắp đặt tủ điện nhánh tại từng tầng giúp",
+    "options": [
+      "giảm độ an toàn.",
+      "dễ cô lập sự cố về điện.",
+      "tăng điện áp.",
+      "không ảnh hưởng gì"
+    ],
+    "a": "dễ cô lập sự cố về điện."
+  }
+]

@@ -1,0 +1,129 @@
+[
+  {
+    "title": "Câu 37: Trong quá trình khảo sát hệ thống điện tại một khu dân cư mới, nhóm kỹ thuật nhận thấy mạng điện được lấy từ trạm biến áp 22 kV và phân phối đến các hộ gia đình qua các tủ điện khu vực. Đâu là nhận định đúng?",
+    "items": [
+      {
+        "t": "a) Mạng điện hạ áp sinh hoạt thuộc lưới điện phân phối.",
+        "a": true
+      },
+      {
+        "t": "b) Trạm biến áp có nhiệm vụ hạ áp từ trung áp xuống 380/220V.",
+        "a": true
+      },
+      {
+        "t": "c) Mạng điện sinh hoạt thường sử dụng điện áp 500 kV để giảm tổn thất.",
+        "a": false
+      },
+      {
+        "t": "d) Tải điện trong sinh hoạt có quy mô nhỏ và phân tán.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 38: Trong một hộ gia đình, điện năng được cấp từ tủ phân phối khu vực đến bảng điện và các thiết bị như điều hòa, tivi, tủ lạnh theo cấu trúc của mạng điện hạ áp sinh hoạt. Bằng kiến thức đã học, em hãy chỉ ra đâu là nhận định đúng?",
+    "items": [
+      {
+        "t": "a) Tủ khu vực có thể cấp điện cho nhiều hộ gia đình.",
+        "a": true
+      },
+      {
+        "t": "b) Các thiết bị gia dụng đều được cấp điện trực tiếp từ trạm biến áp.",
+        "a": false
+      },
+      {
+        "t": "c) Mạng điện sinh hoạt có cấu trúc phân cấp từ trạm biến áp đến hộ tiêu thụ.",
+        "a": true
+      },
+      {
+        "t": "d) Đường dây nhánh thường có điện áp 220 V.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 39: Trong quá trình tìm hiểu cấu trúc mạng điện hạ áp sinh hoạt, học sinh quan sát sơ đồ dưới đây và phân tích chức năng của các thành phần trong hệ thống cấp điện. Theo em, các phát biểu sau đúng hay sai?",
+    "img": "exercises/007/images/C39.png",
+    "items": [
+      {
+        "t": "a) Tủ phân phối tổng nhận điện trực tiếp từ lưới điện cao áp.",
+        "a": false
+      },
+      {
+        "t": "b) Tủ phân phối khu vực cấp điện trực tiếp đến các hộ gia đình.",
+        "a": true
+      },
+      {
+        "t": "c) Trạm biến áp là thiết bị trung gian giữa lưới điện và mạng hạ áp.",
+        "a": true
+      },
+      {
+        "t": "d) Đường dây điện có nhiệm vụ truyền tải điện năng giữa các thành phần hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 40: Mạng điện hạ áp dùng trong sinh hoạt là mạng điện ba pha bốn gồm 3 dây pha và một dây trung tính.",
+    "items": [
+      {
+        "t": "a) Điện áp pha định mức là 380 V.",
+        "a": false
+      },
+      {
+        "t": "b) Điện áp dây định mức là 220 V.",
+        "a": false
+      },
+      {
+        "t": "c) Điện áp dây định mức là 380 V.",
+        "a": true
+      },
+      {
+        "t": "d) Điện áp pha định mức là 220 V.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 41: Trong quá trình thiết kế hệ thống điện cho một khu đô thị thông minh, kỹ sư đề xuất các giải pháp phân phối điện và giám sát phụ tải nhằm nâng cao hiệu quả vận hành của mạng điện hạ áp sinh hoạt. Theo em, đâu là đề xuất đúng?",
+    "items": [
+      {
+        "t": "a) Việc phân chia tủ khu vực giúp giảm tải cho tủ phân phối tổng.",
+        "a": true
+      },
+      {
+        "t": "b) Hệ thống phân phối tập trung giúp giảm chi phí vận hành nhưng tăng rủi ro sự cố.",
+        "a": true
+      },
+      {
+        "t": "c) Mạng điện sinh hoạt không cần trạm biến áp nếu dùng điện 220V trực tiếp từ lưới cao áp.",
+        "a": false
+      },
+      {
+        "t": "d) Giám sát tải giúp tối ưu hóa vận hành và nâng cao độ tin cậy hệ thống.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 42: Tại một khu chung cư cao tầng, hệ thống điện thường xuyên xảy ra tình trạng quá tải vào giờ cao điểm nên cần cải tạo mạng điện để bảo đảm cung cấp điện an toàn và ổn định. Ban quản lý đề xuất cải tạo hệ thống phân phối điện. Đâu là đề xuất đúng?",
+    "items": [
+      {
+        "t": "a) Cần bổ sung tủ phân phối khu vực để chia tải theo tầng.",
+        "a": true
+      },
+      {
+        "t": "b) Giảm số lượng tủ điện giúp hệ thống ổn định hơn.",
+        "a": false
+      },
+      {
+        "t": "c) Phân cấp hệ thống điện giúp dễ dàng cô lập sự cố.",
+        "a": true
+      },
+      {
+        "t": "d) Việc tăng tải không ảnh hưởng đến hệ thống nếu điện áp ổn định.",
+        "a": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "q": "Mạng điện sản xuất quy mô nhỏ lấy điện từ",
+    "options": [
+      "lưới điện phân phối để cung cấp cho tải.",
+      "lưới điện truyền tải để cung cấp cho tải.",
+      "lưới điện tăng áp để cung cấp cho tải.",
+      "lưới điện hạ áp để cung cấp cho tải."
+    ],
+    "a": "lưới điện phân phối để cung cấp cho tải."
+  },
+  {
+    "q": "Điện áp sử dụng phổ biến trong mạng điện sản xuất quy mô nhỏ là",
+    "options": [
+      "110V.",
+      "220V một pha.",
+      "380/220V ba pha.",
+      "500kV."
+    ],
+    "a": "380/220V ba pha."
+  },
+  {
+    "q": "Thiết bị có nhiệm vụ phân phối điện đến các tủ nhánh là",
+    "options": [
+      "tủ điện động lực.",
+      "tủ điện phân phối tổng.",
+      "máy biến áp.",
+      "đèn chiếu sáng."
+    ],
+    "a": "tủ điện phân phối tổng."
+  },
+  {
+    "q": "Thành phần không thuộc mạng điện sản xuất quy mô nhỏ là",
+    "options": [
+      "tủ phân phối nhánh.",
+      "tủ động lực.",
+      "ắc quy xe điện.",
+      "tủ chiếu sáng."
+    ],
+    "a": "ắc quy xe điện."
+  },
+  {
+    "q": "Dây cáp điện trong mạng điện có chức năng",
+    "options": [
+      "tăng điện áp.",
+      "đo công suất.",
+      "truyền tải điện năng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "truyền tải điện năng."
+  },
+  {
+    "q": "Tủ điện chiếu sáng dùng để",
+    "options": [
+      "cấp điện cho hệ thống chiếu sáng.",
+      "cấp điện cho máy CNC.",
+      "biến đổi cơ năng.",
+      "tăng công suất máy phát."
+    ],
+    "a": "cấp điện cho hệ thống chiếu sáng."
+  },
+  {
+    "q": "Tủ điện động lực cấp điện trực tiếp cho",
+    "options": [
+      "hệ thống chiếu sáng.",
+      "máy móc sản xuất.",
+      "đường dây cao thế.",
+      "trạm biến áp."
+    ],
+    "a": "máy móc sản xuất."
+  },
+  {
+    "q": "Trạm biến áp trong mạng điện có nhiệm vụ",
+    "options": [
+      "tăng áp lên 110 kV.",
+      "hạ áp xuống 380/220 V.",
+      "tạo điện từ ánh sáng.",
+      "lưu trữ điện năng."
+    ],
+    "a": "hạ áp xuống 380/220 V."
+  },
+  {
+    "q": "Mạng điện sản xuất quy mô nhỏ thường có đặc điểm",
+    "options": [
+      "tải phân bố tập trung.",
+      "không có thiết bị bảo vệ.",
+      "dùng điện cao áp trực tiếp.",
+      "không cần dây dẫn."
+    ],
+    "a": "tải phân bố tập trung."
+  },
+  {
+    "q": "Tủ điện phân phối nhánh cấp điện cho",
+    "options": [
+      "máy biến áp.",
+      "khu vực sản xuất.",
+      "đường dây truyền tải.",
+      "nhà máy điện."
+    ],
+    "a": "khu vực sản xuất."
+  },
+  {
+    "q": "Trong xưởng sản xuất, việc dùng tủ phân phối tổng giúp",
+    "options": [
+      "lưu trữ điện năng.",
+      "tăng điện áp hệ thống.",
+      "phân phối điện an toàn đến các nhánh.",
+      "biến đổi cơ năng."
+    ],
+    "a": "phân phối điện an toàn đến các nhánh."
+  },
+  {
+    "q": "Cho các thiết bị sau trong xưởng sản xuất: máy hạ áp, máy CNC, tủ điện phân phối nhánh, máy khoan bàn, tủ điện động lực, máy hàn, đèn LED. Nhóm thiết bị nào sau đây đều là tải tiêu thụ điện của mạng điện sản xuất quy mô nhỏ?",
+    "options": [
+      "Máy hạ áp, máy CNC, máy khoan bàn, đèn LED.",
+      "Máy CNC, máy khoan bàn, máy hàn, đèn LED.",
+      "Tủ điện phân phối nhánh, máy hàn, tủ điện động lực, đèn LED.",
+      "Máy hạ áp, tủ điện động lực, máy CNC, máy hàn."
+    ],
+    "a": "Máy CNC, máy khoan bàn, máy hàn, đèn LED."
+  },
+  {
+    "q": "Một cơ sở sản xuất có 3 phân xưởng được cấp điện theo sơ đồ cấu trúc chung của mạng điện sản xuất quy mô nhỏ. Khi cần bảo trì hệ thống máy sản xuất tại phân xưởng 2 nhưng vẫn giữ nguyên chiếu sáng cho phân xưởng 2 và hoạt động của các phân xưởng còn lại, người vận hành cần ngắt thiết bị đóng - cắt tại",
+    "options": [
+      "tủ điện phân phối tổng.",
+      "tủ điện phân phối nhánh 2.",
+      "tủ điện động lực phân xưởng 2.",
+      "tủ điện chiếu sáng phân xưởng 2"
+    ],
+    "a": "tủ điện động lực phân xưởng 2."
+  },
+  {
+    "q": "Hệ thống dây cáp điện được bố trí nhằm",
+    "options": [
+      "điều khiển tự động.",
+      "kết nối các thiết bị điện.",
+      "tăng điện áp.",
+      "tạo điện năng."
+    ],
+    "a": "kết nối các thiết bị điện."
+  },
+  {
+    "q": "Trong nhà xưởng, nếu tủ động lực quá tải, hiện tượng có thể xảy ra là",
+    "options": [
+      "tăng hiệu suất.",
+      "cháy thiết bị.",
+      "giảm điện áp cục bộ.",
+      "tăng ánh sáng."
+    ],
+    "a": "cháy thiết bị."
+  },
+  {
+    "q": "Thông qua quan sát sơ đồ mạng điện sản xuất quy mô nhỏ, đã cho ta thấy được",
+    "img": "exercises/007/images/C184.png",
+    "options": [
+      "cấu trúc phân cấp từ trạm biến áp đến tải.",
+      "các thiết bị nối song song ngẫu nhiên.",
+      "không có tủ phân phối.",
+      "không cần dây dẫn."
+    ],
+    "a": "cấu trúc phân cấp từ trạm biến áp đến tải."
+  },
+  {
+    "q": "Tại sao cần tủ phân phối nhánh?",
+    "options": [
+      "tăng điện áp.",
+      "phân phối điện đến từng khu vực.",
+      "lưu trữ điện.",
+      "phát điện."
+    ],
+    "a": "phân phối điện đến từng khu vực."
+  },
+  {
+    "q": "Trong thực tế vận hành mạng điện sản xuất quy mô nhỏ, quy trình đóng điện cho xưởng sản xuất được thực hiện lần lượt theo thứ tự đúng nào sau đây?",
+    "options": [
+      "Tủ điện phân phối tổng → Tủ điện phân phối nhánh → Tủ điện động lực và tủ điện chiếu sáng.",
+      "Tủ điện động lực và tủ điện chiếu sáng → Tủ điện phân phối nhánh → Tủ điện phân phối tổng.",
+      "Tủ điện phân phối nhánh → Tủ điện phân phối tổng → Tủ điện động lực và tủ điện chiếu sáng.",
+      "Tủ điện phân phối tổng → Tủ điện động lực và tủ điện chiếu sáng → Tủ điện phân phối nhánh."
+    ],
+    "a": "Tủ điện phân phối tổng → Tủ điện phân phối nhánh → Tủ điện động lực và tủ điện chiếu sáng."
+  },
+  {
+    "q": "Việc phân chia tủ điện giúp",
+    "options": [
+      "giảm độ an toàn.",
+      "tăng nguy cơ sự cố.",
+      "quản lý tải hiệu quả hơn.",
+      "loại bỏ dây dẫn."
+    ],
+    "a": "quản lý tải hiệu quả hơn."
+  },
+  {
+    "q": "Nếu xưởng chỉ có một tủ điện duy nhất, điều gì dễ xảy ra?",
+    "options": [
+      "phân tải tốt hơn.",
+      "dễ quá tải toàn hệ thống.",
+      "tiết kiệm điện năng.",
+      "tăng độ ổn định."
+    ],
+    "a": "dễ quá tải toàn hệ thống."
+  },
+  {
+    "q": "Một xưởng may thường xuyên quá tải cục bộ. Giải pháp hợp lý là",
+    "options": [
+      "bỏ tủ phân phối.",
+      "gộp toàn bộ tải vào một nhánh.",
+      "phân chia thêm tủ phân phối nhánh.",
+      "giảm dây dẫn."
+    ],
+    "a": "phân chia thêm tủ phân phối nhánh."
+  },
+  {
+    "q": "Khi thiết kế hệ thống điện cho xưởng mới, ưu tiên đầu tiên là",
+    "options": [
+      "trang trí thiết bị.",
+      "bố trí cấp điện hợp lý theo phân cấp.",
+      "giảm số lượng dây dẫn.",
+      "tăng ánh sáng."
+    ],
+    "a": "bố trí cấp điện hợp lý theo phân cấp."
+  },
+  {
+    "q": "Nếu dây cáp điện quá nhỏ so với tải, hiện tượng xảy ra",
+    "options": [
+      "giảm nhiệt độ.",
+      "an toàn hơn.",
+      "quá nhiệt, dễ cháy.",
+      "tăng điện áp."
+    ],
+    "a": "quá nhiệt, dễ cháy."
+  },
+  {
+    "q": "Một nhà xưởng muốn mở rộng thêm máy CNC công suất lớn. Giải pháp tối ưu là",
+    "options": [
+      "không thay đổi hệ thống.",
+      "dùng chung tủ chiếu sáng.",
+      "nâng cấp tủ động lực và phân nhánh riêng.",
+      "bỏ tủ phân phối tổng."
+    ],
+    "a": "nâng cấp tủ động lực và phân nhánh riêng."
+  },
+  {
+    "q": "Trong thực tế, việc tách hệ thống chiếu sáng và động lực giúp",
+    "options": [
+      "tăng rủi ro.",
+      "giảm độ ổn định.",
+      "dễ quản lý và an toàn hơn.",
+      "loại bỏ bảo vệ."
+    ],
+    "a": "dễ quản lý và an toàn hơn."
+  },
+  {
+    "q": "Một xưởng có nhiều khu vực sản xuất nên",
+    "options": [
+      "dùng một tủ duy nhất.",
+      "bố trí nhiều tủ phân phối nhánh.",
+      "bỏ dây cáp.",
+      "giảm tải máy móc."
+    ],
+    "a": "bố trí nhiều tủ phân phối nhánh."
+  },
+  {
+    "q": "Nếu tủ động lực đặt quá xa máy móc, hậu quả là",
+    "options": [
+      "giảm tổn thất.",
+      "tăng sụt áp.",
+      "tăng hiệu suất.",
+      "không ảnh hưởng."
+    ],
+    "a": "tăng sụt áp."
+  },
+  {
+    "q": "Một kỹ sư thiết kế hệ thống điện cho xưởng thông minh, yêu cầu ưu tiên",
+    "options": [
+      "bố trí phân cấp tủ điện hợp lý.",
+      "dùng một đường dây duy nhất.",
+      "không cần bảo vệ.",
+      "loại bỏ tủ phân phối nhánh."
+    ],
+    "a": "bố trí phân cấp tủ điện hợp lý."
+  },
+  {
+    "q": "Trong thực tế, việc bảo vệ ngắn mạch chủ yếu nằm ở",
+    "options": [
+      "tủ phân phối tổng.",
+      "đèn chiếu sáng.",
+      "máy CNC.",
+      "quạt công nghiệp."
+    ],
+    "a": "tủ phân phối tổng."
+  },
+  {
+    "q": "Xu hướng hiện đại trong mạng điện xưởng là",
+    "options": [
+      "tăng tự động hóa và phân phối thông minh.",
+      "giảm tủ điện.",
+      "không dùng dây dẫn.",
+      "dùng điện trực tiếp cao áp"
+    ],
+    "a": "tăng tự động hóa và phân phối thông minh."
+  }
+]

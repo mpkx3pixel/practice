@@ -1,0 +1,128 @@
+[
+  {
+    "title": "Câu 25: Một kỹ sư tại nhà máy điện giới thiệu rằng điện năng được sản xuất bằng cách chuyển đổi nhiều dạng năng lượng khác nhau thông qua máy phát điện trước khi đưa lên hệ thống điện quốc gia. Theo em, các phát biểu dưới đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Sản xuất điện năng là quá trình biến đổi các dạng năng lượng khác thành điện năng.",
+        "a": true
+      },
+      {
+        "t": "b) Điện năng chỉ được tạo ra từ năng lượng hóa học của nhiên liệu hóa thạch.",
+        "a": false
+      },
+      {
+        "t": "c) Phần lớn điện năng hiện nay được sản xuất tại các nhà máy điện.",
+        "a": true
+      },
+      {
+        "t": "d) Máy phát điện có vai trò biến đổi cơ năng thành điện năng.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 26: Trong chuyến tham quan một nhà máy thủy điện, học sinh được giới thiệu về quá trình chuyển đổi thế năng của nước thành điện năng, đồng thời tìm hiểu những ưu điểm và hạn chế của loại hình phát điện này. Dựa vào nội dung tìm hiểu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Thủy điện sử dụng thế năng của nước để làm quay turbine.",
+        "a": true
+      },
+      {
+        "t": "b) Thủy điện luôn phát điện ổn định không phụ thuộc lưu lượng nước.",
+        "a": false
+      },
+      {
+        "t": "c) Thủy điện là nguồn năng lượng tái tạo.",
+        "a": true
+      },
+      {
+        "t": "d) Thủy điện không phát thải khí nhà kính trong quá trình vận hành.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 27: Trong quá trình tìm hiểu về nhà máy nhiệt điện, học sinh nghiên cứu nguyên lí phát điện và so sánh những đặc điểm của nhiệt điện với các nguồn sản xuất điện năng khác. Các phát biểu sau là đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Nhiệt điện sử dụng nhiên liệu hóa thạch để tạo hơi nước áp suất cao.",
+        "a": true
+      },
+      {
+        "t": "b) Nhiệt điện không gây ra bất kỳ khí thải nào ra môi trường.",
+        "a": false
+      },
+      {
+        "t": "c) Nhiệt điện có thể hoạt động liên tục không phụ thuộc thời tiết.",
+        "a": true
+      },
+      {
+        "t": "d) Chi phí vận hành nhiệt điện phụ thuộc giá nhiên liệu đầu vào.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 28: Trong một buổi tìm hiểu về các loại hình sản xuất điện năng, học sinh được giới thiệu quy trình phát điện tại nhà máy điện hạt nhân cùng những biện pháp bảo đảm an toàn và xử lí chất thải phóng xạ. Dựa vào nội dung tìm hiểu, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Điện hạt nhân sử dụng phản ứng phân hạch để tạo năng lượng.",
+        "a": true
+      },
+      {
+        "t": "b) Điện hạt nhân hoàn toàn không có rủi ro môi trường.",
+        "a": false
+      },
+      {
+        "t": "c) Điện hạt nhân có công suất phát điện lớn và ổn định.",
+        "a": true
+      },
+      {
+        "t": "d) Chất thải hạt nhân cần được xử lý đặc biệt do nguy cơ phóng xạ.",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 29: Để phát triển nguồn năng lượng sạch, một địa phương miền núi khảo sát điều kiện tự nhiên trước khi quyết định đầu tư xây dựng nhà máy điện gió. Trong quá trình đánh giá dự án, các yếu tố về nguồn gió, hiệu quả phát điện và tác động đến môi trường được xem xét. Dựa vào tình huống trên, hãy xác định tính đúng hoặc sai của các nhận định sau.",
+    "items": [
+      {
+        "t": "a) Điện gió phụ thuộc vào điều kiện tốc độ gió tại địa phương.",
+        "a": true
+      },
+      {
+        "t": "b) Điện gió luôn có công suất ổn định như thủy điện.",
+        "a": false
+      },
+      {
+        "t": "c) Điện gió là nguồn năng lượng tái tạo và sạch.",
+        "a": true
+      },
+      {
+        "t": "d) Điện gió có thể gây tiếng ồn ảnh hưởng môi trường xung quanh",
+        "a": true
+      }
+    ]
+  },
+  {
+    "title": "Câu 30: Một kỹ sư năng lượng tái tạo đang thiết kế hệ thống điện mặt trời cho một hộ gia đình, trong đó phải lựa chọn phương án lưu trữ điện và kết nối với lưới điện quốc gia nhằm bảo đảm cung cấp điện liên tục và sử dụng hiệu quả nguồn năng lượng mặt trời. Theo em, các phát biểu dưới đây đúng hay sai?",
+    "items": [
+      {
+        "t": "a) Điện mặt trời phụ thuộc cường độ ánh sáng mặt trời.",
+        "a": true
+      },
+      {
+        "t": "b) Hệ thống điện mặt trời không cần thiết bị lưu trữ năng lượng.",
+        "a": false
+      },
+      {
+        "t": "c) Pin lưu trữ giúp cấp điện khi không có ánh sáng mặt trời.",
+        "a": true
+      },
+      {
+        "t": "d) Điện mặt trời có thể hòa vào lưới điện sau khi biến đổi AC.",
+        "a": true
+      }
+    ]
+  }
+]
