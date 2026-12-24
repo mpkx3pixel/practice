@@ -1795,6 +1795,66 @@ body.info-open {
   font-variant-numeric: tabular-nums;
 }
 
+.reinforce-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-hover);
+}
+
+.reinforce-sections-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.reinforce-section-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reinforce-section-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.reinforce-section-check {
+  margin-top: 2px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.reinforce-section-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.reinforce-section-action {
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.reinforce-section-action:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .reinforce-durations,
 .reinforce-summary-actions {
   display: flex;
@@ -1817,6 +1877,13 @@ body.info-open {
 .reinforce-duration-btn:hover {
   border-color: var(--accent);
   color: var(--accent);
+}
+
+.reinforce-duration-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: var(--border);
+  color: var(--text-muted);
 }
 
 .reinforce-duration-btn.is-default {

@@ -831,3 +831,106 @@ test('buildPool loại câu mcq và cả câu tf có audio', () => {
   assert.ok(pool.some((e) => e.kind === 'tf' && e.text.includes('Ý 3')));
   assert.ok(!pool.some((e) => e.text === 'Có audio' || /Ý [12]/.test(e.text)));
 });
+
+const qaItem = { q: 'She is a very __________ person. (CARE)', a: 'caring' };
+
+test('buildPool: mặc định bỏ qa, bật allowQa thì nhận qa và bỏ qua audio', () => {
+  const secs = [
+    { section: { title: 'Phần trả lời ngắn' }, list: [qaItem, { q: 'Có audio', a: 'x', audio: 'a.mp3' }] },
+  ];
+  assert.strictEqual(R.buildPool(secs).length, 0);
+  const pool = R.buildPool(secs, { allowQa: true });
+  assert.strictEqual(pool.length, 1);
+  assert.strictEqual(pool[0].kind, 'qa');
+  assert.strictEqual(pool[0].hash, R.buildPool([{ section: {}, list: [qaItem] }], { allowQa: true })[0].hash);
+  assert.strictEqual(pool[0].length, qaItem.q.length + qaItem.a.length);
+});
+
+test('isCorrect chấm qa theo chuỗi đã trim, phân biệt hoa thường', () => {
+  const [entry] = R.buildPool([{ section: {}, list: [qaItem] }], { allowQa: true });
+  assert.strictEqual(R.isCorrect(entry, 'caring'), true);
+  assert.strictEqual(R.isCorrect(entry, '  caring  '), true);
+  assert.strictEqual(R.isCorrect(entry, 'Caring'), false);
+  assert.strictEqual(R.isCorrect(entry, 'care'), false);
+  assert.strictEqual(R.isCorrect(entry, null), false);
+});
+
+test('chọn phần học tăng cường: chọn/bỏ phần, chọn tất cả, chỉ học phần đã chọn', async () => {
+  const page = setupFakePage();
+  try {
+    const mcqItem = { q: 'Câu trắc nghiệm?', options: ['A', 'B'], a: 'A' };
+    global.fetch = async (url) => ({
+      ok: true,
+      json: async () => (url === 's1.json' ? [mcqItem] : [qaItem]),
+    });
+    const container = makeFakeElement('div');
+    await R.render(container, {
+      id: 'SEC', title: 'Đề nhiều phần', reinforce_qa: true,
+      sections: [
+        { title: 'Phần I: Trắc nghiệm', file_path: 's1.json' },
+        { title: 'Phần II: Trả lời ngắn', file_path: 's2.json' },
+      ],
+    });
+    assert.ok(allText(container).includes('Chọn phần cần học'), allText(container));
+    assert.ok(allText(container).includes('Phần I: Trắc nghiệm (1 câu)'));
+    assert.ok(allText(container).includes('Phần II: Trả lời ngắn (1 câu)'));
+    assert.ok(allText(container).includes('1 câu trắc nghiệm · 0 ý đúng/sai · 1 câu trả lời ngắn'));
+
+    const checks = findNodes(container, (n) => hasClass(n, 'reinforce-section-check'));
+    assert.strictEqual(checks.length, 2);
+    checks[1].checked = false;
+    checks[1]._listeners.change[0]();
+    const stats = () => findByClass(container, 'reinforce-pick-stats').textContent;
+    assert.strictEqual(stats(), '1 câu trắc nghiệm · 0 ý đúng/sai');
+
+    click(findButton(container, 'Bỏ chọn'));
+    assert.strictEqual(stats(), 'Chưa chọn phần nào');
+    assert.strictEqual(findButton(container, '10 phút').disabled, true);
+
+    click(findButton(container, 'Chọn tất cả'));
+    assert.strictEqual(stats(), '1 câu trắc nghiệm · 0 ý đúng/sai · 1 câu trả lời ngắn');
+    assert.strictEqual(findButton(container, '10 phút').disabled, false);
+
+    checks[0].checked = false;
+    checks[0]._listeners.change[0]();
+    const clock = makeFakeClock(1000000);
+    try {
+      click(findButton(container, '10 phút'));
+      const input = findNodes(container, (n) => n.tag === 'input')[0];
+      assert.ok(input, 'chỉ còn câu trả lời ngắn của phần II');
+      assert.ok(allText(container).includes('Đã thuộc 0 / 1'));
+      input.value = 'caring';
+      click(findButton(container, 'Kiểm tra'));
+      assert.ok(allText(container).includes('Chính xác!'), allText(container));
+    } finally {
+      clock.restore();
+    }
+  } finally {
+    page.restore();
+  }
+});
+
+test('reinforce_qa: đề có cờ ngoại lệ thì chơi được câu trả lời ngắn', async () => {
+  const page = setupFakePage({ sections: [qaItem], file: 'qa.json' });
+  try {
+    const container = makeFakeElement('div');
+    await R.render(container, {
+      id: 'Q1', title: 'Đề QA', reinforce_qa: true,
+      sections: [{ title: 'Trả lời ngắn', file_path: 'qa.json' }],
+    });
+    assert.ok(allText(container).includes('1 câu trả lời ngắn'), allText(container));
+    const clock = makeFakeClock(1000000);
+    try {
+      click(findButton(container, '10 phút'));
+      const input = findNodes(container, (n) => n.tag === 'input')[0];
+      assert.ok(input, 'phải có ô nhập đáp án');
+      input.value = 'caring';
+      click(findButton(container, 'Kiểm tra'));
+      assert.ok(allText(container).includes('Chính xác!'), allText(container));
+    } finally {
+      clock.restore();
+    }
+  } finally {
+    page.restore();
+  }
+});

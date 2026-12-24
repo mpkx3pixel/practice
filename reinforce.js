@@ -69,11 +69,20 @@
     ]));
   }
 
+  function qaHash(item) {
+    return hashText(JSON.stringify([
+      normalizeText(item.q),
+      normalizeText(item.a),
+      normalizeText(item.img),
+    ]));
+  }
+
   function isImgText(value) {
     return typeof value === 'string' && value.startsWith('img:');
   }
 
-  function buildPool(sections) {
+  function buildPool(sections, options) {
+    const allowQa = !!(options && options.allowQa);
     const pool = [];
     for (const { section, list } of sections || []) {
       const title = (section && section.title) || '';
@@ -103,6 +112,15 @@
               hasImage: !!item.img || isImgText(item.title) || isImgText(sub.t),
               hash: tfItemHash(item, yi),
             });
+          });
+        } else if (type === 'qa' && allowQa) {
+          pool.push({
+            kind: 'qa',
+            item,
+            text: normalizeText(item.q),
+            length: String(item.q || '').length + String(item.a || '').length,
+            hasImage: !!item.img,
+            hash: qaHash(item),
           });
         }
       }
@@ -210,6 +228,10 @@
       const sub = entry.item.items && entry.item.items[entry.tfIndex];
       return !!sub && sub.a === response;
     }
+    if (entry.kind === 'qa') {
+      if (typeof response !== 'string') return false;
+      return response.trim() === String(entry.item.a == null ? '' : entry.item.a).trim();
+    }
     return false;
   }
 
@@ -266,6 +288,8 @@
     container: null,
     exercise: null,
     entries: null,
+    sectionGroups: null,
+    selectedSections: null,
     progress: null,
     storageOk: null,
     state: null,
@@ -320,6 +344,8 @@
     ui.container = null;
     ui.exercise = null;
     ui.entries = null;
+    ui.sectionGroups = null;
+    ui.selectedSections = null;
   }
 
   async function loadSections(exercise, token) {
@@ -366,18 +392,38 @@
     }
     if (!sections || !ui.active || ui.container !== container || token !== ui.renderToken) return;
 
-    const entries = buildPool(sections);
+    const allowQa = exercise && exercise.reinforce_qa === true;
+    const groups = [];
+    sections.forEach(({ section, list }, index) => {
+      const entries = buildPool([{ section, list }], { allowQa });
+      if (entries.length > 0) {
+        groups.push({
+          index,
+          title: (section && section.title) || `Phần ${index + 1}`,
+          entries,
+        });
+      }
+    });
     status.remove();
-    if (entries.length === 0) {
+    if (groups.length === 0) {
       const empty = el('p', 'outline-status');
-      empty.textContent = 'Đề này không có câu trắc nghiệm / đúng sai nào không dùng audio để học tăng cường.';
+      empty.textContent = 'Đề này không có câu trắc nghiệm / đúng sai / trả lời ngắn nào không dùng audio để học tăng cường.';
       container.appendChild(empty);
       return;
     }
 
-    ui.entries = entries;
+    ui.sectionGroups = groups;
+    ui.selectedSections = new Set(groups.map((g) => g.index));
+    ui.entries = groups.flatMap((g) => g.entries);
     ui.progress = loadProgress(safeStorage(), Date.now());
     renderPicker();
+  }
+
+  function selectedEntries() {
+    if (!ui.sectionGroups || !ui.selectedSections) return [];
+    return ui.sectionGroups
+      .filter((g) => ui.selectedSections.has(g.index))
+      .flatMap((g) => g.entries);
   }
 
   function renderPicker() {
@@ -393,19 +439,74 @@
     const desc = el('p', 'reinforce-pick-desc');
     desc.textContent = 'Mỗi câu có 15–30 giây tùy độ dài. Trả lời sai hoặc hết giờ, câu sẽ quay lại sau ít câu; trả lời đúng thì thôi. Câu hay sai được ưu tiên ở lần học sau.';
 
-    const mcqCount = ui.entries.filter((e) => e.kind === 'mcq').length;
-    const tfCount = ui.entries.filter((e) => e.kind === 'tf').length;
     const stats = el('p', 'reinforce-pick-stats');
-    stats.textContent = `${mcqCount} câu trắc nghiệm · ${tfCount} ý đúng/sai`;
-
     const durations = el('div', 'reinforce-durations');
+    const durationBtns = [];
     for (const min of DURATIONS) {
       const btn = el('button', 'reinforce-duration-btn');
       btn.type = 'button';
       btn.textContent = `${min} phút`;
       btn.addEventListener('click', () => startSession(min));
+      durationBtns.push(btn);
       durations.appendChild(btn);
     }
+
+    const sectionChecks = [];
+    let sectionBox = null;
+    if (ui.sectionGroups && ui.sectionGroups.length > 1) {
+      sectionBox = el('div', 'reinforce-sections');
+      const sectionTitle = el('p', 'reinforce-sections-title');
+      sectionTitle.textContent = 'Chọn phần cần học';
+      const actions = el('div', 'reinforce-section-actions');
+      const allBtn = el('button', 'reinforce-section-action');
+      allBtn.type = 'button';
+      allBtn.textContent = 'Chọn tất cả';
+      const noneBtn = el('button', 'reinforce-section-action');
+      noneBtn.type = 'button';
+      noneBtn.textContent = 'Bỏ chọn';
+      actions.append(allBtn, noneBtn);
+      const list = el('div', 'reinforce-section-list');
+      for (const g of ui.sectionGroups) {
+        const label = el('label', 'reinforce-section-item');
+        const cb = el('input', 'reinforce-section-check');
+        cb.type = 'checkbox';
+        cb.checked = ui.selectedSections.has(g.index);
+        cb.addEventListener('change', () => {
+          if (cb.checked) ui.selectedSections.add(g.index);
+          else ui.selectedSections.delete(g.index);
+          sync();
+        });
+        const text = el('span', 'reinforce-section-name');
+        text.textContent = `${g.title} (${g.entries.length} câu)`;
+        label.append(cb, text);
+        list.appendChild(label);
+        sectionChecks.push({ cb, index: g.index });
+      }
+      allBtn.addEventListener('click', () => {
+        for (const g of ui.sectionGroups) ui.selectedSections.add(g.index);
+        for (const it of sectionChecks) it.cb.checked = true;
+        sync();
+      });
+      noneBtn.addEventListener('click', () => {
+        ui.selectedSections.clear();
+        for (const it of sectionChecks) it.cb.checked = false;
+        sync();
+      });
+      sectionBox.append(sectionTitle, list, actions);
+    }
+
+    const sync = () => {
+      const entries = selectedEntries();
+      const mcqCount = entries.filter((e) => e.kind === 'mcq').length;
+      const tfCount = entries.filter((e) => e.kind === 'tf').length;
+      const qaCount = entries.filter((e) => e.kind === 'qa').length;
+      stats.textContent = entries.length === 0
+        ? 'Chưa chọn phần nào'
+        : `${mcqCount} câu trắc nghiệm · ${tfCount} ý đúng/sai` +
+          (qaCount > 0 ? ` · ${qaCount} câu trả lời ngắn` : '');
+      for (const btn of durationBtns) btn.disabled = entries.length === 0;
+    };
+    sync();
 
     const autoRow = el('div', 'reinforce-auto-row');
     const autoLabel = el('span', 'reinforce-auto-label');
@@ -430,15 +531,18 @@
     syncAuto();
     autoRow.append(autoLabel, autoBtn, autoState);
 
-    wrap.append(title, desc, stats, durations, autoRow);
+    wrap.append(title, desc);
+    if (sectionBox) wrap.appendChild(sectionBox);
+    wrap.append(stats, durations, autoRow);
     container.appendChild(wrap);
   }
 
   function startSession(minutes) {
     if (!ui.active || !ui.container) return;
+    const entries = selectedEntries();
+    if (entries.length === 0) return;
     clearTimersAndListeners();
     const now = Date.now();
-    const entries = ui.entries;
     ui.progress = loadProgress(safeStorage(), now);
     ui.state = {
       entries,
@@ -632,6 +736,7 @@
       const letter = idx >= 0 ? `${LETTERS[idx]}. ` : '';
       return letter + (String(entry.item.a).startsWith('img:') ? '(hình ảnh)' : entry.item.a);
     }
+    if (entry.kind === 'qa') return String(entry.item.a);
     const sub = entry.item.items[entry.tfIndex];
     return sub && sub.a ? 'Đúng' : 'Sai';
   }
@@ -678,8 +783,56 @@
 
     const body = el('div', 'reinforce-body');
     if (s.current.kind === 'mcq') renderMcq(body);
+    else if (s.current.kind === 'qa') renderQa(body);
     else renderTf(body);
     main.appendChild(body);
+  }
+
+  function renderQa(body) {
+    const s = ui.state;
+    const entry = s.current;
+    const item = entry.item;
+    const graded = s.phase === 'feedback';
+
+    const qtext = el('p', 'practice-qtext');
+    qtext.textContent = entry.text;
+    body.appendChild(qtext);
+    appendQuestionImage(body, item);
+
+    if (!graded) {
+      const form = el('div', 'practice-form');
+      const input = el('input', 'practice-input');
+      input.type = 'text';
+      input.placeholder = 'Nhập câu trả lời…';
+      const submit = () => {
+        if (ui.state !== s || s.phase !== 'question') return;
+        handleAnswer(input.value);
+      };
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          if (e.preventDefault) e.preventDefault();
+          if (e.stopPropagation) e.stopPropagation();
+          submit();
+        }
+      });
+      const btn = el('button', 'practice-check');
+      btn.type = 'button';
+      btn.textContent = 'Kiểm tra';
+      btn.addEventListener('click', submit);
+      form.append(input, btn);
+      body.appendChild(form);
+      if (typeof input.focus === 'function') input.focus();
+      const hint = el('p', 'reinforce-key-hint');
+      hint.textContent = 'Nhập đáp án rồi nhấn Enter hoặc bấm Kiểm tra';
+      body.appendChild(hint);
+    } else {
+      const input = el('input', 'practice-input');
+      input.type = 'text';
+      input.value = typeof s.response === 'string' ? s.response : '';
+      input.disabled = true;
+      body.appendChild(input);
+      appendFeedback(body);
+    }
   }
 
   function renderMcq(body) {

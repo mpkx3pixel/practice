@@ -496,6 +496,7 @@
       "hidden": false,
       "subject": "Tiếng Anh",
       "title": "Bộ đề luyện tập ngữ pháp tiếng Anh (120 câu)",
+      "note": "Đề có sử dụng trí tuệ nhân tạo, vui lòng feedback nếu có sai sót. Xin trân trọng cảm ơn!",
       "short_description": "120 câu trắc nghiệm ngữ pháp tiếng Anh (có đáp án)",
       "total_questions": 120,
       "sections": [
@@ -536,6 +537,7 @@
       "hidden": false,
       "subject": "Tiếng Anh",
       "title": "Đề kiểm tra cuối kì 1 tiếng anh mẫu ",
+      "note": "Đề được lấy từ hoclieu.vn nên có thể không giống với đề chính thức!",
       "short_description": "Đề kiểm tra cuối kì 1 môn Tiếng Anh ",
       "total_questions": 50,
       "sections": [
@@ -598,6 +600,33 @@
           "title": "Phần XII: Writing – Sentence arrangement",
           "number_of_questions": 2,
           "file_path": "exercises/022/section-12.json"
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "hidden": false,
+      "subject": "Tiếng Anh",
+      "title": "Bộ đề 150 câu Word Form (cấu tạo từ tiếng Anh)",
+      "note": "Đề có sử dụng trí tuệ nhân tạo, vui lòng feedback nếu có sai sót. Xin trân trọng cảm ơn!",
+      "short_description": "150 câu điền dạng đúng của từ trong ngoặc (word form), có đáp án",
+      "reinforce_qa": true,
+      "total_questions": 150,
+      "sections": [
+        {
+          "title": "Section 1: Basic",
+          "number_of_questions": 50,
+          "file_path": "exercises/023/section-1.json"
+        },
+        {
+          "title": "Section 2: Intermediate",
+          "number_of_questions": 50,
+          "file_path": "exercises/023/section-2.json"
+        },
+        {
+          "title": "Section 3: Advanced",
+          "number_of_questions": 50,
+          "file_path": "exercises/023/section-3.json"
         }
       ]
     }
