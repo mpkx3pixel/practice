@@ -65,24 +65,32 @@ const Test = {
   },
 
   async loadSections(exercise) {
-    const loaded = [];
+    const sections = exercise.sections || [];
+    const pending = new Map();
 
-    for (const section of exercise.sections || []) {
-      let list;
+    const loadOne = (filePath) => {
+      if (this.cache[filePath]) return Promise.resolve(this.cache[filePath]);
+      if (pending.has(filePath)) return pending.get(filePath);
+      const job = fetch(filePath)
+        .then((res) => {
+          if (!res.ok) throw new Error(`${filePath}: ${res.statusText}`);
+          return res.json();
+        })
+        .then((list) => {
+          this.cache[filePath] = list;
+          return list;
+        })
+        .finally(() => {
+          pending.delete(filePath);
+        });
+      pending.set(filePath, job);
+      return job;
+    };
 
-      if (this.cache[section.file_path]) {
-        list = this.cache[section.file_path];
-      } else {
-        const res = await fetch(section.file_path);
-        if (!res.ok) throw new Error(`${section.file_path}: ${res.statusText}`);
-        list = await res.json();
-        this.cache[section.file_path] = list;
-      }
-
-      loaded.push({ section, list });
-    }
-
-    return loaded;
+    // Tải song song các section (Promise.all giữ nguyên thứ tự)
+    return Promise.all(
+      sections.map(async (section) => ({ section, list: await loadOne(section.file_path) }))
+    );
   },
 
   buildLayout(container) {
@@ -125,13 +133,16 @@ const Test = {
     return n;
   },
 
-  goTo(i) {
+  goTo(i, opts = {}) {
     const s = this.state;
+    const keepY = Practice.captureScrollY();
     s.current = i;
     const p = s.pages.findIndex((r) => i >= r.start && i < r.end);
     if (p >= 0) s.palPage = p;
     this.renderMain();
     this.renderSide();
+    Practice.restoreScrollY(keepY);
+    if (opts.scrollTop) Practice.scrollToTopOnMobile();
   },
 
 
@@ -389,7 +400,25 @@ const Test = {
   renderSide() {
     const { side } = this.refs;
     const s = this.state;
+    const keepY = Practice.captureScrollY();
     side.innerHTML = '';
+
+    // Hàng chọn section: các ô số như hàng chọn lưới, chọn xong nhảy tới
+    // câu đầu tiên của section đó
+    const sections = Practice.sectionEntries(s.questions);
+    const currentSection = s.questions[s.current].sectionIndex;
+    const sectionRow = el('div', 'pal-sections');
+    for (const sec of sections) {
+      const chip = el('button', sec.index === currentSection ? 'pal-page active' : 'pal-page');
+      chip.type = 'button';
+      chip.textContent = sec.index + 1;
+      chip.title = sec.title;
+      chip.setAttribute('aria-label', sec.title);
+      chip.addEventListener('click', () => this.goTo(sec.start));
+      sectionRow.appendChild(chip);
+    }
+    side.appendChild(sectionRow);
+    Practice.scrollActiveChipIntoView(sectionRow);
 
     // Chip chọn nhóm câu
     if (s.pages.length > 1) {
@@ -406,6 +435,8 @@ const Test = {
         groups.appendChild(chip);
       }
       side.appendChild(groups);
+      // Cuộn ngang để chip của lưới đang chọn luôn hiển thị
+      Practice.scrollActiveChipIntoView(groups);
     }
 
     const range = s.pages[s.palPage];
@@ -424,30 +455,35 @@ const Test = {
       if (s.bookmarks[i]) b.classList.add('bookmarked');
       if (i === s.current) b.classList.add('current');
 
-      b.addEventListener('click', () => this.goTo(i));
+      b.addEventListener('click', () => this.goTo(i, { scrollTop: true }));
       grid.appendChild(b);
     }
     side.appendChild(grid);
 
     const nav = el('div', 'pal-nav');
-    const mk = (label, target) => {
+    const mk = (label, target, disabled, title, opts) => {
       const btn = el('button');
       btn.type = 'button';
       btn.textContent = label;
-      btn.disabled = target === s.current;
-      btn.addEventListener('click', () => this.goTo(target));
+      btn.disabled = !!disabled;
+      if (title) btn.title = title;
+      btn.addEventListener('click', () => this.goTo(target, opts));
       return btn;
     };
+    const pageCount = s.pages.length;
+    const prevPage = s.palPage > 0 ? s.pages[s.palPage - 1] : null;
+    const nextPage = s.palPage < pageCount - 1 ? s.pages[s.palPage + 1] : null;
     const pager = el('span', 'pal-pager');
     pager.textContent = `${s.current + 1} / ${s.questions.length}`;
     nav.append(
-      mk('«', 0),
-      mk('←', Math.max(0, s.current - 1)),
+      mk('«', prevPage ? prevPage.start : 0, !prevPage, 'Lưới câu hỏi trước'),
+      mk('←', Math.max(0, s.current - 1), s.current === 0, 'Câu trước', { scrollTop: true }),
       pager,
-      mk('→', Math.min(s.questions.length - 1, s.current + 1)),
-      mk('»', s.questions.length - 1)
+      mk('→', Math.min(s.questions.length - 1, s.current + 1), s.current === s.questions.length - 1, 'Câu tiếp theo', { scrollTop: true }),
+      mk('»', nextPage ? nextPage.start : s.questions.length - 1, !nextPage, 'Lưới câu hỏi tiếp theo')
     );
     side.appendChild(nav);
+    Practice.restoreScrollY(keepY);
   },
 
 

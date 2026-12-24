@@ -24,24 +24,32 @@ const Outline = {
   },
 
   async loadSections(exercise) {
-    const loaded = [];
+    const sections = exercise.sections || [];
+    const pending = new Map();
 
-    for (const section of exercise.sections || []) {
-      let questions;
+    const loadOne = (filePath) => {
+      if (this.cache[filePath]) return Promise.resolve(this.cache[filePath]);
+      if (pending.has(filePath)) return pending.get(filePath);
+      const job = fetch(filePath)
+        .then((res) => {
+          if (!res.ok) throw new Error(`${filePath}: ${res.statusText}`);
+          return res.json();
+        })
+        .then((questions) => {
+          this.cache[filePath] = questions;
+          return questions;
+        })
+        .finally(() => {
+          pending.delete(filePath);
+        });
+      pending.set(filePath, job);
+      return job;
+    };
 
-      if (this.cache[section.file_path]) {
-        questions = this.cache[section.file_path];
-      } else {
-        const res = await fetch(section.file_path);
-        if (!res.ok) throw new Error(`${section.file_path}: ${res.statusText}`);
-        questions = await res.json();
-        this.cache[section.file_path] = questions;
-      }
-
-      loaded.push({ section, questions });
-    }
-
-    return loaded;
+    // Tải song song các section (Promise.all giữ nguyên thứ tự)
+    return Promise.all(
+      sections.map(async (section) => ({ section, questions: await loadOne(section.file_path) }))
+    );
   },
 
   renderSection(section, questions) {

@@ -897,11 +897,36 @@ header p {
   font-variant-numeric: tabular-nums;
 }
 
-.pal-groups {
+.pal-groups,
+.pal-sections {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-wrap: nowrap;
   gap: 6px;
+  overflow-x: auto;
+  position: relative;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* Mỗi hàng tối đa 6 nút; nhiều hơn thì cuộn ngang */
+.pal-groups .pal-page,
+.pal-sections .pal-page {
+  flex: 0 0 calc((100% - 30px) / 6);
+  min-width: 32px;
+  padding: 4px 0;
+  text-align: center;
+}
+
+.pal-groups::-webkit-scrollbar,
+.pal-sections::-webkit-scrollbar {
+  height: 4px;
+}
+
+.pal-groups::-webkit-scrollbar-thumb,
+.pal-sections::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
 }
 
 .pal-page {
@@ -1369,6 +1394,7 @@ header p {
     border-radius: 12px;
   }
 
+  .pal-sections,
   .pal-groups,
   .pal-grid {
     order: 2;

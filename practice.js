@@ -64,24 +64,32 @@ const Practice = {
   },
 
   async loadSections(exercise) {
-    const loaded = [];
+    const sections = exercise.sections || [];
+    const pending = new Map();
 
-    for (const section of exercise.sections || []) {
-      let list;
+    const loadOne = (filePath) => {
+      if (this.cache[filePath]) return Promise.resolve(this.cache[filePath]);
+      if (pending.has(filePath)) return pending.get(filePath);
+      const job = fetch(filePath)
+        .then((res) => {
+          if (!res.ok) throw new Error(`${filePath}: ${res.statusText}`);
+          return res.json();
+        })
+        .then((list) => {
+          this.cache[filePath] = list;
+          return list;
+        })
+        .finally(() => {
+          pending.delete(filePath);
+        });
+      pending.set(filePath, job);
+      return job;
+    };
 
-      if (this.cache[section.file_path]) {
-        list = this.cache[section.file_path];
-      } else {
-        const res = await fetch(section.file_path);
-        if (!res.ok) throw new Error(`${section.file_path}: ${res.statusText}`);
-        list = await res.json();
-        this.cache[section.file_path] = list;
-      }
-
-      loaded.push({ section, list });
-    }
-
-    return loaded;
+    // Tải song song các section (Promise.all giữ nguyên thứ tự)
+    return Promise.all(
+      sections.map(async (section) => ({ section, list: await loadOne(section.file_path) }))
+    );
   },
 
   detectType(item, sectionTitle) {
@@ -109,13 +117,67 @@ const Practice = {
     return ranges;
   },
 
-  goTo(i) {
+  /**
+   * Liệt kê các section theo thứ tự xuất hiện trong mảng câu hỏi.
+   * Trả về [{index, title, start}] với `start` là chỉ số câu hỏi đầu tiên
+   * của section đó (sau khi câu hỏi đã được trộn/ làm phẳng).
+   */
+  sectionEntries(questions) {
+    const entries = [];
+    const seen = new Set();
+    questions.forEach((q, i) => {
+      if (seen.has(q.sectionIndex)) return;
+      seen.add(q.sectionIndex);
+      entries.push({
+        index: q.sectionIndex,
+        title: q.sectionTitle || `Phần ${entries.length + 1}`,
+        start: i,
+      });
+    });
+    return entries;
+  },
+
+  /** Cuộn ngang một hàng ô (section / lưới câu hỏi) để ô đang chọn luôn hiển thị. */
+  scrollActiveChipIntoView(row) {
+    const activeChip = row.querySelector('.pal-page.active');
+    if (activeChip && row.clientWidth > 0) {
+      row.scrollLeft = Math.max(
+        0,
+        activeChip.offsetLeft - (row.clientWidth - activeChip.offsetWidth) / 2
+      );
+    }
+  },
+
+  /**
+   * Trên điện thoại (bố cục 1 cột), khi chọn lưới câu hỏi / section / đổi
+   * trạng thái thì phải giữ nguyên vị trí cuộn, tránh việc xoá DOM của cột
+   * bên làm trang bị kéo về đầu.
+   */
+  captureScrollY() {
+    return typeof window !== 'undefined' ? window.scrollY : 0;
+  },
+
+  restoreScrollY(y) {
+    if (typeof window !== 'undefined') window.scrollTo(0, y);
+  },
+
+  /** Chỉ trên màn hình điện thoại: chọn câu hỏi xong thì đưa trang lên đầu. */
+  scrollToTopOnMobile() {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;
+    if (!window.matchMedia('(max-width: 768px)').matches) return;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  },
+
+  goTo(i, opts = {}) {
     const s = this.state;
+    const keepY = this.captureScrollY();
     s.current = i;
     const p = s.pages.findIndex((r) => i >= r.start && i < r.end);
     if (p >= 0) s.palPage = p;
     this.renderMain();
     this.renderSide();
+    this.restoreScrollY(keepY);
+    if (opts.scrollTop) this.scrollToTopOnMobile();
   },
 
   renderMain() {
@@ -510,11 +572,28 @@ const Practice = {
   renderSide() {
     const { side } = this.refs;
     const s = this.state;
+    const keepY = this.captureScrollY();
     side.innerHTML = '';
 
     const pageCount = s.pages.length;
 
-    
+    // Hàng chọn section: các ô số như hàng chọn lưới, chọn xong nhảy tới
+    // câu đầu tiên của section đó
+    const sections = this.sectionEntries(s.questions);
+    const currentSection = s.questions[s.current].sectionIndex;
+    const sectionRow = el('div', 'pal-sections');
+    for (const sec of sections) {
+      const chip = el('button', sec.index === currentSection ? 'pal-page active' : 'pal-page');
+      chip.type = 'button';
+      chip.textContent = sec.index + 1;
+      chip.title = sec.title;
+      chip.setAttribute('aria-label', sec.title);
+      chip.addEventListener('click', () => this.goTo(sec.start));
+      sectionRow.appendChild(chip);
+    }
+    side.appendChild(sectionRow);
+    this.scrollActiveChipIntoView(sectionRow);
+
     if (pageCount > 1) {
       const groups = el('div', 'pal-groups');
       for (let p = 0; p < pageCount; p++) {
@@ -529,6 +608,8 @@ const Practice = {
         groups.appendChild(chip);
       }
       side.appendChild(groups);
+      // Cuộn ngang để chip của lưới đang chọn luôn hiển thị
+      this.scrollActiveChipIntoView(groups);
     }
 
     const range = s.pages[s.palPage];
@@ -542,30 +623,34 @@ const Practice = {
       if (r) b.classList.add(r);
       if (i === s.current) b.classList.add('current');
 
-      b.addEventListener('click', () => this.goTo(i));
+      b.addEventListener('click', () => this.goTo(i, { scrollTop: true }));
       grid.appendChild(b);
     }
     side.appendChild(grid);
 
     const nav = el('div', 'pal-nav');
-    const mk = (label, target) => {
+    const mk = (label, target, disabled, title, opts) => {
       const btn = el('button');
       btn.type = 'button';
       btn.textContent = label;
-      btn.disabled = target === s.current;
-      btn.addEventListener('click', () => this.goTo(target));
+      btn.disabled = !!disabled;
+      if (title) btn.title = title;
+      btn.addEventListener('click', () => this.goTo(target, opts));
       return btn;
     };
+    const prevPage = s.palPage > 0 ? s.pages[s.palPage - 1] : null;
+    const nextPage = s.palPage < pageCount - 1 ? s.pages[s.palPage + 1] : null;
     const pager = el('span', 'pal-pager');
     pager.textContent = `${s.current + 1} / ${s.questions.length}`;
     nav.append(
-      mk('«', 0),
-      mk('←', Math.max(0, s.current - 1)),
+      mk('«', prevPage ? prevPage.start : 0, !prevPage, 'Lưới câu hỏi trước'),
+      mk('←', Math.max(0, s.current - 1), s.current === 0, 'Câu trước', { scrollTop: true }),
       pager,
-      mk('→', Math.min(s.questions.length - 1, s.current + 1)),
-      mk('»', s.questions.length - 1)
+      mk('→', Math.min(s.questions.length - 1, s.current + 1), s.current === s.questions.length - 1, 'Câu tiếp theo', { scrollTop: true }),
+      mk('»', nextPage ? nextPage.start : s.questions.length - 1, !nextPage, 'Lưới câu hỏi tiếp theo')
     );
     side.appendChild(nav);
+    this.restoreScrollY(keepY);
   },
 };
 

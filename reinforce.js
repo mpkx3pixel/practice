@@ -48,6 +48,11 @@
     return Math.min(TIMER_MAX, Math.max(TIMER_MIN, withImage));
   }
 
+  /** Bố cục điện thoại (≤ 768px): không dùng phím mũi tên / phím tắt để chọn. */
+  function isMobileViewport() {
+    return typeof root.matchMedia === 'function' && root.matchMedia('(max-width: 768px)').matches;
+  }
+
   function mcqHash(item) {
     return hashText(JSON.stringify([
       normalizeText(item.q),
@@ -348,23 +353,38 @@
     ui.selectedSections = null;
   }
 
+  // Các request section đang tải, dùng chung để không tải trùng một file.
+  const pendingSectionRequests = new Map();
+
   async function loadSections(exercise, token) {
-    const loaded = [];
-    for (const section of exercise.sections || []) {
-      if (token !== ui.renderToken || !ui.active) return null;
-      let list;
-      if (ui.cache[section.file_path]) {
-        list = ui.cache[section.file_path];
-      } else {
-        const res = await fetch(section.file_path);
-        if (token !== ui.renderToken || !ui.active) return null;
-        if (!res.ok) throw new Error(`${section.file_path}: ${res.statusText}`);
-        list = await res.json();
-        if (token !== ui.renderToken || !ui.active) return null;
-        ui.cache[section.file_path] = list;
-      }
-      loaded.push({ section, list });
-    }
+    const sections = exercise.sections || [];
+    const isStale = () => token !== ui.renderToken || !ui.active;
+
+    const loadOne = (filePath) => {
+      if (ui.cache[filePath]) return Promise.resolve(ui.cache[filePath]);
+      if (pendingSectionRequests.has(filePath)) return pendingSectionRequests.get(filePath);
+      const job = fetch(filePath)
+        .then((res) => {
+          if (!res.ok) throw new Error(`${filePath}: ${res.statusText}`);
+          return res.json();
+        })
+        .then((list) => {
+          ui.cache[filePath] = list;
+          return list;
+        })
+        .finally(() => {
+          pendingSectionRequests.delete(filePath);
+        });
+      pendingSectionRequests.set(filePath, job);
+      return job;
+    };
+
+    // Tải song song tất cả section (Promise.all giữ nguyên thứ tự); trước đây
+    // await lần lượt từng file khiến đề 20 phần phải chờ 20 round-trip nối tiếp.
+    const loaded = await Promise.all(
+      sections.map(async (section) => ({ section, list: await loadOne(section.file_path) }))
+    );
+    if (isStale()) return null;
     return loaded;
   }
 
@@ -876,7 +896,7 @@
     body.appendChild(opts);
     if (graded) {
       appendFeedback(body);
-    } else {
+    } else if (!isMobileViewport()) {
       const hint = el('p', 'reinforce-key-hint');
       hint.textContent = 'Phím A B C D để chọn đáp án';
       body.appendChild(hint);
@@ -909,8 +929,9 @@
 
     const choices = el('div', 'tf-choices');
     const tfBtns = {};
+    const mobile = isMobileViewport();
     for (const val of [true, false]) {
-      const cursor = !graded && s.tfCursor === val;
+      const cursor = !mobile && !graded && s.tfCursor === val;
       const btn = el('button', 'tf-btn' + (cursor ? ' is-cursor' : ''));
       btn.type = 'button';
       btn.textContent = val ? 'Đúng' : 'Sai';
@@ -934,7 +955,7 @@
     body.appendChild(row);
     if (graded) {
       appendFeedback(body);
-    } else {
+    } else if (!mobile) {
       ui.refs.tfBtns = tfBtns;
       const hint = el('p', 'reinforce-key-hint');
       hint.textContent = '← → chọn Đúng/Sai · Enter xác nhận';
@@ -1013,16 +1034,20 @@
         handleAnswer(idx);
       }
     } else if (entry.kind === 'tf') {
-      if (key === 'arrowleft' || key === 'arrowup') {
-        e.preventDefault();
-        moveTfCursor(true);
-      } else if (key === 'arrowright' || key === 'arrowdown') {
-        e.preventDefault();
-        moveTfCursor(false);
-      } else if (key === 'enter' || key === ' ') {
-        e.preventDefault();
-        handleAnswer(s.tfCursor !== false);
-      } else if (key === '1') {
+      // Trên điện thoại bỏ chọn bằng mũi tên / Enter (chỉ chạm nút hoặc 1/2).
+      if (!isMobileViewport()) {
+        if (key === 'arrowleft' || key === 'arrowup') {
+          e.preventDefault();
+          moveTfCursor(true);
+        } else if (key === 'arrowright' || key === 'arrowdown') {
+          e.preventDefault();
+          moveTfCursor(false);
+        } else if (key === 'enter' || key === ' ') {
+          e.preventDefault();
+          handleAnswer(s.tfCursor !== false);
+        }
+      }
+      if (key === '1') {
         e.preventDefault();
         handleAnswer(true);
       } else if (key === '2') {

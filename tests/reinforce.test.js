@@ -802,6 +802,32 @@ test('phím tắt đúng/sai: mũi tên di chuyển qua lại, Enter xác nhận
   }
 });
 
+test('điện thoại: câu đúng/sai không tô sẵn, không có gợi ý phím, chạm để chọn', async () => {
+  const prevMatchMedia = global.matchMedia;
+  global.matchMedia = (q) => ({ matches: /max-width:\s*768px/.test(q) });
+  try {
+    const h = await startSessionWith([TF_ITEM], { file: 'an-mobile-tf.json' });
+    try {
+      const findTf = (label) => findNodes(h.container, (n) =>
+        n.tag === 'button' && hasClass(n, 'tf-btn') && n.textContent === label)[0];
+      assert.ok(findTf('Đúng') && findTf('Sai'), 'có 2 nút Đúng/Sai');
+      assert.ok(!hasClass(findTf('Đúng'), 'is-cursor'), 'không tô sẵn nút Đúng');
+      assert.ok(!hasClass(findTf('Sai'), 'is-cursor'), 'không tô sẵn nút Sai');
+      assert.ok(!findByClass(h.container, 'reinforce-key-hint'), 'không hiện gợi ý phím');
+      emit(h.page.doc, 'keydown', { key: 'ArrowRight' });
+      assert.ok(!hasClass(findTf('Sai'), 'is-cursor'), 'mũi tên không chọn Đúng/Sai trên điện thoại');
+      assert.ok(!findByClass(h.container, 'practice-feedback'), 'chưa trả lời thì chưa có phản hồi');
+      click(findTf('Đúng'));
+      assert.ok(findByClass(h.container, 'practice-feedback'), 'chạm nút thì trả lời được');
+    } finally {
+      h.restore();
+    }
+  } finally {
+    if (prevMatchMedia === undefined) delete global.matchMedia;
+    else global.matchMedia = prevMatchMedia;
+  }
+});
+
 test('hasAudio nhận chuỗi hoặc mảng, bỏ rỗng', () => {
   assert.strictEqual(R.hasAudio({ audio: 'a.mp3' }), true);
   assert.strictEqual(R.hasAudio({ audio: [' ', 'a.mp3'] }), true);
